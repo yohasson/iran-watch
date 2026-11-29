@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "updated_utc": "2026-11-29T12:31:41Z",
- "summary": "No sign of a major US or Israeli strike on Iran in the next day. Main reason: still no strike order, embassy departure order, Home Front change or confirmed new Iranian fire, and the market for a full Iranian airspace closure by 30 Nov eased to 0.85% (was 1.15%); Iran's navy warned ships at about 14:15 Israel time that US assurances do not guarantee safe passage through Hormuz – a threat, not a confirmed attack. Next to watch: any word on Netanyahu's reported \"sensitive security event\" condition in the unity talks, and any US answer to Iran's fishing-boat and mine claims. Main 24-hour estimate 1.66% (was 1.90%), under the 7% alert line; checked 14:31 Israel time, no alert.",
+ "updated_utc": "2026-11-29T13:42:27Z",
+ "summary": "No sign of a major US or Israeli strike on Iran in the next day. Main reason: still no strike order, embassy departure order, Home Front change or confirmed new Iranian fire; the Netanyahu–Eisenkot unity talks ended without agreement and with no word on Iran, and the market for a full Iranian airspace closure by 30 Nov is at 1.05% (was 0.85%) – Iran's statements this afternoon were threats and rhetoric, not new attacks. Next to watch: any US answer to Iran's fishing-boat and mine claims, and whether Iran acts on its threats against ships crossing Hormuz. Main 24-hour estimate 1.88% (was 1.66%), under the 7% alert line; checked 15:42 Israel time, no alert.",
  "message_sent": "none",
  "major": {
-  "F": 1.66,
-  "prev_F": 1.9,
+  "F": 1.88,
+  "prev_F": 1.66,
   "E": 4.71,
-  "M": 0.58,
-  "F7": 11.41,
+  "M": 0.74,
+  "F7": 12.74,
   "threshold": 7
  },
  "limited": {
@@ -37,7 +37,7 @@
  },
  "model": {
   "E": 4.71,
-  "P_iran_nov30": 0.0085,
+  "P_iran_nov30": 0.0105,
   "P_iran_dec31": 0.115,
   "P_il_nov30": 0.0125,
   "W": null,
@@ -47,8 +47,8 @@
  "markets": [
   {
    "label": "Iran full airspace closure by 30 Nov",
-   "now": 0.85,
-   "prev": 1.15,
+   "now": 1.05,
+   "prev": 0.85,
    "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028"
   },
   {
@@ -72,7 +72,7 @@
   {
    "label": "Israel–Iran ceasefire holds through 30 Nov",
    "now": 98.6,
-   "prev": 98.75,
+   "prev": 98.6,
    "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963"
   },
   {
@@ -83,13 +83,13 @@
   },
   {
    "label": "US–Iran 2-week pause begins by 30 Nov",
-   "now": 85.5,
+   "now": 82.5,
    "prev": 85.5,
    "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
   },
   {
    "label": "US–Iran 2-week pause begins by 31 Dec",
-   "now": 93.5,
+   "now": 94.5,
    "prev": 93.5,
    "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108"
   }
@@ -102,47 +102,62 @@
  },
  "items": [
   {
-   "time_utc": "2026-11-29T12:31:41Z",
-   "source": "Home Front Command / US Embassy Jerusalem / Times of Israel / ynet / Al Jazeera / Iran International / UKMTO",
+   "time_utc": "2026-11-29T13:42:27Z",
+   "source": "Home Front Command / US Embassy Jerusalem / Times of Israel / ynet / Al Jazeera / Iran International",
    "link": "https://www.oref.org.il/12487-15896-he/Pakar.aspx",
    "effect": "No change",
-   "text": "Afternoon check (14:31 Israel time, 29 Nov): no strike order, no embassy departure order and no Home Front change – the Home Front Command still shows no restrictions anywhere in Israel and the US Embassy's newest alert is still from 24 Nov. No word on Iran from the Netanyahu–Eisenkot talks; no US response to Iran's fishing-boat claim, and no UKMTO confirmation of the latest mine claims (its newest notice is the 28 Nov hijack off Yemen).",
-   "text_he": "בדיקת אחר הצהריים (14:31 שעון ישראל, 29 בנובמבר): אין פקודת תקיפה, אין הוראת עזיבה של השגרירות ואין שינוי בהנחיות פיקוד העורף – פיקוד העורף עדיין מציג \"אין הגבלות בכל הארץ\", וההתרעה האחרונה של שגרירות ארה\"ב עדיין מ-24 בנובמבר. אין דיווח על איראן משיחות נתניהו–אייזנקוט; אין תגובה אמריקאית לטענת איראן על סירת הדייגים, ו-UKMTO לא אישרה את טענות המוקשים האחרונות (ההודעה האחרונה שלה היא על חטיפת ספינה מול תימן ב-28 בנובמבר)."
+   "text": "Afternoon check (15:42 Israel time, 29 Nov): still no strike order, no embassy departure order and no Home Front change – the Home Front Command shows no restrictions anywhere in Israel and the US Embassy's newest alert is still from 24 Nov. No US response yet to Iran's fishing-boat claim, no independent confirmation of the latest mine claims, and no new search turned up tanker or AWACS massing.",
+   "text_he": "בדיקת אחר הצהריים (15:42 שעון ישראל, 29 בנובמבר): עדיין אין פקודת תקיפה, אין הוראת עזיבה של השגרירות ואין שינוי בהנחיות פיקוד העורף – פיקוד העורף מציג \"אין הגבלות בכל הארץ\", וההתרעה האחרונה של שגרירות ארה\"ב עדיין מ-24 בנובמבר. עדיין אין תגובה אמריקאית לטענת איראן על סירת הדייגים, אין אישור עצמאי לטענות המוקשים האחרונות, וחיפוש חדש לא העלה ריכוז של מטוסי תדלוק או מטוסי התרעה."
   },
   {
-   "time_utc": "2026-11-29T12:31:41Z",
+   "time_utc": "2026-11-29T13:42:27Z",
    "source": "Polymarket",
    "link": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
-   "effect": "Small fall",
-   "text": "Iran full airspace closure by 30 Nov eased to 0.85% (Yes 1.0¢ / No 99.3¢; was 1.15%), by 31 Dec 11.5%; Israeli airspace closed by 30 Nov 1.25%, by 31 Dec 15.5%; Israel–Iran ceasefire through 30 Nov 98.6% (was 98.75%), through 15 Dec 88.5% (was 89%), through 31 Dec 78.5%; US–Iran two-week pause by 31 Dec 93.5%; three of five major airlines suspending Ben Gurion flights by 30 Nov 2.25% (was 2.75%), by 31 Dec 21.5% (was 22%).",
-   "text_he": "סגירה מלאה של המרחב האווירי של איראן עד 30 בנובמבר ירדה ל-0.85% (כן 1.0¢ / לא 99.3¢; היה 1.15%), עד 31 בדצמבר 11.5%; סגירת המרחב האווירי של ישראל עד 30 בנובמבר 1.25%, עד 31 בדצמבר 15.5%; הפסקת האש בין ישראל לאיראן עד 30 בנובמבר 98.6% (היה 98.75%), עד 15 בדצמבר 88.5% (היה 89%), עד 31 בדצמבר 78.5%; הפוגה של שבועיים בין ארה\"ב לאיראן עד 31 בדצמבר 93.5%; השעיית טיסות לנתב\"ג בידי שלוש מחמש חברות תעופה גדולות עד 30 בנובמבר 2.25% (היה 2.75%), עד 31 בדצמבר 21.5% (היה 22%)."
+   "effect": "Small rise",
+   "text": "Iran full airspace closure by 30 Nov edged up to 1.05% (Yes 1.1¢ / No 99.0¢; was 0.85%), by 31 Dec 11.5%; Israeli airspace closed by 30 Nov 1.25%, by 31 Dec 15.5%; Israel–Iran ceasefire through 30 Nov 98.6%, through 31 Dec 78.5%; US–Iran two-week pause by 30 Nov 82.5% (was 85.5%), by 31 Dec 94.5% (was 93.5%); three of five major airlines suspending Ben Gurion flights by 30 Nov 1.8% (was 2.25%), by 31 Dec 22% (was 21.5%).",
+   "text_he": "סגירה מלאה של המרחב האווירי של איראן עד 30 בנובמבר עלתה מעט ל-1.05% (כן 1.1¢ / לא 99.0¢; היה 0.85%), עד 31 בדצמבר 11.5%; סגירת המרחב האווירי של ישראל עד 30 בנובמבר 1.25%, עד 31 בדצמבר 15.5%; הפסקת האש בין ישראל לאיראן עד 30 בנובמבר 98.6%, עד 31 בדצמבר 78.5%; הפוגה של שבועיים בין ארה\"ב לאיראן עד 30 בנובמבר 82.5% (היה 85.5%), עד 31 בדצמבר 94.5% (היה 93.5%); השעיית טיסות לנתב\"ג בידי שלוש מחמש חברות תעופה גדולות עד 30 בנובמבר 1.8% (היה 2.25%), עד 31 בדצמבר 22% (היה 21.5%)."
   },
   {
-   "time_utc": "2026-11-29T12:15:00Z",
-   "source": "Iranian navy statement via Fars; Al Jazeera English live (12:15 GMT), Al Jazeera Arabic live – Iranian claim",
+   "time_utc": "2026-11-29T13:42:27Z",
+   "source": "ynet",
+   "link": "https://www.ynetnews.com/category/3082",
+   "effect": "No change",
+   "text": "The Netanyahu–Eisenkot unity talks ended without agreement; Eisenkot told Netanyahu he stays committed to the bloc seeking to replace him, and no further meetings between the leaders or their teams are expected for now (ynet, Sunday afternoon). No word on Iran or on Netanyahu's reported \"security event\" condition – politics, no factor.",
+   "text_he": "שיחות האחדות בין נתניהו לאייזנקוט הסתיימו ללא הסכמה; אייזנקוט אמר לנתניהו שהוא נשאר מחויב לגוש שמבקש להחליפו, ולא צפויות כרגע פגישות נוספות בין המנהיגים או צוותיהם (ynet, יום ראשון אחר הצהריים). אין דיווח על איראן או על התנאי המדווח של נתניהו בדבר \"אירוע ביטחוני\" – פוליטיקה, ללא השפעה על ההערכה."
+  },
+  {
+   "time_utc": "2026-11-29T13:24:00Z",
+   "source": "ISNA via Al Jazeera Arabic live (16:24 Mecca time) – Iranian statement",
+   "link": "https://www.aljazeera.net/news/liveblog/2026/11/29/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81",
+   "effect": "No change",
+   "text": "Iran's parliament speaker Ghalibaf says Iran has reached \"the point of deterrence\" in a conventional war with the US and Israel and must now reach it in other fields too (15:24 Israel time). Rhetoric – no new action.",
+   "text_he": "יו\"ר הפרלמנט האיראני קאליבאף אומר שאיראן הגיעה ל\"נקודת ההרתעה\" במלחמה קונבנציונלית מול ארה\"ב וישראל ועליה להגיע אליה גם בתחומים אחרים (15:24 שעון ישראל). רטוריקה – אין פעולה חדשה."
+  },
+  {
+   "time_utc": "2026-11-29T12:45:00Z",
+   "source": "Tasnim via Al Jazeera English live (12:45 GMT) – Iranian statement",
    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
    "effect": "No change",
-   "text": "Iran's navy warns ship owners that US military assurances do not guarantee safe passage on 'unauthorised' routes through the Strait of Hormuz and that ignoring its warnings could bring 'severe and irreversible losses' from naval mines; navy chief Irani again said Hormuz stays closed until the US negotiates 'respectfully'. Threats only – no new confirmed attack.",
-   "text_he": "חיל הים האיראני מזהיר את בעלי הספינות שהבטחות צבא ארה\"ב אינן מבטיחות מעבר בטוח בנתיבים \"לא מורשים\" במצר הורמוז, ושהתעלמות מאזהרותיו עלולה לגרום ל\"אבדות חמורות ובלתי הפיכות\" ממוקשים ימיים; מפקד חיל הים איראני חזר ואמר שהורמוז יישאר סגור עד שארה\"ב תנהל משא ומתן \"בכבוד\". איומים בלבד – אין תקיפה חדשה מאומתת."
+   "text": "Iran's President Pezeshkian says Tehran is trying to move forward through negotiations but will not \"bow\" to aggression or accept humiliation (14:45 Israel time). No new talks announced.",
+   "text_he": "נשיא איראן פזשכיאן אומר שטהרן מנסה להתקדם בדרך המשא ומתן אך לא \"תרכין ראש\" מול תוקפנות ולא תקבל השפלה (14:45 שעון ישראל). לא הוכרזו שיחות חדשות."
+  },
+  {
+   "time_utc": "2026-11-29T12:30:00Z",
+   "source": "Tasnim via Al Jazeera Arabic live (15:30 Mecca time) – Iranian statement",
+   "link": "https://www.aljazeera.net/news/liveblog/2026/11/29/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81",
+   "effect": "No change",
+   "text": "Revolutionary Guards spokesman Mohebbi says the Strait of Hormuz is still closed and any ship that crosses without coordinating with Iran's armed forces \"will inevitably\" have an incident (14:30 Israel time). Threat only – no new confirmed attack.",
+   "text_he": "דובר משמרות המהפכה מוחבי אומר שמצר הורמוז עדיין סגור, וכל ספינה שתעבור בלי תיאום עם הכוחות המזוינים של איראן \"תיתקל בהכרח\" בתקרית (14:30 שעון ישראל). איום בלבד – אין תקיפה חדשה מאומתת."
   }
  ],
  "open_items": [
-  "Whether the Netanyahu–Eisenkot unity talks (two hours at IDF headquarters ended with no word on Iran; Eisenkot's bloc told its lawmakers to stay in Israel for a possible government vote) produce any word on Netanyahu's reported demand to first handle a near-term \"sensitive security event\" with Iran; and the evening security cabinet",
+  "Whether Netanyahu's reported demand to first handle a near-term \"sensitive security event\" with Iran resurfaces, now that the unity talks with Eisenkot ended without agreement and no further meetings are planned for now; and the evening security cabinet",
   "Whether the US confirms or denies Iran's drone claims – the overnight strike on a fishing boat off Sirik and the reconnaissance drone Iran says it shot down over Hormuz on Saturday evening",
-  "Whether Iran acts on its threats to break the US blockade or to keep Hormuz closed, and any US response, including to the deadly 26 Nov drone attack on Kuwait",
+  "Whether Iran acts on its threats to break the US blockade or against ships crossing Hormuz without its permission (Revolutionary Guards, Sunday afternoon), and any US response, including to the deadly 26 Nov drone attack on Kuwait",
   "Whether UKMTO or another independent source confirms Iran's latest mine claims, including the Revolutionary Guards' claim that two tankers hit mines in the Strait of Hormuz on Sunday morning",
   "Whether the US Embassy follows its 24 Nov alert with an authorized or ordered departure"
  ],
  "history": [
-  {
-   "utc": "2026-11-21T13:55:00Z",
-   "F": 1.64,
-   "E": 2.69,
-   "M": 1.0,
-   "L": 17.81,
-   "R": 15.67,
-   "F7": 11.02
-  },
   {
    "utc": "2026-11-21T15:00:00Z",
    "F": 1.58,
@@ -1645,9 +1660,58 @@
    "L": 43.57,
    "R": null,
    "F7": 11.41
+  },
+  {
+   "utc": "2026-11-29T13:42:27Z",
+   "F": 1.88,
+   "E": 4.71,
+   "M": 0.74,
+   "L": 43.57,
+   "R": null,
+   "F7": 12.74
   }
  ],
  "events": [
+  {
+   "time_utc": "2026-11-29T13:42:27Z",
+   "source": "Home Front Command / US Embassy Jerusalem / Times of Israel / ynet / Al Jazeera / Iran International",
+   "link": "https://www.oref.org.il/12487-15896-he/Pakar.aspx",
+   "effect": "No change",
+   "text": "Afternoon check (15:42 Israel time, 29 Nov): still no strike order, no embassy departure order and no Home Front change – the Home Front Command shows no restrictions anywhere in Israel and the US Embassy's newest alert is still from 24 Nov. No US response yet to Iran's fishing-boat claim, no independent confirmation of the latest mine claims, and no new search turned up tanker or AWACS massing.",
+   "text_he": "בדיקת אחר הצהריים (15:42 שעון ישראל, 29 בנובמבר): עדיין אין פקודת תקיפה, אין הוראת עזיבה של השגרירות ואין שינוי בהנחיות פיקוד העורף – פיקוד העורף מציג \"אין הגבלות בכל הארץ\", וההתרעה האחרונה של שגרירות ארה\"ב עדיין מ-24 בנובמבר. עדיין אין תגובה אמריקאית לטענת איראן על סירת הדייגים, אין אישור עצמאי לטענות המוקשים האחרונות, וחיפוש חדש לא העלה ריכוז של מטוסי תדלוק או מטוסי התרעה."
+  },
+  {
+   "time_utc": "2026-11-29T13:42:27Z",
+   "source": "Polymarket",
+   "link": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
+   "effect": "Small rise",
+   "text": "Iran full airspace closure by 30 Nov edged up to 1.05% (Yes 1.1¢ / No 99.0¢; was 0.85%), by 31 Dec 11.5%; Israeli airspace closed by 30 Nov 1.25%, by 31 Dec 15.5%; Israel–Iran ceasefire through 30 Nov 98.6%, through 31 Dec 78.5%; US–Iran two-week pause by 30 Nov 82.5% (was 85.5%), by 31 Dec 94.5% (was 93.5%); three of five major airlines suspending Ben Gurion flights by 30 Nov 1.8% (was 2.25%), by 31 Dec 22% (was 21.5%).",
+   "text_he": "סגירה מלאה של המרחב האווירי של איראן עד 30 בנובמבר עלתה מעט ל-1.05% (כן 1.1¢ / לא 99.0¢; היה 0.85%), עד 31 בדצמבר 11.5%; סגירת המרחב האווירי של ישראל עד 30 בנובמבר 1.25%, עד 31 בדצמבר 15.5%; הפסקת האש בין ישראל לאיראן עד 30 בנובמבר 98.6%, עד 31 בדצמבר 78.5%; הפוגה של שבועיים בין ארה\"ב לאיראן עד 30 בנובמבר 82.5% (היה 85.5%), עד 31 בדצמבר 94.5% (היה 93.5%); השעיית טיסות לנתב\"ג בידי שלוש מחמש חברות תעופה גדולות עד 30 בנובמבר 1.8% (היה 2.25%), עד 31 בדצמבר 22% (היה 21.5%)."
+  },
+  {
+   "time_utc": "2026-11-29T13:42:27Z",
+   "source": "ynet",
+   "link": "https://www.ynetnews.com/category/3082",
+   "effect": "No change",
+   "text": "The Netanyahu–Eisenkot unity talks ended without agreement; Eisenkot told Netanyahu he stays committed to the bloc seeking to replace him, and no further meetings between the leaders or their teams are expected for now (ynet, Sunday afternoon). No word on Iran or on Netanyahu's reported \"security event\" condition – politics, no factor.",
+   "text_he": "שיחות האחדות בין נתניהו לאייזנקוט הסתיימו ללא הסכמה; אייזנקוט אמר לנתניהו שהוא נשאר מחויב לגוש שמבקש להחליפו, ולא צפויות כרגע פגישות נוספות בין המנהיגים או צוותיהם (ynet, יום ראשון אחר הצהריים). אין דיווח על איראן או על התנאי המדווח של נתניהו בדבר \"אירוע ביטחוני\" – פוליטיקה, ללא השפעה על ההערכה."
+  },
+  {
+   "time_utc": "2026-11-29T13:24:00Z",
+   "source": "ISNA via Al Jazeera Arabic live (16:24 Mecca time) – Iranian statement",
+   "link": "https://www.aljazeera.net/news/liveblog/2026/11/29/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81",
+   "effect": "No change",
+   "text": "Iran's parliament speaker Ghalibaf says Iran has reached \"the point of deterrence\" in a conventional war with the US and Israel and must now reach it in other fields too (15:24 Israel time). Rhetoric – no new action.",
+   "text_he": "יו\"ר הפרלמנט האיראני קאליבאף אומר שאיראן הגיעה ל\"נקודת ההרתעה\" במלחמה קונבנציונלית מול ארה\"ב וישראל ועליה להגיע אליה גם בתחומים אחרים (15:24 שעון ישראל). רטוריקה – אין פעולה חדשה."
+  },
+  {
+   "time_utc": "2026-11-29T12:45:00Z",
+   "source": "Tasnim via Al Jazeera English live (12:45 GMT) – Iranian statement",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+   "effect": "No change",
+   "text": "Iran's President Pezeshkian says Tehran is trying to move forward through negotiations but will not \"bow\" to aggression or accept humiliation (14:45 Israel time). No new talks announced.",
+   "text_he": "נשיא איראן פזשכיאן אומר שטהרן מנסה להתקדם בדרך המשא ומתן אך לא \"תרכין ראש\" מול תוקפנות ולא תקבל השפלה (14:45 שעון ישראל). לא הוכרזו שיחות חדשות."
+  },
   {
    "time_utc": "2026-11-29T12:31:41Z",
    "source": "Home Front Command / US Embassy Jerusalem / Times of Israel / ynet / Al Jazeera / Iran International / UKMTO",
@@ -1663,6 +1727,14 @@
    "effect": "Small fall",
    "text": "Iran full airspace closure by 30 Nov eased to 0.85% (Yes 1.0¢ / No 99.3¢; was 1.15%), by 31 Dec 11.5%; Israeli airspace closed by 30 Nov 1.25%, by 31 Dec 15.5%; Israel–Iran ceasefire through 30 Nov 98.6% (was 98.75%), through 15 Dec 88.5% (was 89%), through 31 Dec 78.5%; US–Iran two-week pause by 31 Dec 93.5%; three of five major airlines suspending Ben Gurion flights by 30 Nov 2.25% (was 2.75%), by 31 Dec 21.5% (was 22%).",
    "text_he": "סגירה מלאה של המרחב האווירי של איראן עד 30 בנובמבר ירדה ל-0.85% (כן 1.0¢ / לא 99.3¢; היה 1.15%), עד 31 בדצמבר 11.5%; סגירת המרחב האווירי של ישראל עד 30 בנובמבר 1.25%, עד 31 בדצמבר 15.5%; הפסקת האש בין ישראל לאיראן עד 30 בנובמבר 98.6% (היה 98.75%), עד 15 בדצמבר 88.5% (היה 89%), עד 31 בדצמבר 78.5%; הפוגה של שבועיים בין ארה\"ב לאיראן עד 31 בדצמבר 93.5%; השעיית טיסות לנתב\"ג בידי שלוש מחמש חברות תעופה גדולות עד 30 בנובמבר 2.25% (היה 2.75%), עד 31 בדצמבר 21.5% (היה 22%)."
+  },
+  {
+   "time_utc": "2026-11-29T12:30:00Z",
+   "source": "Tasnim via Al Jazeera Arabic live (15:30 Mecca time) – Iranian statement",
+   "link": "https://www.aljazeera.net/news/liveblog/2026/11/29/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d8%aa%d9%88%d8%b9%d8%af-%d8%a8%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81",
+   "effect": "No change",
+   "text": "Revolutionary Guards spokesman Mohebbi says the Strait of Hormuz is still closed and any ship that crosses without coordinating with Iran's armed forces \"will inevitably\" have an incident (14:30 Israel time). Threat only – no new confirmed attack.",
+   "text_he": "דובר משמרות המהפכה מוחבי אומר שמצר הורמוז עדיין סגור, וכל ספינה שתעבור בלי תיאום עם הכוחות המזוינים של איראן \"תיתקל בהכרח\" בתקרית (14:30 שעון ישראל). איום בלבד – אין תקיפה חדשה מאומתת."
   },
   {
    "time_utc": "2026-11-29T12:15:00Z",
@@ -3199,54 +3271,6 @@
    "text_he": "דף מדיניות ההתגוננות של פיקוד העורף: עדיין \"אין הגבלות בכל הארץ\". שגרירות ארה\"ב בירושלים: ההתרעה האחרונה היא עדיין התרעת הביטחון מ-24 בנובמבר (אזהרת מסע ברמה 3), ללא הוראת פינוי. לא נמצאה הודעה של סנטקום או של הבית הלבן על התקיפה בכווית.",
    "link": "https://www.oref.org.il/12487-15896-he/Pakar.aspx",
    "effect": "No change"
-  },
-  {
-   "time_utc": "2026-11-27T07:30:00Z",
-   "source": "Al Jazeera Arabic live (10:30 Mecca time)",
-   "text": "Trump again names the new year as the deadline for a deal with Iran or a return to major military operations, repeats the Pickaxe Mountain threat and says Patriot and Tomahawk production is being sped up (09:30 Israel time) – repeats earlier remarks, no order.",
-   "text_he": "טראמפ שב וקובע את תחילת השנה החדשה כמועד האחרון להסכם עם איראן או לחידוש מבצעים צבאיים רחבים, חוזר על האיום על \"הר המכוש\" ואומר שייצור טילי פטריוט וטומהוק מואץ (09:30 שעון ישראל) – חזרה על דברים קודמים, ללא הוראה.",
-   "link": "https://www.aljazeera.net/news/liveblog/2026/11/27/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%aa%d9%86%d9%81%d9%8a-%d8%b6%d9%84%d9%88%d8%b9%d9%87%d8%a7-%d8%a8%d9%87%d8%ac%d9%88%d9%85",
-   "effect": "No change"
-  },
-  {
-   "time_utc": "2026-11-27T07:00:00Z",
-   "source": "IRGC via Tasnim (Al Jazeera live) – Iranian claim",
-   "text": "Iran's Revolutionary Guards claim their air defences fired warning shots at a US F-16 escorting 'violating' ships near Hengam island in the Strait of Hormuz, forcing it to turn away (09:00 Israel time); no US confirmation.",
-   "text_he": "משמרות המהפכה טוענים שההגנה האווירית שלהם ירתה יריות אזהרה לעבר מטוס F-16 אמריקני שליווה ספינות \"מפרות\" ליד האי הנגאם במצר הורמוז, ואילצה אותו לסגת (09:00 שעון ישראל); אין אישור אמריקני.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious",
-   "effect": "Small rise"
-  },
-  {
-   "time_utc": "2026-11-27T06:33:10Z",
-   "source": "Polymarket",
-   "text": "Iran full airspace closure by 30 Nov about 4.4% (was 4.25%; by 31 Dec unchanged at 13.5%); Israeli airspace closed by 30 Nov about 3.3% (was 3.25%; 31 Dec unchanged at 15.5%); Israel–Iran ceasefire through 30 Nov unchanged at 95.5%; US–Iran 2-week pause by 30 Nov unchanged at 72.5% (by 31 Dec 85.5%); major airlines suspending Ben Gurion by 30 Nov about 8.35% on a thin order book (was 9.65%); Brent about $97.30 (+0.77%).",
-   "text_he": "פולימרקט: סגירה מלאה של המרחב האווירי של איראן עד 30 בנובמבר כ-4.4% (היה 4.25%; עד 31 בדצמבר ללא שינוי, 13.5%); סגירת המרחב האווירי של ישראל עד 30 בנובמבר כ-3.3% (היה 3.25%; עד 31 בדצמבר ללא שינוי, 15.5%); הפסקת האש בין ישראל לאיראן עד 30 בנובמבר ללא שינוי, 95.5%; הפוגה של שבועיים בין ארה\"ב לאיראן עד 30 בנובמבר ללא שינוי, 72.5% (עד 31 בדצמבר 85.5%); השעיית טיסות של חברות תעופה גדולות לנתב\"ג עד 30 בנובמבר כ-8.35% במסחר דליל (היה 9.65%); ברנט כ-97.30$ (+0.77%).",
-   "link": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
-   "effect": "No change"
-  },
-  {
-   "time_utc": "2026-11-27T06:33:10Z",
-   "source": "Flight-status listings / airline news",
-   "text": "Your flight is still listed as scheduled, not cancelled; its route operated as normal every day this week, including Thursday, and the airline's other Tel Aviv departures this morning are listed as scheduled. No airline has announced a new Israel suspension and Ben Gurion is open.",
-   "text_he": "הטיסה שלך עדיין מופיעה כמתוכננת, לא בוטלה; הקו שלה פעל כרגיל בכל יום השבוע, כולל ביום חמישי, ושאר ההמראות של חברת התעופה מתל אביב הבוקר מופיעות כמתוכננות. אף חברת תעופה לא הודיעה על השעיה חדשה של טיסות לישראל, ונתב\"ג פתוח.",
-   "link": "https://www.flightradar24.com/airport/tlv/departures",
-   "effect": "No change"
-  },
-  {
-   "time_utc": "2026-11-27T06:33:10Z",
-   "source": "Home Front Command / US Embassy Jerusalem",
-   "text": "Home Front Command policy page: still no restrictions anywhere in the country. US Embassy Jerusalem: newest alert is still the 24 Nov security alert (Level 3 advisory), no departure order. No CENTCOM or White House statement on the Kuwait attack found.",
-   "text_he": "דף מדיניות ההתגוננות של פיקוד העורף: עדיין \"אין הגבלות בכל הארץ\". שגרירות ארה\"ב בירושלים: ההתרעה האחרונה היא עדיין התרעת הביטחון מ-24 בנובמבר (אזהרת מסע ברמה 3), ללא הוראת פינוי. לא נמצאה הודעה של סנטקום או של הבית הלבן על התקיפה בכווית.",
-   "link": "https://www.oref.org.il/12487-15896-he/Pakar.aspx",
-   "effect": "No change"
-  },
-  {
-   "time_utc": "2026-11-27T06:15:00Z",
-   "source": "Al Jazeera live (English and Arabic)",
-   "text": "Turkey's Erdogan signed the Mecca defence pact with Saudi Arabia and Pakistan, under which an attack on one is an attack on all, mainly aimed at Houthi attacks on Saudi Arabia (08:15 Israel time); Oman condemned the attack on Kuwait and called for an end to all military action in the region (07:30 Israel time). Context only.",
-   "text_he": "נשיא טורקיה ארדואן חתם על ברית ההגנה של מכה עם סעודיה ופקיסטן, שלפיה תקיפה על אחת מהן היא תקיפה על כולן, בעיקר על רקע תקיפות החות'ים בסעודיה (08:15 שעון ישראל); עומאן גינתה את התקיפה בכווית וקראה להפסיק את כל הפעולות הצבאיות באזור (07:30 שעון ישראל). רקע בלבד.",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious",
-   "effect": "No change"
   }
  ],
  "checklist": [
@@ -3278,7 +3302,7 @@
    "note_he": "אין שינוי; דף מדיניות ההתגוננות של פיקוד העורף עדיין מציג \"אין הגבלות בכל הארץ\"",
    "link": "https://www.oref.org.il/12487-15896-he/Pakar.aspx",
    "weight_pts": 0.0,
-   "time_utc": "2026-11-29T12:31:41Z"
+   "time_utc": "2026-11-29T13:42:27Z"
   },
   {
    "key": "airspace",
@@ -3288,7 +3312,7 @@
    "note_he": "אין סגירה כללית; לאיראן יש הגבלות חלקיות על נתיבים, והטענה שסגרה את המרחב האווירי המערבי שלה ב-26 בנובמבר לא אומתה; המרחב האווירי של ישראל פתוח",
    "link": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
    "weight_pts": 0.0,
-   "time_utc": "2026-11-29T12:31:41Z"
+   "time_utc": "2026-11-29T13:42:27Z"
   },
   {
    "key": "tankers",
@@ -3324,11 +3348,11 @@
    "key": "call",
    "label": "Direct Trump–Netanyahu call on Iran",
    "status": "amber",
-   "note": "Netanyahu reportedly wants to stay prime minister for an undefined period to oversee a possible near-term \"security incident\" with Iran before any rotation (ynet, 01:06 Israel time); his two-hour meeting with Eisenkot at IDF headquarters opened with a security briefing and ended at midday with no word on Iran (Jerusalem Post, ynet). No strike decision reported.",
-   "note_he": "לפי הדיווחים נתניהו רוצה להישאר ראש ממשלה לתקופה לא מוגדרת כדי לטפל ב\"אירוע ביטחוני\" אפשרי מול איראן בעתיד הקרוב לפני רוטציה (ynet, 01:06 שעון ישראל); פגישתו בת השעתיים עם אייזנקוט בקריה נפתחה בעדכון ביטחוני והסתיימה בצהריים בלי דיווח על איראן (ג'רוזלם פוסט, ynet). לא דווח על החלטה לתקוף.",
+   "note": "Netanyahu reportedly wants to stay prime minister for an undefined period to oversee a possible near-term \"security incident\" with Iran before any rotation (ynet, 01:06 Israel time); his two-hour meeting with Eisenkot at IDF headquarters opened with a security briefing, and the unity talks then ended without agreement, with no further meetings planned for now and no word on Iran (ynet, Sunday afternoon). No strike decision reported.",
+   "note_he": "לפי הדיווחים נתניהו רוצה להישאר ראש ממשלה לתקופה לא מוגדרת כדי לטפל ב\"אירוע ביטחוני\" אפשרי מול איראן בעתיד הקרוב לפני רוטציה (ynet, 01:06 שעון ישראל); פגישתו בת השעתיים עם אייזנקוט בקריה נפתחה בעדכון ביטחוני, ושיחות האחדות הסתיימו לאחר מכן ללא הסכמה, בלי פגישות נוספות מתוכננות כרגע ובלי דיווח על איראן (ynet, יום ראשון אחר הצהריים). לא דווח על החלטה לתקוף.",
    "weight_pts": 0.84,
-   "time_utc": "2026-11-29T10:26:00Z",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916431"
+   "time_utc": "2026-11-29T13:42:27Z",
+   "link": "https://www.ynetnews.com/category/3082"
   },
   {
    "key": "casualties",
@@ -3361,8 +3385,8 @@
    "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
    "outcome": "November 30",
    "date_utc": "2026-12-01T04:59:00Z",
-   "market_pct": 0.85,
-   "watch_pct": 0.7,
+   "market_pct": 1.05,
+   "watch_pct": 0.8,
    "range_pct": [
     0.1,
     1.5
@@ -3408,9 +3432,9 @@
    "F7_0": 8.6,
    "L0": 27.5,
    "created_utc": "2026-11-24T20:00:00Z",
-   "prev_watch_pct": 0.9,
-   "updated_utc": "2026-11-29T12:31:41Z",
-   "prev_market_pct": 1.15,
+   "prev_watch_pct": 0.7,
+   "updated_utc": "2026-11-29T13:42:27Z",
+   "prev_market_pct": 0.85,
    "tickets": [
     {
      "day": "2026-11-24",
@@ -3420,8 +3444,8 @@
      "entry": 95.95,
      "ours": 2.1,
      "stake": 100,
-     "value": 103.34,
-     "pl": 3.34
+     "value": 103.13,
+     "pl": 3.13
     },
     {
      "day": "2026-11-25",
@@ -3431,8 +3455,8 @@
      "entry": 96.0,
      "ours": 2.2,
      "stake": 100,
-     "value": 103.28,
-     "pl": 3.28
+     "value": 103.07,
+     "pl": 3.07
     },
     {
      "day": "2026-11-26",
@@ -3442,8 +3466,8 @@
      "entry": 96.35,
      "ours": 2.2,
      "stake": 100,
-     "value": 102.91,
-     "pl": 2.91
+     "value": 102.7,
+     "pl": 2.7
     },
     {
      "day": "2026-11-27",
@@ -3453,8 +3477,8 @@
      "entry": 96.95,
      "ours": 2.0,
      "stake": 100,
-     "value": 102.27,
-     "pl": 2.27
+     "value": 102.06,
+     "pl": 2.06
     },
     {
      "day": "2026-11-28",
@@ -3464,8 +3488,8 @@
      "entry": 96.85,
      "ours": 1.8,
      "stake": 100,
-     "value": 102.37,
-     "pl": 2.37
+     "value": 102.17,
+     "pl": 2.17
     }
    ],
    "snaps": [
@@ -3568,24 +3592,24 @@
    ],
    "next24": {
     "up": 24,
-    "down": 44,
-    "flat": 32,
+    "down": 50,
+    "flat": 26,
     "call": "down"
    },
    "trade": {
     "call": "Stay out",
     "side": "No",
-    "ev_pct": -0.2,
-    "price": 99.15,
+    "ev_pct": -0.3,
+    "price": 98.95,
     "note": ""
    },
    "score": {
     "dir_calls": 12,
     "dir_hits": 7,
-    "pl_all": 14.17,
+    "pl_all": 13.13,
     "pl_buy_only": 0.0,
     "n_tickets": 5,
-    "first_pl": 3.34
+    "first_pl": 3.13
    }
   },
   {
@@ -3598,10 +3622,10 @@
    "outcome": "December 31",
    "date_utc": "2027-01-01T04:59:00Z",
    "market_pct": 11.5,
-   "watch_pct": 10.0,
+   "watch_pct": 10.6,
    "range_pct": [
-    6.6,
-    13.4
+    7.2,
+    14.0
    ],
    "why": "Trump has framed the next decision as 'after the beginning of the year', so most of the major-strike risk lies after the deadline; even if a campaign starts in December, Iran kept airspace open in the July and September US-only rounds. Only a joint Israeli strike on Tehran makes closure likely, so we are a few points below the market.",
    "models": [
@@ -3644,8 +3668,8 @@
    "F7_0": 8.6,
    "L0": 27.5,
    "created_utc": "2026-11-24T20:00:00Z",
-   "prev_watch_pct": 10.7,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 10.0,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 11.5,
    "tickets": [
     {
@@ -3814,15 +3838,15 @@
     }
    ],
    "next24": {
-    "up": 43,
-    "down": 43,
+    "up": 44,
+    "down": 42,
     "flat": 14,
     "call": "up"
    },
    "trade": {
-    "call": "Lean No",
+    "call": "Stay out",
     "side": "No",
-    "ev_pct": 1.1,
+    "ev_pct": 0.4,
     "price": 88.5,
     "note": ""
    },
@@ -3891,8 +3915,8 @@
    "F7_0": 8.6,
    "L0": 27.5,
    "created_utc": "2026-11-24T20:00:00Z",
-   "prev_watch_pct": 1.2,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 1.1,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 1.25,
    "snaps": [
     {
@@ -3994,8 +4018,8 @@
    ],
    "next24": {
     "up": 20,
-    "down": 56,
-    "flat": 24,
+    "down": 57,
+    "flat": 23,
     "call": "down"
    },
    "trade": {
@@ -4081,10 +4105,10 @@
    "outcome": "December 31",
    "date_utc": "2027-01-01T04:59:00Z",
    "market_pct": 15.5,
-   "watch_pct": 14.5,
+   "watch_pct": 15.3,
    "range_pct": [
-    7.6,
-    21.4
+    8.4,
+    22.2
    ],
    "why": "A joint US-Israeli campaign in December is plausible given Netanyahu's pressure, and if Iran hits Israel a short closure of up to 12 h would count; but Trump points to a decision after New Year and Iran avoided hitting Israel in the Jul-Sep rounds. We are a few points below the market, which already fell from ~28% to 17.5% on the delay reports.",
    "models": [
@@ -4127,8 +4151,8 @@
    "F7_0": 8.6,
    "L0": 27.5,
    "created_utc": "2026-11-24T20:00:00Z",
-   "prev_watch_pct": 15.4,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 14.5,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 15.5,
    "tickets": [
     {
@@ -4297,15 +4321,15 @@
     }
    ],
    "next24": {
-    "up": 41,
-    "down": 46,
+    "up": 42,
+    "down": 44,
     "flat": 13,
     "call": "down"
    },
    "trade": {
-    "call": "Lean No",
+    "call": "Stay out",
     "side": "No",
-    "ev_pct": 0.6,
+    "ev_pct": -0.4,
     "price": 84.5,
     "note": ""
    },
@@ -4375,8 +4399,8 @@
    "L0": 27.5,
    "created_utc": "2026-11-24T20:00:00Z",
    "prev_watch_pct": 98.7,
-   "updated_utc": "2026-11-29T12:31:41Z",
-   "prev_market_pct": 98.75,
+   "updated_utc": "2026-11-29T13:42:27Z",
+   "prev_market_pct": 98.6,
    "tickets": [
     {
      "day": "2026-11-24",
@@ -4533,9 +4557,9 @@
     }
    ],
    "next24": {
-    "up": 67,
+    "up": 68,
     "down": 18,
-    "flat": 15,
+    "flat": 14,
     "call": "up"
    },
    "trade": {
@@ -4564,10 +4588,10 @@
    "outcome": "December 15",
    "date_utc": "2026-12-15T20:29:00Z",
    "market_pct": 88.5,
-   "watch_pct": 89.5,
+   "watch_pct": 88.8,
    "range_pct": [
-    85.0,
-    94.0
+    84.3,
+    93.3
    ],
    "why": "The market keeps pricing a ~10-15%/month break hazard that has not materialised since July; the main risk is a joint US-Israeli campaign, which Washington has pushed back. We sit ~8 points above the market but keep Netanyahu/Mossad pressure and a caretaker government as real tail risks.",
    "models": [
@@ -4610,9 +4634,9 @@
    "F7_0": 8.6,
    "L0": 27.5,
    "created_utc": "2026-11-24T20:00:00Z",
-   "prev_watch_pct": 88.8,
-   "updated_utc": "2026-11-29T12:31:41Z",
-   "prev_market_pct": 89.0,
+   "prev_watch_pct": 89.5,
+   "updated_utc": "2026-11-29T13:42:27Z",
+   "prev_market_pct": 88.5,
    "tickets": [
     {
      "day": "2026-11-24",
@@ -4780,15 +4804,15 @@
     }
    ],
    "next24": {
-    "up": 49,
+    "up": 48,
     "down": 37,
-    "flat": 14,
+    "flat": 15,
     "call": "up"
    },
    "trade": {
-    "call": "Lean Yes",
+    "call": "Stay out",
     "side": "Yes",
-    "ev_pct": 0.6,
+    "ev_pct": -0.2,
     "price": 88.5,
     "note": ""
    },
@@ -4811,10 +4835,10 @@
    "outcome": "December 31",
    "date_utc": "2026-12-31T20:29:00Z",
    "market_pct": 78.5,
-   "watch_pct": 80.2,
+   "watch_pct": 78.9,
    "range_pct": [
-    73.7,
-    86.7
+    72.4,
+    85.4
    ],
    "why": "Most major-strike risk sits after New Year per Trump, and Israel would most likely act jointly; Eisenkot's coalition talks and IDF's 'no urgency' briefing lower unilateral odds. We are ~9 points above the market, which has systematically overpriced breaks on earlier rungs.",
    "models": [
@@ -4857,8 +4881,8 @@
    "F7_0": 8.6,
    "L0": 27.5,
    "created_utc": "2026-11-24T20:00:00Z",
-   "prev_watch_pct": 78.8,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 80.2,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 78.5,
    "tickets": [
     {
@@ -5027,15 +5051,15 @@
     }
    ],
    "next24": {
-    "up": 48,
-    "down": 40,
+    "up": 47,
+    "down": 42,
     "flat": 12,
     "call": "up"
    },
    "trade": {
-    "call": "Lean Yes",
+    "call": "Stay out",
     "side": "Yes",
-    "ev_pct": 1.5,
+    "ev_pct": -0.1,
     "price": 78.5,
     "note": ""
    },
@@ -5057,11 +5081,11 @@
    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
    "outcome": "November 22",
    "date_utc": "2026-12-01T20:29:00Z",
-   "market_pct": 81.0,
-   "watch_pct": 61.4,
+   "market_pct": 80.5,
+   "watch_pct": 61.0,
    "range_pct": [
-    52.4,
-    70.4
+    52.0,
+    70.0
    ],
    "why": "Pays Yes only if no US air or missile strike hits Iranian land from 18 Nov through 1 Dec. The last confirmed US strike was 17 Nov (Qeshm); Iran itself blamed the 20 Nov Qeshm blast on ordnance disposal. Iranian attacks on Bahrain, Kuwait or tankers and blockade actions at sea do not break it. Half the window is already clean; the risk is a US reprisal in the next week.",
    "models": [
@@ -5096,9 +5120,9 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:57:46Z",
-   "prev_watch_pct": 61.0,
-   "updated_utc": "2026-11-29T12:31:41Z",
-   "prev_market_pct": 80.5,
+   "prev_watch_pct": 61.4,
+   "updated_utc": "2026-11-29T13:42:27Z",
+   "prev_market_pct": 81.0,
    "snaps": [
     {
      "t": "2026-11-24T20:00:00Z",
@@ -5206,8 +5230,8 @@
    "trade": {
     "call": "Buy No",
     "side": "No",
-    "ev_pct": 97.9,
-    "price": 19.0,
+    "ev_pct": 95.0,
+    "price": 19.5,
     "note": ""
    },
    "tickets": [
@@ -5219,8 +5243,8 @@
      "entry": 51.5,
      "ours": 56.7,
      "stake": 100,
-     "value": 157.28,
-     "pl": 57.28
+     "value": 156.31,
+     "pl": 56.31
     },
     {
      "day": "2026-11-26",
@@ -5230,8 +5254,8 @@
      "entry": 51.5,
      "ours": 54.5,
      "stake": 100,
-     "value": 157.28,
-     "pl": 57.28
+     "value": 156.31,
+     "pl": 56.31
     },
     {
      "day": "2026-11-27",
@@ -5241,8 +5265,8 @@
      "entry": 40.5,
      "ours": 52.8,
      "stake": 100,
-     "value": 46.91,
-     "pl": -53.09
+     "value": 48.15,
+     "pl": -51.85
     },
     {
      "day": "2026-11-28",
@@ -5252,8 +5276,8 @@
      "entry": 34.5,
      "ours": 54.3,
      "stake": 100,
-     "value": 55.07,
-     "pl": -44.93
+     "value": 56.52,
+     "pl": -43.48
     },
     {
      "day": "2026-11-29",
@@ -5263,17 +5287,17 @@
      "entry": 29.0,
      "ours": 57.7,
      "stake": 100,
-     "value": 65.52,
-     "pl": -34.48
+     "value": 67.24,
+     "pl": -32.76
     }
    ],
    "score": {
     "dir_calls": 12,
     "dir_hits": 1,
-    "pl_all": -17.94,
-    "pl_buy_only": -79.41,
+    "pl_all": -15.47,
+    "pl_buy_only": -76.24,
     "n_tickets": 5,
-    "first_pl": 57.28
+    "first_pl": 56.31
    }
   },
   {
@@ -5285,11 +5309,11 @@
    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
    "outcome": "November 30",
    "date_utc": "2026-12-01T04:59:00Z",
-   "market_pct": 85.5,
-   "watch_pct": 63.1,
+   "market_pct": 82.5,
+   "watch_pct": 61.0,
    "range_pct": [
-    53.1,
-    73.1
+    51.0,
+    71.0
    ],
    "why": "Same strict test: any 14 straight days with no US strike on Iranian land, starting by 30 Nov. The current clean run started 18 Nov. In this war 7 of 10 gaps between US land strikes ran past 14 days, though none did in the Oct–Nov reprisal run. About 70%, slightly above the market.",
    "models": [
@@ -5324,8 +5348,8 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:57:46Z",
-   "prev_watch_pct": 62.7,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 63.1,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 85.5,
    "tickets": [
     {
@@ -5336,8 +5360,8 @@
      "entry": 35.5,
      "ours": 62.2,
      "stake": 100,
-     "value": 40.85,
-     "pl": -59.15
+     "value": 49.3,
+     "pl": -50.7
     },
     {
      "day": "2026-11-25",
@@ -5347,8 +5371,8 @@
      "entry": 66.5,
      "ours": 69.2,
      "stake": 100,
-     "value": 128.57,
-     "pl": 28.57
+     "value": 124.06,
+     "pl": 24.06
     },
     {
      "day": "2026-11-26",
@@ -5358,8 +5382,8 @@
      "entry": 32.5,
      "ours": 66.2,
      "stake": 100,
-     "value": 44.62,
-     "pl": -55.38
+     "value": 53.85,
+     "pl": -46.15
     },
     {
      "day": "2026-11-27",
@@ -5369,8 +5393,8 @@
      "entry": 24.5,
      "ours": 62.2,
      "stake": 100,
-     "value": 59.18,
-     "pl": -40.82
+     "value": 71.43,
+     "pl": -28.57
     },
     {
      "day": "2026-11-28",
@@ -5380,8 +5404,8 @@
      "entry": 26.5,
      "ours": 58.8,
      "stake": 100,
-     "value": 54.72,
-     "pl": -45.28
+     "value": 66.04,
+     "pl": -33.96
     },
     {
      "day": "2026-11-29",
@@ -5391,8 +5415,8 @@
      "entry": 22.5,
      "ours": 60.9,
      "stake": 100,
-     "value": 64.44,
-     "pl": -35.56
+     "value": 77.78,
+     "pl": -22.22
     }
    ],
    "snaps": [
@@ -5502,17 +5526,17 @@
    "trade": {
     "call": "Buy No",
     "side": "No",
-    "ev_pct": 146.0,
-    "price": 14.5,
+    "ev_pct": 116.7,
+    "price": 17.5,
     "note": ""
    },
    "score": {
     "dir_calls": 12,
     "dir_hits": 2,
-    "pl_all": -207.62,
-    "pl_buy_only": -180.81,
+    "pl_all": -157.54,
+    "pl_buy_only": -135.45,
     "n_tickets": 6,
-    "first_pl": -59.15
+    "first_pl": -50.7
    }
   },
   {
@@ -5524,11 +5548,11 @@
    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
    "outcome": "December 31",
    "date_utc": "2027-01-01T04:59:00Z",
-   "market_pct": 93.5,
-   "watch_pct": 84.8,
+   "market_pct": 94.5,
+   "watch_pct": 85.2,
    "range_pct": [
-    77.3,
-    92.3
+    77.7,
+    92.7
    ],
    "why": "Five more weeks for a 14-day clean run to start. Even with a reprisal or two, a clean fortnight before year-end is likely unless a major campaign starts in December, which Trump has signalled is after the new year. About 87%.",
    "models": [
@@ -5563,8 +5587,8 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:57:46Z",
-   "prev_watch_pct": 84.6,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 84.8,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 93.5,
    "tickets": [
     {
@@ -5575,8 +5599,8 @@
      "entry": 79.0,
      "ours": 87.6,
      "stake": 100,
-     "value": 118.35,
-     "pl": 18.35
+     "value": 119.62,
+     "pl": 19.62
     },
     {
      "day": "2026-11-25",
@@ -5586,8 +5610,8 @@
      "entry": 83.5,
      "ours": 86.5,
      "stake": 100,
-     "value": 111.98,
-     "pl": 11.98
+     "value": 113.17,
+     "pl": 13.17
     },
     {
      "day": "2026-11-26",
@@ -5597,8 +5621,8 @@
      "entry": 84.0,
      "ours": 85.1,
      "stake": 100,
-     "value": 111.31,
-     "pl": 11.31
+     "value": 112.5,
+     "pl": 12.5
     },
     {
      "day": "2026-11-27",
@@ -5608,8 +5632,8 @@
      "entry": 13.5,
      "ours": 82.3,
      "stake": 100,
-     "value": 48.15,
-     "pl": -51.85
+     "value": 40.74,
+     "pl": -59.26
     },
     {
      "day": "2026-11-28",
@@ -5619,8 +5643,8 @@
      "entry": 14.5,
      "ours": 80.8,
      "stake": 100,
-     "value": 44.83,
-     "pl": -55.17
+     "value": 37.93,
+     "pl": -62.07
     },
     {
      "day": "2026-11-29",
@@ -5630,8 +5654,8 @@
      "entry": 9.5,
      "ours": 83.7,
      "stake": 100,
-     "value": 68.42,
-     "pl": -31.58
+     "value": 57.89,
+     "pl": -42.11
     }
    ],
    "snaps": [
@@ -5733,25 +5757,25 @@
     }
    ],
    "next24": {
-    "up": 24,
-    "down": 61,
+    "up": 23,
+    "down": 63,
     "flat": 14,
     "call": "down"
    },
    "trade": {
     "call": "Buy No",
     "side": "No",
-    "ev_pct": 117.1,
-    "price": 6.5,
+    "ev_pct": 146.7,
+    "price": 5.5,
     "note": ""
    },
    "score": {
     "dir_calls": 12,
     "dir_hits": 3,
-    "pl_all": -96.96,
-    "pl_buy_only": 18.35,
+    "pl_all": -118.15,
+    "pl_buy_only": 19.62,
     "n_tickets": 6,
-    "first_pl": 18.35
+    "first_pl": 19.62
    }
   },
   {
@@ -5763,11 +5787,11 @@
    "slug": "major-airlines-suspend-ben-gurion-flights-byptptpt",
    "outcome": "November 30",
    "date_utc": "2026-12-01T04:59:00Z",
-   "market_pct": 2.25,
-   "watch_pct": 1.5,
+   "market_pct": 1.8,
+   "watch_pct": 1.4,
    "range_pct": [
-    0.6,
-    2.4
+    0.5,
+    2.3
    ],
    "why": "The rules are strict: at least 3 of Delta, United, Lufthansa, Air France and BA must each stop every Tel Aviv flight for 14 days in a row, overlapping by 30 Nov. Partial cuts (like Lufthansa's no-overnight rule or BA's route trims) don't count. That basically needs a major campaign within about 5 days, which the White House has signalled is unlikely. Below the thin, noisy market.",
    "models": [
@@ -5809,9 +5833,9 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:52:58Z",
-   "prev_watch_pct": 1.7,
-   "updated_utc": "2026-11-29T12:31:41Z",
-   "prev_market_pct": 2.75,
+   "prev_watch_pct": 1.5,
+   "updated_utc": "2026-11-29T13:42:27Z",
+   "prev_market_pct": 2.25,
    "tickets": [
     {
      "day": "2026-11-24",
@@ -5821,8 +5845,8 @@
      "entry": 91.5,
      "ours": 4.3,
      "stake": 100,
-     "value": 106.83,
-     "pl": 6.83
+     "value": 107.32,
+     "pl": 7.32
     },
     {
      "day": "2026-11-25",
@@ -5832,8 +5856,8 @@
      "entry": 92.5,
      "ours": 4.1,
      "stake": 100,
-     "value": 105.68,
-     "pl": 5.68
+     "value": 106.16,
+     "pl": 6.16
     },
     {
      "day": "2026-11-26",
@@ -5843,8 +5867,8 @@
      "entry": 94.0,
      "ours": 3.9,
      "stake": 100,
-     "value": 103.99,
-     "pl": 3.99
+     "value": 104.47,
+     "pl": 4.47
     },
     {
      "day": "2026-11-27",
@@ -5854,8 +5878,8 @@
      "entry": 91.55,
      "ours": 3.8,
      "stake": 100,
-     "value": 106.77,
-     "pl": 6.77
+     "value": 107.26,
+     "pl": 7.26
     },
     {
      "day": "2026-11-28",
@@ -5865,8 +5889,8 @@
      "entry": 93.25,
      "ours": 3.6,
      "stake": 100,
-     "value": 104.83,
-     "pl": 4.83
+     "value": 105.31,
+     "pl": 5.31
     },
     {
      "day": "2026-11-29",
@@ -5876,8 +5900,8 @@
      "entry": 94.45,
      "ours": 2.3,
      "stake": 100,
-     "value": 103.49,
-     "pl": 3.49
+     "value": 103.97,
+     "pl": 3.97
     }
    ],
    "snaps": [
@@ -5979,25 +6003,25 @@
     }
    ],
    "next24": {
-    "up": 14,
-    "down": 75,
-    "flat": 11,
+    "up": 15,
+    "down": 70,
+    "flat": 15,
     "call": "down"
    },
    "trade": {
     "call": "Stay out",
     "side": "No",
-    "ev_pct": 0.3,
-    "price": 97.75,
+    "ev_pct": -0.1,
+    "price": 98.2,
     "note": ""
    },
    "score": {
     "dir_calls": 12,
     "dir_hits": 8,
-    "pl_all": 31.59,
-    "pl_buy_only": 19.28,
+    "pl_all": 34.49,
+    "pl_buy_only": 20.74,
     "n_tickets": 6,
-    "first_pl": 6.83
+    "first_pl": 7.32
    }
   },
   {
@@ -6009,11 +6033,11 @@
    "slug": "major-airlines-suspend-ben-gurion-flights-byptptpt",
    "outcome": "December 31",
    "date_utc": "2027-01-01T04:59:00Z",
-   "market_pct": 21.5,
-   "watch_pct": 17.4,
+   "market_pct": 22.0,
+   "watch_pct": 18.6,
    "range_pct": [
-    12.5,
-    22.3
+    13.7,
+    23.5
    ],
    "why": "Needs a major campaign that closes Israeli airspace or scares 3 of the 5 named airlines into a full 14-day halt. In Jun 2025 and Feb 2026 all five stopped for weeks; in the Jul–Sep 2026 US-only rounds they didn't. Our major-campaign odds by year-end times about 60% gives roughly 19%. The market (~31%) trades on a $7k book and has swung 18–46% this month.",
    "models": [
@@ -6055,9 +6079,9 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:52:58Z",
-   "prev_watch_pct": 18.7,
-   "updated_utc": "2026-11-29T12:31:41Z",
-   "prev_market_pct": 22.0,
+   "prev_watch_pct": 17.4,
+   "updated_utc": "2026-11-29T13:42:27Z",
+   "prev_market_pct": 21.5,
    "tickets": [
     {
      "day": "2026-11-24",
@@ -6067,8 +6091,8 @@
      "entry": 74.0,
      "ours": 17.8,
      "stake": 100,
-     "value": 106.08,
-     "pl": 6.08
+     "value": 105.41,
+     "pl": 5.41
     },
     {
      "day": "2026-11-25",
@@ -6078,8 +6102,8 @@
      "entry": 70.5,
      "ours": 18.8,
      "stake": 100,
-     "value": 111.35,
-     "pl": 11.35
+     "value": 110.64,
+     "pl": 10.64
     },
     {
      "day": "2026-11-26",
@@ -6089,8 +6113,8 @@
      "entry": 73.5,
      "ours": 19.6,
      "stake": 100,
-     "value": 106.8,
-     "pl": 6.8
+     "value": 106.12,
+     "pl": 6.12
     },
     {
      "day": "2026-11-27",
@@ -6100,8 +6124,8 @@
      "entry": 74.5,
      "ours": 20.2,
      "stake": 100,
-     "value": 105.37,
-     "pl": 5.37
+     "value": 104.7,
+     "pl": 4.7
     },
     {
      "day": "2026-11-28",
@@ -6111,8 +6135,8 @@
      "entry": 74.5,
      "ours": 21.6,
      "stake": 100,
-     "value": 105.37,
-     "pl": 5.37
+     "value": 104.7,
+     "pl": 4.7
     },
     {
      "day": "2026-11-29",
@@ -6122,8 +6146,8 @@
      "entry": 73.5,
      "ours": 18.5,
      "stake": 100,
-     "value": 106.8,
-     "pl": 6.8
+     "value": 106.12,
+     "pl": 6.12
     }
    ],
    "snaps": [
@@ -6226,24 +6250,24 @@
    ],
    "next24": {
     "up": 35,
-    "down": 54,
+    "down": 53,
     "flat": 12,
     "call": "down"
    },
    "trade": {
     "call": "Lean No",
     "side": "No",
-    "ev_pct": 4.6,
-    "price": 78.5,
+    "ev_pct": 3.7,
+    "price": 78.0,
     "note": ""
    },
    "score": {
     "dir_calls": 12,
     "dir_hits": 7,
-    "pl_all": 41.77,
-    "pl_buy_only": 36.4,
+    "pl_all": 37.69,
+    "pl_buy_only": 32.99,
     "n_tickets": 6,
-    "first_pl": 6.08
+    "first_pl": 5.41
    }
   },
   {
@@ -6255,11 +6279,11 @@
    "slug": "major-airlines-suspend-ben-gurion-flights-byptptpt",
    "outcome": "January 31, 2027",
    "date_utc": "2027-02-01T04:59:00Z",
-   "market_pct": 40.0,
-   "watch_pct": 31.9,
+   "market_pct": 40.5,
+   "watch_pct": 33.4,
    "range_pct": [
-    24.7,
-    39.1
+    26.2,
+    40.6
    ],
    "why": "Same logic with a month more for a campaign after Trump's 'after the new year' decision point; a suspension that starts by 31 Jan can finish its 14 days later. About 30%, a little below the 38% market.",
    "models": [
@@ -6301,9 +6325,9 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:52:58Z",
-   "prev_watch_pct": 33.3,
-   "updated_utc": "2026-11-29T12:31:41Z",
-   "prev_market_pct": 39.5,
+   "prev_watch_pct": 31.9,
+   "updated_utc": "2026-11-29T13:42:27Z",
+   "prev_market_pct": 40.0,
    "tickets": [
     {
      "day": "2026-11-24",
@@ -6313,8 +6337,8 @@
      "entry": 58.0,
      "ours": 29.2,
      "stake": 100,
-     "value": 103.45,
-     "pl": 3.45
+     "value": 102.59,
+     "pl": 2.59
     },
     {
      "day": "2026-11-25",
@@ -6324,8 +6348,8 @@
      "entry": 62.0,
      "ours": 29.9,
      "stake": 100,
-     "value": 96.77,
-     "pl": -3.23
+     "value": 95.97,
+     "pl": -4.03
     },
     {
      "day": "2026-11-26",
@@ -6335,8 +6359,8 @@
      "entry": 57.5,
      "ours": 33.3,
      "stake": 100,
-     "value": 104.35,
-     "pl": 4.35
+     "value": 103.48,
+     "pl": 3.48
     },
     {
      "day": "2026-11-27",
@@ -6346,8 +6370,8 @@
      "entry": 57.5,
      "ours": 34.5,
      "stake": 100,
-     "value": 104.35,
-     "pl": 4.35
+     "value": 103.48,
+     "pl": 3.48
     },
     {
      "day": "2026-11-28",
@@ -6357,8 +6381,8 @@
      "entry": 60.0,
      "ours": 35.6,
      "stake": 100,
-     "value": 100.0,
-     "pl": 0.0
+     "value": 99.17,
+     "pl": -0.83
     },
     {
      "day": "2026-11-29",
@@ -6368,8 +6392,8 @@
      "entry": 58.5,
      "ours": 32.0,
      "stake": 100,
-     "value": 102.56,
-     "pl": 2.56
+     "value": 101.71,
+     "pl": 1.71
     }
    ],
    "snaps": [
@@ -6472,24 +6496,24 @@
    ],
    "next24": {
     "up": 35,
-    "down": 56,
+    "down": 55,
     "flat": 10,
     "call": "down"
    },
    "trade": {
-    "call": "Buy No",
+    "call": "Lean No",
     "side": "No",
-    "ev_pct": 12.6,
-    "price": 60.0,
+    "ev_pct": 11.0,
+    "price": 59.5,
     "note": ""
    },
    "score": {
     "dir_calls": 12,
     "dir_hits": 3,
-    "pl_all": 11.48,
-    "pl_buy_only": 11.48,
+    "pl_all": 6.4,
+    "pl_buy_only": 7.23,
     "n_tickets": 6,
-    "first_pl": 3.45
+    "first_pl": 2.59
    }
   },
   {
@@ -6502,10 +6526,10 @@
    "outcome": "December 31",
    "date_utc": "2027-01-01T04:59:00Z",
    "market_pct": 5.5,
-   "watch_pct": 3.2,
+   "watch_pct": 3.3,
    "range_pct": [
-    2.5,
-    3.9
+    2.6,
+    4.0
    ],
    "why": "Saudi Arabia has never closed the whole Jeddah FIR, even after ~30 days of Houthi attacks on Riyadh airport since September (18 dead in October) and during the Jun 2025 and Feb 2026 wars – it uses local airport closures and NOTAMs instead. A full closure needs Iran to strike Saudi Arabia hard in a renewed war. About 3%.",
    "models": [
@@ -6547,8 +6571,8 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:52:58Z",
-   "prev_watch_pct": 3.3,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 3.2,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 5.5,
    "tickets": [
     {
@@ -6725,7 +6749,7 @@
    "trade": {
     "call": "Lean No",
     "side": "No",
-    "ev_pct": 1.9,
+    "ev_pct": 1.8,
     "price": 94.5,
     "note": ""
    },
@@ -6748,10 +6772,10 @@
    "outcome": "Yes",
    "date_utc": "2027-01-01T04:59:00Z",
    "market_pct": 5.5,
-   "watch_pct": 3.5,
+   "watch_pct": 3.7,
    "range_pct": [
-    2.8,
-    4.2
+    3.0,
+    4.4
    ],
    "why": "Counts only a US offensive meant to take and hold Iranian ground – an island seizure (Kharg, Abu Musa, the Tunbs) would count; air strikes don't. No ground operation in 9 months of war, Trump's decision is pushed to after the new year, and the Kharg island market sits at 3%. About 3%, below the 6% market, which has been falling (24% in July, 15% in Sep, 11.5% early Nov).",
    "models": [
@@ -6793,8 +6817,8 @@
    "F7_0": 9.17,
    "L0": 28.52,
    "created_utc": "2026-11-24T21:52:58Z",
-   "prev_watch_pct": 3.6,
-   "updated_utc": "2026-11-29T12:31:41Z",
+   "prev_watch_pct": 3.5,
+   "updated_utc": "2026-11-29T13:42:27Z",
    "prev_market_pct": 5.5,
    "tickets": [
     {
@@ -6971,7 +6995,7 @@
    "trade": {
     "call": "Lean No",
     "side": "No",
-    "ev_pct": 1.6,
+    "ev_pct": 1.4,
     "price": 94.5,
     "note": ""
    },
@@ -6985,11 +7009,11 @@
    }
   }
  ],
- "summary_he": "אין סימן לתקיפה גדולה של ארה\"ב או ישראל באיראן ביממה הקרובה. הסיבה העיקרית: עדיין אין פקודת תקיפה, הוראת עזיבה של השגרירות, שינוי בהנחיות פיקוד העורף או ירי איראני חדש מאומת, והשוק לסגירה מלאה של המרחב האווירי של איראן עד 30 בנובמבר ירד ל-0.85% (היה 1.15%); חיל הים האיראני הזהיר ספינות בסביבות 14:15 שעון ישראל שהבטחות ארה\"ב אינן מבטיחות מעבר בטוח בהורמוז – איום, לא תקיפה מאומתת. הבא למעקב: כל דיווח על התנאי המדווח של נתניהו בדבר \"אירוע ביטחוני רגיש\" בשיחות האחדות, וכל תגובה אמריקאית לטענות איראן על סירת הדייגים והמוקשים. ההערכה המרכזית ל-24 שעות 1.66% (היה 1.90%), מתחת לסף ההתרעה של 7%; נבדק ב-14:31 שעון ישראל, ללא התרעה.",
+ "summary_he": "אין סימן לתקיפה גדולה של ארה\"ב או ישראל באיראן ביממה הקרובה. הסיבה העיקרית: עדיין אין פקודת תקיפה, הוראת עזיבה של השגרירות, שינוי בהנחיות פיקוד העורף או ירי איראני חדש מאומת; שיחות האחדות בין נתניהו לאייזנקוט הסתיימו ללא הסכמה ובלי דיווח על איראן, והשוק לסגירה מלאה של המרחב האווירי של איראן עד 30 בנובמבר עומד על 1.05% (היה 0.85%) – ההצהרות האיראניות אחר הצהריים היו איומים ורטוריקה, לא תקיפות חדשות. הבא למעקב: כל תגובה אמריקאית לטענות איראן על סירת הדייגים והמוקשים, והאם איראן תממש את איומיה נגד ספינות שעוברות בהורמוז. ההערכה המרכזית ל-24 שעות 1.88% (היה 1.66%), מתחת לסף ההתרעה של 7%; נבדק ב-15:42 שעון ישראל, ללא התרעה.",
  "open_items_he": [
-  "האם שיחות האחדות בין נתניהו לאייזנקוט (שעתיים בקריה הסתיימו בלי דיווח על איראן; גוש אייזנקוט הורה לחברי הכנסת שלו להישאר בארץ לקראת הצבעה אפשרית על ממשלה) יניבו מידע על הדרישה המדווחת של נתניהו לטפל קודם ב\"אירוע ביטחוני רגיש\" מול איראן בעתיד הקרוב; וקבינט הביטחון בערב",
-  "האם ארה\"ב תאשר או תכחיש את טענות איראן על כטב\"מים – התקיפה הלילית על סירת דייגים מול סיריכ והכטב\"ם שאיראן טוענת שהפילה מעל הורמוז במוצאי שבת",
-  "האם איראן תממש את איומיה לשבור את המצור האמריקאי או להשאיר את הורמוז סגור, וכל תגובה אמריקאית, כולל לתקיפת הכטב\"ם הקטלנית על כווית ב-26 בנובמבר",
+  "האם הדרישה המדווחת של נתניהו לטפל קודם ב\"אירוע ביטחוני רגיש\" מול איראן בעתיד הקרוב תעלה שוב, אחרי ששיחות האחדות עם אייזנקוט הסתיימו ללא הסכמה ולא מתוכננות כרגע פגישות נוספות; וקבינט הביטחון בערב",
+  "האם ארה\"ב תאשר או תכחיש את טענות איראן על כטב\"מים – התקיפה הלילית על סירת דייגים מול סיריק והכטב\"ם שאיראן טוענת שהפילה מעל הורמוז במוצאי שבת",
+  "האם איראן תממש את איומיה לשבור את המצור האמריקאי או נגד ספינות שעוברות בהורמוז בלי אישורה (משמרות המהפכה, יום ראשון אחר הצהריים), וכל תגובה אמריקאית, כולל לתקיפת הכטב\"ם הקטלנית על כווית ב-26 בנובמבר",
   "האם UKMTO או מקור עצמאי אחר יאשרו את טענות המוקשים האחרונות של איראן, כולל טענת משמרות המהפכה ששתי מכליות עלו על מוקשים במצר הורמוז ביום ראשון בבוקר",
   "האם שגרירות ארה\"ב תוסיף להתרעה מ-24 בנובמבר הוראת עזיבה מורשית או מחייבת"
  ]
