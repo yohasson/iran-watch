@@ -1,0 +1,29 @@
+name: Assemble dashboard data
+on:
+  push:
+    branches: [main]
+    paths: ["parts/ready.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: assemble-data
+  cancel-in-progress: true
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build data.json and publish to main and gh-pages
+        run: |
+          git config user.name "iran-watch-bot"
+          git config user.email "iran-watch-bot@users.noreply.github.com"
+          mkdir -p /tmp/parts && cp parts/*.json /tmp/parts/ && cp tools/merge_parts.py /tmp/
+          python3 /tmp/merge_parts.py /tmp/parts /tmp/data.json
+          test -f /tmp/data.json || exit 0
+          for br in main gh-pages; do
+            git fetch origin $br && git checkout -B $br origin/$br
+            cp /tmp/data.json data.json && git add data.json
+            git commit -m "Assemble data.json from parts" || echo "no change"
+            for i in 1 2 3; do git push origin $br && break; git pull --rebase origin $br; sleep 5; done
+          done
