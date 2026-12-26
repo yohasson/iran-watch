@@ -1,1 +1,1 @@
-{"started_utc": "2026-12-01T11:08:44Z", "updated_utc": "2026-12-01T11:08:44Z", "stage": "done", "current": "Connection test", "plan": [], "log": [{"t": "2026-12-01T11:08:44Z", "msg": "Publishing connection test"}]}
+{"started_utc": "2026-12-26T20:45:50Z", "updated_utc": "2026-12-26T20:45:50Z", "stage": "started", "current": "Planning the check", "plan": [], "log": [{"t": "2026-12-26T20:45:50Z", "msg": "Check started – planning the sources"}]}
