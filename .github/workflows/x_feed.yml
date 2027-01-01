@@ -1,0 +1,27 @@
+name: Read X accounts
+on:
+  push:
+    branches: [main]
+    paths: ["x/request.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: x-feed
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read X
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: python3 x/x_fetch.py || true
+      - name: Save feed
+        run: |
+          git config user.name "iran-watch-bot"
+          git config user.email "iran-watch-bot@users.noreply.github.com"
+          git add x/feed.json
+          git commit -m "X feed $(date -u +%FT%TZ)" || echo "no change"
+          for i in 1 2 3; do git push origin main && break; git pull --rebase origin main; sleep 5; done
