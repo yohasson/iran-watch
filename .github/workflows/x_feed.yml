@@ -1,4 +1,4 @@
-name: Read X accounts and Telegram channels
+name: Read signal sources (X, Telegram, Truth Social, Bluesky, internet, fires, aircraft, GPS jamming)
 on:
   push:
     branches: [main]
@@ -12,9 +12,12 @@ concurrency:
 jobs:
   read:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Read X
+      - name: Install helper
+        run: pip install --quiet h3 || true
+      - name: Read sources
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: python3 x/x_fetch.py || true
@@ -22,6 +25,6 @@ jobs:
         run: |
           git config user.name "iran-watch-bot"
           git config user.email "iran-watch-bot@users.noreply.github.com"
-          git add x/feed.json
+          git add x/feed.json x/summary.json || true
           git commit -m "X feed $(date -u +%FT%TZ)" || echo "no change"
           for i in 1 2 3; do git push origin main && break; git pull --rebase origin main; sleep 5; done
