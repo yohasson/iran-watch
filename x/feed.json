@@ -1,0 +1,196 @@
+{
+"fetched_utc": "2027-01-01T19:09:55Z",
+"route": "syndication",
+"accounts": [
+{
+"handle": "BarakRavid",
+"who": "Axios – Barak Ravid",
+"tier": "A",
+"used": "BarakRavid",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "JenniferJJacobs",
+"who": "CBS – Jennifer Jacobs",
+"tier": "A",
+"used": "JenniferJJacobs",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "CENTCOM",
+"who": "US Central Command",
+"tier": "A",
+"used": "CENTCOM",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "WhiteHouse",
+"who": "White House",
+"tier": "A",
+"used": "PressSec",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "StateDept",
+"who": "US State Department",
+"tier": "A",
+"used": "StateDept",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "TravelGov",
+"who": "US travel advisories",
+"tier": "A",
+"used": "TravelGov",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "USEmbassyJLM",
+"who": "US Embassy Jerusalem",
+"tier": "A",
+"used": "usembassyjlm",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "FCDOGovUK",
+"who": "UK Foreign Office",
+"tier": "A",
+"used": "FCDOGovUK",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "IDF",
+"who": "IDF Spokesperson (EN)",
+"tier": "A",
+"used": "IDF",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "idfonline",
+"who": "IDF Spokesperson (HE)",
+"tier": "A",
+"used": "idfonline",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "AmitSegal",
+"who": "Channel 12 – Amit Segal",
+"tier": "A",
+"used": "AmitSegal",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "AmichaiStein1",
+"who": "Kan – Amichai Stein",
+"tier": "A",
+"used": "AmichaiStein1",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "Reuters",
+"who": "Reuters",
+"tier": "A",
+"used": "Reuters",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "AP",
+"who": "Associated Press",
+"tier": "A",
+"used": "AP",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "IranIntl_En",
+"who": "Iran International",
+"tier": "A/B",
+"used": "IranIntl_En",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "AJEnglish",
+"who": "Al Jazeera English",
+"tier": "A/B",
+"used": "AJEnglish",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "AJArabic",
+"who": "Al Jazeera Arabic",
+"tier": "A/B",
+"used": "AJArabic",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "UK_MTO",
+"who": "UKMTO",
+"tier": "B",
+"used": "UKMTO",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "flightradar24",
+"who": "Flightradar24",
+"tier": "B",
+"used": "flightradar24",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "CivMilAir",
+"who": "Military flight tracker",
+"tier": "B",
+"used": "CivMilAir",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "Aurora_Intel",
+"who": "OSINT – Aurora Intel",
+"tier": "B",
+"used": "Aurora_Intel",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "OSINTtechnical",
+"who": "OSINT – Technical",
+"tier": "B",
+"used": "OSINTtechnical",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "GeoConfirmed",
+"who": "OSINT – GeoConfirmed",
+"tier": "B",
+"used": "GeoConfirmed",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "Polymarket",
+"who": "Polymarket",
+"tier": "B",
+"used": "Polymarket",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "araghchi",
+"who": "Iran FM Araghchi",
+"tier": "C",
+"used": "araghchi",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "IRIMFA_SPOX",
+"who": "Iran MFA spokesman",
+"tier": "C",
+"used": "IRIMFA_SPOX",
+"status": "error: HTTP Error 429: Too Many Requests"
+},
+{
+"handle": "Tasnimnews_EN",
+"who": "Tasnim (IRGC-linked)",
+"tier": "C",
+"used": "TasnimNews_EN",
+"status": "error: HTTP Error 429: Too Many Requests"
+}
+],
+"ok_accounts": 0
+}
