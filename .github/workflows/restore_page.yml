@@ -1,0 +1,36 @@
+name: Restore dashboard page (undo retirement)
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/restore_page.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: page-patch
+  cancel-in-progress: false
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Put back index.html and sw.js from before the retirement
+        run: |
+          git config user.name "iran-watch-bot"
+          git config user.email "iran-watch-bot@users.noreply.github.com"
+          git fetch origin main gh-pages
+          git checkout -B main origin/main
+          git checkout eef4bb593d4e6311c4cb52bbd8566b430d0221ae^ -- index.html sw.js
+          cp index.html /tmp/index.html
+          git add index.html sw.js
+          git commit -m "Restore dashboard page v8.1 (undo retirement)" || echo "no change"
+          for i in 1 2 3; do git push origin main && break; git pull --rebase origin main; sleep 5; done
+          git checkout -B gh-pages origin/gh-pages
+          RET=$(git log --format=%H -n 1 --grep="Retire page" origin/gh-pages)
+          git checkout "$RET^" -- index.html sw.js
+          cp /tmp/index.html index.html
+          git add index.html sw.js
+          git commit -m "Restore dashboard page v8.1 (undo retirement)" || echo "no change"
+          for i in 1 2 3; do git push origin gh-pages && break; git pull --rebase origin gh-pages; sleep 5; done
