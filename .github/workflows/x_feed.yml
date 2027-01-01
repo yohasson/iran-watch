@@ -1,4 +1,4 @@
-name: Read X accounts
+name: Read X accounts and Telegram channels
 on:
   push:
     branches: [main]

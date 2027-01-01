@@ -51,3 +51,46 @@ res['ok_accounts'] = sum(1 for r in res['accounts'] if r.get('posts'))
 os.makedirs('x', exist_ok=True)
 json.dump(res, open('x/feed.json', 'w'), ensure_ascii=False, indent=0)
 print('accounts with posts:', res['ok_accounts'], 'of', len(ACC))
+
+# ---------------- Telegram (public channel preview pages t.me/s/<name>, no login) ----------------
+import html as _html
+def _strip(s):
+    s = re.sub(r'<br\s*/?>', '\n', s); s = re.sub(r'<[^>]+>', '', s)
+    return _html.unescape(s).strip()
+def tg_read(name):
+    st, page = get('https://t.me/s/' + urllib.parse.quote(name))
+    if 'tgme_widget_message' not in page:
+        return None, 'no public preview (HTTP %s)' % st
+    out = []
+    for blk in re.split(r'<div class="tgme_widget_message_wrap', page)[1:]:
+        pid = re.search(r'data-post="([^"]+)"', blk)
+        tm = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
+        tx = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', blk, re.S)
+        vw = re.search(r'<span class="tgme_widget_message_views">([^<]+)</span>', blk)
+        fw = 'tgme_widget_message_forwarded_from' in blk
+        if not pid: continue
+        out.append({'id': pid.group(1), 'created_at': tm.group(1) if tm else None,
+                    'text': _strip(tx.group(1))[:1500] if tx else '[media only]',
+                    'views': vw.group(1) if vw else None, 'forwarded': fw, 'url': 'https://t.me/' + pid.group(1)})
+    out.reverse()
+    return out, 'ok' if out else 'no posts'
+try:
+    CH = json.load(open('x/telegram.json'))['channels']
+except Exception:
+    CH = []
+res['telegram'] = []
+for c in CH:
+    rec = {'channel': c['name'], 'who': c.get('who'), 'tier': c.get('tier')}
+    for n in [c['name']] + c.get('alt', []):
+        try:
+            posts, note = tg_read(n)
+        except Exception as ex:
+            posts, note = None, 'error: %s' % str(ex)[:160]
+        rec.update(used=n, status=note)
+        if posts:
+            rec['posts'] = posts[:20]; break
+        time.sleep(1)
+    res['telegram'].append(rec); time.sleep(1)
+res['ok_channels'] = sum(1 for r in res['telegram'] if r.get('posts'))
+json.dump(res, open('x/feed.json', 'w'), ensure_ascii=False, indent=0)
+print('telegram channels with posts:', res['ok_channels'], 'of', len(CH))
