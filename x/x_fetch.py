@@ -118,7 +118,7 @@ def ioda_section():
     out = {}
     for grp in d.get('data', []):
         for s in (grp if isinstance(grp, list) else [grp]):
-            v = [x for x in (s.get('values') or []) if x is not None]
+            v = [x for x in (s.get('values') or []) if isinstance(x, (int, float))]
             if len(v) < 10: continue
             base = statistics.median(v[:-6]) if len(v) > 12 else statistics.median(v)
             last = statistics.mean(v[-3:])

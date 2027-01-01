@@ -1,20 +1,84 @@
-{"accounts":[
-{"handle":"reuters.com","who":"Reuters","tier":"A"},
-{"handle":"apnews.com","who":"AP","tier":"A"},
-{"handle":"axios.com","who":"Axios","tier":"A"},
-{"handle":"nytimes.com","who":"New York Times","tier":"A"},
-{"handle":"washingtonpost.com","who":"Washington Post","tier":"A"},
-{"handle":"cnn.com","who":"CNN","tier":"A"},
-{"handle":"bbcnews.bsky.social","who":"BBC News","tier":"A"},
-{"handle":"aljazeera.com","who":"Al Jazeera English","tier":"A/B"},
-{"handle":"timesofisrael.com","who":"Times of Israel","tier":"A"},
-{"handle":"theguardian.com","who":"The Guardian","tier":"A"},
-{"handle":"politico.com","who":"Politico","tier":"A"},
-{"handle":"natashabertrand.bsky.social","who":"CNN – Natasha Bertrand","tier":"A"},
-{"handle":"laurarozen.bsky.social","who":"Laura Rozen (diplomacy)","tier":"A"},
-{"handle":"iranintl.bsky.social","who":"Iran International","tier":"A/B"},
-{"handle":"netblocks.org","who":"NetBlocks (internet outages)","tier":"B"},
-{"handle":"osinttechnical.bsky.social","who":"OSINTtechnical","tier":"B"},
-{"handle":"aurora-intel.bsky.social","who":"Aurora Intel","tier":"B"},
-{"handle":"geoconfirmed.bsky.social","who":"GeoConfirmed","tier":"B"}
-]}
+{
+"accounts": [
+{
+"handle": "reuters.com",
+"who": "Reuters",
+"tier": "A"
+},
+{
+"handle": "apnews.com",
+"who": "AP",
+"tier": "A"
+},
+{
+"handle": "axios.com",
+"who": "Axios",
+"tier": "A"
+},
+{
+"handle": "nytimes.com",
+"who": "New York Times",
+"tier": "A"
+},
+{
+"handle": "washingtonpost.com",
+"who": "Washington Post",
+"tier": "A"
+},
+{
+"handle": "cnn.com",
+"who": "CNN",
+"tier": "A"
+},
+{
+"handle": "aljazeera.com",
+"who": "Al Jazeera English",
+"tier": "A/B"
+},
+{
+"handle": "timesofisrael.com",
+"who": "Times of Israel",
+"tier": "A"
+},
+{
+"handle": "theguardian.com",
+"who": "The Guardian",
+"tier": "A"
+},
+{
+"handle": "politico.com",
+"who": "Politico",
+"tier": "A"
+},
+{
+"handle": "natashabertrand.bsky.social",
+"who": "CNN – Natasha Bertrand",
+"tier": "A"
+},
+{
+"handle": "netblocks.org",
+"who": "NetBlocks (internet outages)",
+"tier": "B"
+},
+{
+"handle": "wsj.com",
+"who": "Wall Street Journal",
+"tier": "A"
+},
+{
+"handle": "bbc.com",
+"who": "BBC",
+"tier": "A"
+},
+{
+"handle": "ft.com",
+"who": "Financial Times",
+"tier": "A"
+},
+{
+"handle": "npr.org",
+"who": "NPR",
+"tier": "A"
+}
+]
+}
