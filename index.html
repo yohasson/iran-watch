@@ -1,1500 +1,292 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="MSRAI_Label_dbd012e0-e600-4c3e-83b7-7d3141c15efc_AI_Disclosure" content="Made with AI">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Iran strike-risk watch with a flight-risk check. Estimates only.">
-<meta property="og:title" content="Iran strike-risk watch">
-<meta property="og:description" content="Hourly estimate of the chance a major US/Israeli strike campaign on Iran starts in the next 24 hours and 7 days, with warning signs and market comparison. Estimates only.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="icon.svg">
-<title>Iran strike-risk watch</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon.svg">
-<meta name="theme-color" content="#1b2b4b">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Iran watch">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iran Strike-Risk Watch</title>
+<link rel="icon" href="icon.svg">
 <style>
-:root{
-  --bg:#eef1f6;--card:#fff;--ink:#16202c;--muted:#5d6878;--line:#e1e5ec;--soft:#f6f8fb;
-  --green:#14894d;--green-bg:#e3f5ea;--amber:#b56a00;--amber-bg:#fff2dc;--red:#cc2a31;--red-bg:#fde8e8;
-  --blue:#2160d4;--blue-bg:#e8f0fd;--violet:#7a3fd1;--teal:#0f8f8c;--pink:#c2367a;
-  --cF:#2160d4;--cE:#7a3fd1;--cM:#0f8f8c;--cL:#c2367a;--cR:#e07a00;
-  --shadow:0 1px 2px rgba(16,24,40,.05),0 4px 14px rgba(16,24,40,.06);
-}
-body.dark{
-  --bg:#0f141b;--card:#18202b;--ink:#e8edf4;--muted:#9aa6b6;--line:#2a3442;--soft:#1e2734;
-  --green-bg:#123323;--amber-bg:#3a2a0f;--red-bg:#3d1719;--blue-bg:#16294a;
-  --green:#3ccf86;--amber:#f0a73a;--red:#ff5d64;--blue:#6aa1ff;
-  --cF:#6aa1ff;--cE:#b48cff;--cM:#35c8c4;--cL:#ff6fae;--cR:#ffab40;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 4px 14px rgba(0,0,0,.25);
-}
-*{box-sizing:border-box}html,body{margin:0}
-body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;font-size:15px;transition:background .2s,color .2s}
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1c1c1c;--mute:#6b6b6b;--line:#e3e3df;--red:#c0392b;--amber:#c98a00;--green:#2e7d4f;--blue:#2457a6}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--card:#1e1e1e;--ink:#ececec;--mute:#9a9a9a;--line:#333;--blue:#7aa7ff}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1040px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:20px;margin:0}h2{font-size:16px;margin:0 0 10px}h3{font-size:14px;margin:14px 0 6px}
+.sub{color:var(--mute);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.big{font-size:54px;font-weight:700;line-height:1}.big small{font-size:20px;font-weight:500}
+.bar{height:10px;background:var(--line);border-radius:5px;position:relative;margin:10px 0 4px}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--blue)}
+.bar b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--red)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.kpi{border:1px solid var(--line);border-radius:8px;padding:8px 10px}.kpi div{font-size:20px;font-weight:600}.kpi span{font-size:12px;color:var(--mute)}
+.pill{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;font-weight:600;color:#fff}
+.p-red{background:var(--red)}.p-amber{background:var(--amber)}.p-green{background:var(--green)}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:6px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mute);font-weight:600}
+.num{text-align:right;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:12px;color:var(--mute);margin:8px 0 3px}
+input,select,textarea{width:100%;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
+button{padding:7px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.row{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.row>*{flex:1;min-width:120px}.row>button{flex:0 0 auto}
+.note{font-size:13px;color:var(--mute)}
+.res{font-size:14px;margin-top:10px;padding:10px;border-radius:8px;border:1px solid var(--line)}
+.alert{border-color:var(--red);color:var(--red);font-weight:600}
+svg{width:100%;height:auto;display:block}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600}
+code,pre{font:12.5px ui-monospace,Consolas,monospace}pre{white-space:pre-wrap;background:var(--bg);padding:8px;border-radius:6px}
 a{color:var(--blue)}
-button{font-family:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px 48px}
-.topbar{position:fixed;left:0;top:0;height:4px;width:100%;z-index:60;overflow:hidden;display:none}
-.topbar.on{display:block}.topbar i{position:absolute;top:0;height:100%;width:35%;background:linear-gradient(90deg,#ffd36a,#ff6a3d);animation:tb 1s ease-in-out infinite}
-@keyframes tb{0%{left:-35%}100%{left:100%}}
-header.hdr{background:linear-gradient(120deg,#1b2b4b 0%,#2a3f74 45%,#6b2f6f 100%);color:#fff;border-radius:0 0 18px 18px;padding:18px 20px 20px;margin:0 -16px 16px;box-shadow:var(--shadow)}
-.hrow{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto}
-h1{font-size:1.55rem;margin:0;letter-spacing:-.3px}
-.sub{opacity:.85;font-size:.88rem;margin-top:3px}
-.hact{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.btnrow{display:flex;gap:8px;align-items:center}
-.btn{background:#fff;color:#1b2b4b;border:0;border-radius:10px;padding:10px 18px;font-size:.95rem;font-weight:700;cursor:pointer;display:inline-flex;gap:8px;align-items:center;box-shadow:0 2px 6px rgba(0,0,0,.15)}
-.btn:hover{transform:translateY(-1px)}.btn:disabled{opacity:.75;cursor:progress;transform:none}
-.btn{white-space:nowrap}.btn.full,.btn.full:disabled{background:#c9ced8;color:#5b6475;box-shadow:none;opacity:1;cursor:pointer}.btn.full:hover{background:#f1c7c7;color:#8a1c1c}.btn.full .spin{display:inline-block;animation:sp .8s linear infinite;border-color:rgba(91,100,117,.3);border-top-color:#5b6475}
-.fprog{display:none;margin:14px 0 18px;background:linear-gradient(135deg,#1f2b4d,#3a2f6b);color:#fff;border-radius:18px;padding:18px 22px;box-shadow:var(--shadow)}.fprog.on{display:block}
-.fhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.ftitle{font-size:1.15rem;font-weight:800}.fsub{font-size:.95rem;opacity:.9;margin-top:3px}.fhr{text-align:end}.fpct{font-size:1.6rem;font-weight:800;line-height:1}.ftime{font-size:.85rem;opacity:.85;margin-top:4px}
-.fprog .fb{height:12px;background:rgba(255,255,255,.2);border-radius:8px;overflow:hidden;margin-top:12px}.fprog .fb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd36a,#ff6a3d);border-radius:8px;transition:width .8s ease}
-.fprog .fs{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}.fprog .fs span{font-size:.8rem;padding:3px 10px;border-radius:10px;background:rgba(255,255,255,.12);opacity:.6}.fprog .fs span.d{opacity:1;background:rgba(34,197,94,.7)}.fprog .fs span.a{background:rgba(255,211,106,.9);color:#1b2b4b;font-weight:700;animation:pz 1.4s ease-in-out infinite}@keyframes pz{50%{filter:brightness(1.2)}}
-.fnow{margin-top:14px;font-size:1.05rem;font-weight:700;display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px}.fnow:empty{display:none}.fnow .dotp{flex:none;width:10px;height:10px;border-radius:50%;background:#ffd36a;animation:pz 1s infinite}
-.fcnt{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.fcnt span{font-size:.85rem;background:rgba(255,255,255,.1);border-radius:10px;padding:4px 10px}.fcnt b{font-weight:800}
-.fcols{display:grid;grid-template-columns:minmax(min(100%,220px),1fr) 2fr;gap:22px;margin-top:16px}.fcol h4{margin:0 0 8px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;opacity:.75}.fnew{text-transform:none;letter-spacing:0;font-weight:400;opacity:.8}
-.fplan{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:1.35}.fplan li{display:flex;gap:8px;padding:4px 0;opacity:.55}.fplan li .ic{flex:none;width:20px}.fplan li.d{opacity:.95}.fplan li.a{opacity:1;font-weight:800;color:#ffd36a}.fplan li.x{opacity:1;color:#fca5a5}
-.flog{font-size:.92rem;line-height:1.45}.flog div{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.1)}.flog div:first-child{font-weight:700}.flog b{opacity:.7;font-weight:500;font-variant-numeric:tabular-nums}
-.fmore{background:none;border:0;color:#ffd36a;text-decoration:underline;cursor:pointer;font:inherit;font-size:.85rem;padding:6px 0}.ffoot{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:.88rem;opacity:.9}
-@media(max-width:760px){.fcols{grid-template-columns:1fr}.fprog{padding:14px}.fpct{font-size:1.3rem}}
-.btn .spin{width:14px;height:14px;border:2px solid rgba(27,43,75,.3);border-top-color:#1b2b4b;border-radius:50%;display:none}
-.btn.busy .spin{display:inline-block;animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
-.ibtn{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:10px;width:40px;height:40px;cursor:pointer;font-size:1.1rem}
-.ibtn:hover{background:rgba(255,255,255,.25)}
-.step{font-size:.85rem;font-weight:600;min-height:1.2em;text-align:right}
-.step.done{color:#9ff0c4}.step.fail{color:#ffc2c2}
-.lastchk{font-size:.8rem;opacity:.9;text-align:right}
-.chip{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.16)}
-.chip .d{width:8px;height:8px;border-radius:50%;background:#3ccf86;box-shadow:0 0 0 0 rgba(60,207,134,.7);animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(60,207,134,.6)}70%{box-shadow:0 0 0 8px rgba(60,207,134,0)}100%{box-shadow:0 0 0 0 rgba(60,207,134,0)}}
-body.updating .fade{opacity:.45;transition:opacity .2s}
-.card,.panel,.hero{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
-.panel{padding:16px 18px;margin-bottom:14px}
-.hrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0 10px}.hrow select{padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:inherit;max-width:100%}.fmore2{padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:inherit;cursor:pointer;font:inherit;font-size:.85rem}
-#hChart svg{width:100%;height:240px;display:block}#hChart .ax{stroke:var(--line)}#hChart text{font-size:10px;fill:var(--muted)}
-.score{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 12px}.score div{background:var(--soft);border-radius:12px;padding:8px 12px;min-width:150px}.score b{display:block;font-size:1.15rem}.score span{font-size:.78rem;color:var(--muted)}
-.call{display:inline-block;font-size:.78rem;font-weight:700;padding:2px 8px;border-radius:9px;white-space:nowrap}.call.buy{background:rgba(22,163,74,.15);color:#15803d}.call.lean{background:var(--blue-bg);color:var(--blue)}.call.out{background:var(--soft);color:var(--muted)}
-.n24{font-size:.8rem;white-space:nowrap}.n24 .u{color:#c2410c}.n24 .d{color:#15803d}.plp{color:#15803d;font-weight:700}.pln{color:#b91c1c;font-weight:700}
-.tk{width:100%;font-size:.82rem;margin-top:8px;border-collapse:collapse}.tk td,.tk th{padding:3px 6px;border-bottom:1px solid var(--line);text-align:start}
-@media(max-width:760px){.hide-s{display:none}}
-
-.panel h3{margin:0 0 10px;font-size:1.02rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.panel h3 .sp{flex:1}
-.meta{color:var(--muted);font-size:.85rem}
-/* hero */
-.hero{padding:22px 24px;margin-bottom:14px;display:block;grid-template-columns:1fr;gap:18px 30px;align-items:center;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0 auto 0 0;width:7px;background:var(--hc,var(--green))}
-.hero .lbl{font-size:.95rem;color:var(--muted);font-weight:600}
-.hero .num{font-size:5.4rem;font-weight:800;letter-spacing:-2px;line-height:1;margin:8px 0 6px;font-variant-numeric:tabular-nums;color:var(--hc,var(--green))}
-.hero .status{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.4px;padding:3px 10px;border-radius:999px;text-transform:uppercase}
-.hero .dist{font-size:1.12rem;font-weight:700;margin-top:10px}
-.hbar{position:relative;height:16px;background:linear-gradient(90deg,var(--green-bg),var(--amber-bg) 70%,var(--red-bg));border-radius:9px;margin:12px 0 4px}
-.hbar .f{position:absolute;left:0;top:0;height:100%;border-radius:9px;transition:width .6s ease}
-.hbar .m{position:absolute;top:-6px;width:3px;height:28px;background:var(--red);border-radius:2px}
-.hbar .pin{position:absolute;top:-7px;width:30px;height:30px;margin-left:-15px;border-radius:50%;border:3px solid var(--card);box-shadow:var(--shadow);transition:left .6s ease}
-.hbl{display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted);direction:ltr}
-.hbar,.chartwrap,.cmp .tr,.mbar,svg{direction:ltr}
-.hero .trend{font-size:1.06rem;font-weight:700;margin-bottom:6px}
-.hero .tsub{font-size:.82rem;color:var(--muted);margin-top:4px}
-/* segmented controls */
-.seg{display:inline-flex;background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:2px}
-.seg button{border:0;background:transparent;color:var(--muted);font-weight:600;font-size:.8rem;padding:5px 10px;border-radius:7px;cursor:pointer}
-.seg button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.tog{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--c);color:var(--c);background:transparent;border-radius:999px;padding:4px 10px;font-size:.8rem;font-weight:700;cursor:pointer}
-.tog.on{background:var(--c);color:#fff}
-.tog i{width:9px;height:9px;border-radius:50%;background:currentColor}
-/* cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-bottom:14px}
-.card{padding:16px;display:flex;flex-direction:column;cursor:pointer;position:relative;transition:transform .12s,box-shadow .12s;border-top:4px solid var(--c)}
-.card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(16,24,40,.12)}
-.card h2{font-size:.88rem;margin:0 0 4px;color:var(--muted);font-weight:600}
-.card .big{font-size:2.3rem;font-weight:800;letter-spacing:-.6px;line-height:1.1;margin-top:4px;color:var(--c);font-variant-numeric:tabular-nums}
-.card .delta{font-size:.84rem;margin-top:2px}
-.card .note{font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:10px}
-.card .more{position:absolute;inset-inline-end:12px;top:12px;font-size:.72rem;color:var(--muted)}
-.card svg{width:100%;height:46px;margin-top:8px}
-.up{color:var(--red)}.down{color:var(--green)}.flat{color:var(--muted)}
-.cd{display:flex;gap:8px;margin-top:8px}
-.cd div{background:var(--soft);border-radius:8px;padding:4px 8px;text-align:center;font-variant-numeric:tabular-nums}
-.cd b{display:block;font-size:1.05rem}.cd span{font-size:.68rem;color:var(--muted)}
-/* charts */
-.flmerge{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}.flmerge .advice{margin-bottom:8px}
-.stack{display:flex;flex-direction:column;gap:14px}.stack .panel{margin-bottom:0;flex:1}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:14px;margin-bottom:14px}
-.chartwrap{position:relative}
-svg.chart{width:100%;max-width:100%;display:block;touch-action:pan-y;overflow:visible}
-.ctitle{font-size:.82rem;font-weight:700;color:var(--muted);margin:2px 0 4px}
-.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--card);border-radius:8px;padding:8px 10px;font-size:.78rem;line-height:1.4;box-shadow:var(--shadow);display:none;z-index:5;white-space:nowrap}
-.tip b{font-size:.82rem}
-.tip i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
-.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-.pinned{margin-top:10px;background:var(--soft);border-radius:10px;padding:10px 12px;font-size:.86rem;display:none}
-.pinned.show{display:block}
-.pinned table td{padding:3px 8px;border:0}
-/* model / what-if */
-.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-bottom:12px}
-.part{background:var(--soft);border-radius:10px;padding:10px 12px;border-left:4px solid var(--c)}
-.part b{display:block;font-size:1.35rem;color:var(--c)}
-.part span{font-size:.78rem;color:var(--muted)}
-.pr-row{cursor:pointer}.pr-row td:first-child small{display:block;opacity:.65;font-size:.72rem}.pr-ex td{background:var(--soft);font-size:.8rem;line-height:1.4}.pr-ex ul{margin:4px 0 0 16px;padding:0}.pr-ex .mods{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}.pr-ex .mods span{background:var(--card,#fff);border:1px solid var(--line);border-radius:8px;padding:1px 6px;font-size:.72rem}.gapb{font-weight:700;border-radius:8px;padding:1px 6px;font-size:.75rem}.ours{font-weight:700}.prnew{font-size:.65rem;background:var(--blue);color:#fff;border-radius:6px;padding:0 5px;margin-inline-start:4px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:14px;padding:4px 10px;font-size:.8rem;cursor:pointer}.chips button.on{background:var(--blue);border-color:var(--blue);color:#fff}.chips button.dn.on{background:var(--green);border-color:var(--green)}
-.wi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px 20px}
-.wi label{font-size:.85rem;font-weight:600;display:flex;justify-content:space-between}
-.wi input[type=range]{width:100%;accent-color:var(--blue)}
-.wiout{margin-top:12px;display:flex;flex-wrap:wrap;gap:12px}
-.wiout div{background:var(--soft);border-radius:10px;padding:8px 14px}
-.wiout b{font-size:1.3rem}
-.lnk{background:none;border:0;color:var(--blue);cursor:pointer;font-weight:600;font-size:.82rem;padding:0}
-/* items */
-ul.items{list-style:none;margin:0;padding:0}
-ul.items li{padding:10px 0 10px 12px;border-top:1px solid var(--line);border-left:4px solid var(--ec,var(--line));margin-left:-2px}
-ul.items li:first-child{border-top:0}
-.it-top{font-size:.78rem;color:var(--muted)}
-.eff{display:inline-block;font-size:.72rem;font-weight:700;border-radius:999px;padding:1px 8px;margin-top:4px}
-.e-up{background:var(--red-bg);color:var(--red)}.e-down{background:var(--green-bg);color:var(--green)}.e-flat{background:var(--soft);color:var(--muted)}
-/* markets */
-table{width:100%;border-collapse:collapse;font-size:.88rem}
-th,td{text-align:left;padding:7px 6px;border-top:1px solid var(--line)}
-th{color:var(--muted);font-weight:600;font-size:.78rem;border-top:0;cursor:pointer;user-select:none;white-space:nowrap}
-td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.mbar{height:6px;background:var(--soft);border-radius:4px;margin-top:4px;position:relative}
-.mbar i{position:absolute;left:0;top:0;height:100%;border-radius:4px;background:var(--blue)}
-.badge{display:inline-block;font-size:.74rem;font-weight:700;border-radius:6px;padding:1px 6px}
-ul.open{margin:0;padding-left:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px}
-ul.open li{background:var(--soft);border-radius:10px;padding:9px 12px;font-size:.88rem}
-ul.open li:before{content:"👁 ";}
-.banner{border-radius:12px;padding:11px 16px;margin-bottom:14px;display:flex;gap:12px;align-items:flex-start;font-weight:600}
-.banner .dot{width:12px;height:12px;border-radius:50%;background:currentColor;flex:0 0 auto;margin-top:5px}
-.ok{background:var(--green-bg);color:var(--green)}.warn{background:var(--amber-bg);color:var(--amber)}.bad{background:var(--red-bg);color:var(--red)}.info{background:var(--blue-bg);color:var(--blue)}
-.banner small{display:block;font-weight:500;opacity:.9;margin-top:2px}
-/* modal + drawer */
-.ov{position:fixed;inset:0;background:rgba(10,15,25,.5);z-index:70;display:none;align-items:flex-start;justify-content:center;padding:40px 12px;overflow:auto}
-.ov.show{display:flex}
-.modal{background:var(--card);border-radius:16px;max-width:860px;width:100%;padding:20px 22px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.modal h3{margin:0;font-size:1.15rem}
-.mh{display:flex;gap:10px;align-items:center;margin-bottom:10px;flex-wrap:wrap}.mh .sp{flex:1}
-.x{background:var(--soft);border:0;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:1.1rem;color:var(--ink)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:8px;margin:10px 0}
-.stats div{background:var(--soft);border-radius:10px;padding:8px 10px}
-.stats b{display:block;font-size:1.15rem}.stats span{font-size:.74rem;color:var(--muted)}
-.scroll{max-height:260px;overflow:auto;margin-top:8px}
-.set label{display:block;font-weight:600;font-size:.9rem;margin:14px 0 4px}
-.set input[type=number]{width:110px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--ink);font-size:.95rem}
-.set .hint{font-size:.8rem;color:var(--muted)}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
-.duo>div{min-width:0}
-.duo .sep{border-left:1px dashed var(--line);padding-left:22px}
-.duo .num{font-size:4.6rem}
-.duo .col{display:flex;flex-direction:column}
-.duo .lbl{min-height:2.9em}
-.duo .dist{min-height:2.7em}
-.duo .trend{margin-top:14px;min-height:1.5em}
-.hhead{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-bottom:6px}
-.h7meta{font-size:.85rem;margin-top:6px}
-@media (max-width:640px){.duo{grid-template-columns:1fr}.duo .sep{border-left:0;padding-left:0;border-top:1px dashed var(--line);padding-top:12px;margin-top:12px}.duo .num{font-size:3.8rem}}
-.lights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px}
-.light{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:10px;padding:9px 11px}
-.light .l{width:14px;height:14px;border-radius:50%;flex:0 0 auto;margin-top:3px}
-.light .l.green{background:var(--green);box-shadow:0 0 0 3px var(--green-bg)}.light .l.amber{background:var(--amber);box-shadow:0 0 0 3px var(--amber-bg)}.light .l.red{background:var(--red);box-shadow:0 0 0 3px var(--red-bg);animation:pulse 1.6s infinite}.light .l.grey{background:var(--muted)}
-.light b{display:block;font-size:.88rem}.light span{font-size:.78rem;color:var(--muted)}
-.cmp{display:flex;flex-direction:column;gap:7px}
-.cmp .row{display:grid;grid-template-columns:170px 1fr 54px;gap:10px;align-items:center;font-size:.85rem}
-.cmp .tr{position:relative;height:18px;background:var(--soft);border-radius:6px}
-.cmp .tr i{position:absolute;left:0;top:0;height:100%;border-radius:6px}
-.cmp .tr .al{position:absolute;top:-3px;width:2px;height:24px;background:var(--red)}
-.cmp .row.today{font-weight:800}
-.glh{margin:16px 0 8px;font-size:14px;font-weight:700}.gln{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}.gln li{background:var(--soft,rgba(127,127,127,.08));border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.35}.gln .gm{display:block;font-size:11.5px;opacity:.7;margin-top:2px}.gln .ge{float:right;font-size:11px;font-weight:700;padding:1px 7px;border-radius:9px;margin-inline-start:6px}.ge.up{background:rgba(220,80,40,.15);color:#c2410c}.ge.dn{background:rgba(22,163,74,.15);color:#15803d}.ge.nc{background:rgba(127,127,127,.15)}.glw li{padding:6px 10px}
-.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
-.sum div{background:var(--soft);border-radius:10px;padding:10px 12px}
-.sum b{display:block;font-size:1.3rem;font-variant-numeric:tabular-nums}.sum span{font-size:.76rem;color:var(--muted)}
-.advice{border-radius:12px;padding:12px 14px;font-weight:600;margin-bottom:10px}
-.fl-links{display:flex;flex-wrap:wrap;gap:8px}.fl-links a{background:var(--soft);border-radius:8px;padding:6px 10px;font-size:.85rem;text-decoration:none;font-weight:600}
-.tl-day{font-size:.78rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin:12px 0 4px}
-.set input[type=text],.set input[type=datetime-local]{padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--ink);font-size:.95rem}
-.sbtn{background:var(--blue);color:#fff;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
-body.rtl .hact{align-items:flex-start}body.rtl .step,body.rtl .lastchk{text-align:left}
-body.rtl .hero:before{inset:0 0 0 auto}
-footer{color:var(--muted);font-size:.8rem;margin-top:22px;line-height:1.55}
-footer details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
-footer summary{cursor:pointer;font-weight:700;color:var(--ink)}
-.err{color:var(--red)}
-@media (max-width:640px){.hero{grid-template-columns:1fr}.hero .num{font-size:4.2rem}.hact{align-items:flex-start}.step,.lastchk{text-align:left}.two{grid-template-columns:1fr}}
-/* ---- v8 layout ---- */
-.skip{position:absolute;inset-inline-start:12px;top:-80px;background:var(--card);color:var(--ink);padding:8px 12px;border-radius:8px;z-index:99}.skip:focus{top:8px}
-header.hdr{padding:14px 20px 14px;margin-bottom:12px}
-h1{font-size:1.35rem}
-.hl .sub{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:4px;font-size:.82rem}
-#tick{opacity:.9}
-.ibtn{width:38px;height:38px}
-.verdict{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px 20px;margin-bottom:12px;border-inline-start:7px solid var(--vc,var(--green))}
-.vtop{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.lvl{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 12px;border-radius:999px;background:var(--vc,var(--green));color:#fff}
-.vhead{font-size:1.25rem;font-weight:800;line-height:1.25}
-.vwhy{margin-top:6px;color:var(--ink);font-size:.95rem}
-.vdo{margin-top:8px;font-size:.9rem;font-weight:600;background:var(--soft);border-radius:10px;padding:8px 12px}
-.vdo:empty,.vwhy:empty{display:none}
-.vscale{display:flex;gap:4px;margin-top:10px}
-.vscale span{flex:1;font-size:.68rem;text-align:center;padding:3px 0;border-radius:6px;background:var(--soft);color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.vscale span.on{color:#fff}
-.hero{padding:16px 20px;margin-bottom:12px}
-.hero .num{font-size:4rem}
-.duo .num{font-size:3.6rem}
-.duo .lbl,.duo .dist{min-height:0}
-.hero .dist{font-size:.95rem;margin-top:6px}
-.duo .trend{margin-top:8px;font-size:.92rem}
-.tabs{position:sticky;top:0;z-index:40;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--bg);padding:8px 0;margin-bottom:6px;border-bottom:1px solid var(--line)}
-.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:0 0 auto;border:1px solid transparent;background:transparent;color:var(--muted);font:inherit;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:10px;cursor:pointer;white-space:nowrap}
-.tabs button:hover{background:var(--soft);color:var(--ink)}
-.tabs button.on{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:var(--shadow)}
-.tabs button .bdg{display:inline-block;min-width:18px;font-size:.7rem;padding:0 5px;border-radius:9px;background:var(--amber);color:#fff;margin-inline-start:4px}
-.tabp{display:none;padding-top:8px}.tabp.on{display:block;animation:fi .18s ease}
-@keyframes fi{from{opacity:.4}to{opacity:1}}
-.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-table.mk{min-width:640px}
-.panel.mini h3{margin-bottom:6px}
-.sigdots{display:flex;flex-wrap:wrap;gap:6px}
-.sigdots span{display:inline-flex;gap:6px;align-items:center;font-size:.8rem;background:var(--soft);border-radius:999px;padding:3px 10px 3px 6px}
-.sigdots i{width:11px;height:11px;border-radius:50%;display:inline-block}
-.sigsum{font-size:.88rem;margin-bottom:8px}
-#chg .row{display:grid;grid-template-columns:64px 1fr auto;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:.88rem;align-items:start}
-#chg .row:first-of-type{border-top:0}
-#chg .row .t{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.8rem}
-#chg .row a{color:inherit;text-decoration:none}#chg .row a:hover{text-decoration:underline}
-#chg .row .src{display:block;font-size:.75rem;color:var(--muted)}
-.chgk{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px}
-.chgk div{background:var(--soft);border-radius:10px;padding:6px 10px;font-size:.8rem;color:var(--muted)}
-.chgk b{display:block;font-size:1.05rem;color:var(--ink);font-variant-numeric:tabular-nums}
-.best{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
-.bet{background:var(--soft);border-radius:12px;padding:12px 14px;border-inline-start:4px solid var(--green);display:flex;flex-direction:column;gap:4px}
-.bet .q{font-weight:700;font-size:.92rem}
-.bet .side{font-size:1.15rem;font-weight:800}
-.bet .kv{display:flex;gap:12px;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}
-.bet .kv b{color:var(--ink);font-variant-numeric:tabular-nums}
-.bet a{font-size:.8rem;font-weight:700}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--card);padding:10px 16px;border-radius:10px;font-weight:600;z-index:90;box-shadow:var(--shadow);opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
-footer .fmeta{text-align:center;margin-top:10px}
-#howBody p{margin:0 0 10px;font-size:.92rem}
-.card{cursor:pointer}
-:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-@media (max-width:640px){
-  .wrap{padding:0 10px 40px}header.hdr{margin:0 -10px 10px;border-radius:0 0 14px 14px;padding:12px 14px}
-  .hrow{gap:8px}h1{font-size:1.12rem}.hact{width:100%;align-items:stretch}.btnrow{justify-content:space-between}.btnrow .btn{flex:1;justify-content:center;padding:9px 10px}
-  .vhead{font-size:1.08rem}.verdict{padding:12px 14px}
-  .duo .num{font-size:3rem}.hero{padding:12px 14px}
-  .tabs button{padding:7px 10px;font-size:.84rem}
-  .two{grid-template-columns:1fr}
-  #chg .row{grid-template-columns:52px 1fr}#chg .row .eff{grid-column:2}
-  .panel{padding:12px 13px}
-  .hhead{justify-content:flex-start}
-}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-@media print{.tabs,.hact,.fprog,.topbar{display:none!important}.tabp{display:block!important}}
-
-.banner{font-weight:500;font-size:.92rem;line-height:1.45}.banner.ok{background:var(--card);color:var(--ink);border:1px solid var(--line)}.banner.ok .dot{color:var(--green)}
-.hero .status{font-size:.7rem;padding:2px 8px}
-.mk th[data-s="up"],.mk td.n24{display:none}
-tr.passed td{opacity:.6}
-#vL{font-size:1.9rem}
-.ltr,.it-top,#chg .row div,.gln li,.light span,.light b,#banner div,#timeline div,.bet .q,.pr-row td:first-child,#open li{unicode-bidi:plaintext}
-@media (max-width:640px){.tabs{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}body.rtl .tabs{-webkit-mask-image:linear-gradient(270deg,#000 85%,transparent);mask-image:linear-gradient(270deg,#000 85%,transparent)}}
-#chg .row .eff{justify-self:start;align-self:start}
-.bet .weak{color:var(--amber)}
-@media (max-width:640px){.panel h3 .ico{display:none}.panel h3{font-size:.98rem}}
-.hbl{position:relative;height:1.2em}.hbl span:first-child{position:absolute;left:0}.hbl span:last-child{position:absolute;right:0}#hThrLbl,#h7RefLbl{position:absolute;transform:translateX(-50%);white-space:nowrap;color:var(--red);font-weight:700}
-.card h2{padding-inline-end:64px}#dL{color:var(--muted)!important}
-@media (max-width:600px){table.mk{min-width:0}.mk th[data-s="gap"],.mk td:nth-child(4){display:none}}
-.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);box-shadow:none}
-#btPanel th,#hTab th{white-space:normal}
-
-.tagline{font-size:.82rem;opacity:.85;margin-top:2px;max-width:640px}
-#vDo a{white-space:nowrap}
-body.dark .vscale span.on,body.dark #vLvl{color:#0f141b}
-@media (max-width:480px){.wiout{display:grid;grid-template-columns:repeat(2,1fr)}.tagline{font-size:.74rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
+@media (max-width:720px){.hero,.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<div class="topbar" id="topbar"><i></i></div>
-<a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="hdr">
-  <div class="hrow">
-    <div class="hl">
-      <h1 data-i18n="title">🛰️ Iran strike-risk watch</h1>
-      <div class="tagline" data-m="sub">Hourly estimate of the chance the US or Israel starts a major strike campaign on Iran, from public news, official sources and betting markets.</div>
-      <div class="sub"><span class="chip"><span class="d" id="liveDot"></span><span id="autoLbl">Auto-refresh on</span></span> <span id="tick">Loading…</span></div>
-    </div>
-    <div class="hact">
-      <div class="btnrow">
-        <button class="ibtn" id="langBtn" title="English / עברית" aria-label="Language">עב</button>
-        <button class="ibtn" id="themeBtn" title="Dark / light mode" aria-label="Dark or light mode">🌙</button>
-        <button class="ibtn" id="shareBtn" title="Share" aria-label="Share">🔗</button>
-        <button class="ibtn" id="setBtn" title="Settings" aria-label="Settings">⚙️</button>
-        <button class="btn" id="refreshBtn" type="button"><span class="spin"></span><span id="refreshLbl">Update now</span></button>
-      </div>
-      <div class="step" id="step" role="status" aria-live="polite"></div>
-    </div>
-  </div>
+<main>
+<header>
+  <h1>Iran Strike-Risk Watch</h1>
+  <div class="sub">Chance that a major US and/or Israeli strike campaign on Iran begins in the next 24 hours. <span id="stamp"></span></div>
 </header>
-<section class="fprog" id="fprog" aria-live="polite">
-  <div class="fhead">
-    <div class="fhl"><div class="ftitle">🔎 Full check in progress</div><div class="fsub" id="fstage">Starting…</div></div>
-    <div class="fhr"><div class="fpct" id="fpct">0%</div><div class="ftime" id="ftime"></div></div>
-  </div>
-  <div class="fb"><i id="fbar"></i></div>
-  <div class="fs" id="fsteps"></div>
-  <div class="fnow" id="fnow"></div>
-  <div class="fcnt" id="fcnt"></div>
-  <div class="fcols">
-    <div class="fcol"><h4>Steps</h4><ol class="fplan" id="fplan"></ol></div>
-    <div class="fcol"><h4>What the check found <span class="fnew">newest first</span></h4><div class="flog" id="flog"></div><button class="fmore" id="fmore" type="button" hidden>Show all</button></div>
-  </div>
-  <div class="ffoot"><span id="feta"></span><button hidden class="fmore" id="fstop" type="button">Stop waiting</button></div>
-</section>
-<main id="main">
-<section class="verdict fade" id="verdict" aria-live="polite">
-  <div class="vtop"><span class="lvl" id="vLvl">…</span><span class="vhead" id="vHead">Loading the latest check…</span></div>
-  <div class="vwhy" id="vWhy"></div>
-  <div class="vdo" id="vDo"></div>
-  <div class="vscale" id="vScale" aria-hidden="true"></div>
-</section>
-<nav class="tabs" id="tabs" role="tablist" aria-label="Sections">
-  <button role="tab" data-tab="now" class="on">📍 <span>Now</span></button>
-  <button role="tab" data-tab="signals">🚦 <span>Signals</span></button>
-  <button role="tab" data-tab="bets">💹 <span>Bets</span></button>
-  <button role="tab" data-tab="record">🧪 <span>Record</span></button>
-  <button role="tab" data-tab="model">🧮 <span>Method</span></button>
-</nav>
 
-<section class="tabp on" data-tab="now" role="tabpanel">
-<div class="hero fade" id="hero">
-  <div class="hhead"><span class="ctitle" id="hRangeLbl"></span><span class="seg rangeSeg" data-target="hero"></span></div>
-  <div class="duo">
-   <div class="col">
-    <div class="lbl" data-i18n="heroLbl">Chance a major US/Israeli strike campaign on Iran starts in the next 24 hours</div>
-    <div class="num" id="hNum">–</div>
-    <span class="status" id="hStatus"></span>
-    <div class="dist" id="hDist"></div>
-    <div class="hbar"><div class="f" id="hFill"></div><div class="m" id="hMark"></div><div class="pin" id="hPin"></div></div>
-    <div class="hbl"><span>0%</span><span id="hThrLbl"></span><span id="hMaxLbl"></span></div>
-    <div class="trend" id="hTrend"></div>
-    <div class="chartwrap"><svg class="chart" id="hSpark" data-h="130"></svg><div class="tip" id="hTip"></div></div>
-    <div class="tsub" id="hTsub"></div>
-   </div>
-   <div class="col sep">
-    <div class="lbl" data-i18n="h7Lbl2">Chance it starts within the next 7 days (rough)</div>
-    <div class="num" id="h7Num">–</div>
-    <span class="status" id="h7Status"></span>
-    <div class="dist" id="h7Dist"></div>
-    <div class="hbar"><div class="f" id="h7Fill"></div><div class="m" id="h7Mark"></div><div class="pin" id="h7Pin"></div></div>
-    <div class="hbl"><span>0%</span><span id="h7RefLbl"></span><span id="h7MaxLbl"></span></div>
-    <div class="trend" id="h7Trend"></div>
-    <div class="chartwrap"><svg class="chart" id="h7Chart" data-h="130"></svg><div class="tip" id="h7Tip"></div></div>
-    <div class="tsub" id="h7Tsub"></div>
-   </div>
-  </div>
-</div>
-
-  <div class="two fade" id="sigRow">
-  <div class="panel mini" id="sigMini"><h3><span class="ico" aria-hidden="true">🚦</span> <span data-l="sigMiniT">Warning signs</span><span class="sp"></span><button class="lnk" data-go="signals" data-m="det">Details ›</button></h3><div id="sigDots"></div></div>
-    <div class="card" data-k="L" style="--c:var(--violet)"><span class="more" data-m="det">Details ›</span>
-    <h2 data-i18n="cL">Any US/Israeli strike on Iranian soil – 24 h</h2><div class="big" id="vL">–</div><div class="delta" id="dL"></div><svg id="sL" viewBox="0 0 200 46" preserveAspectRatio="none"></svg>
-    <div class="note"><span data-m="lcav">Mostly small, targeted strikes (like Qeshm or Sirik), not a wider war. No alert on this figure.</span></div></div>
-  </div>
-  <div id="banner" class="banner info" role="status" aria-live="polite"><span class="dot"></span><div>Loading the latest check…</div></div>
-  <div class="two fade">
-    <div class="panel" id="chgPanel"><h3><span class="ico" aria-hidden="true">🔄</span> <span data-l="chgT">What changed in the last 24 hours</span><span class="sp"></span><button class="lnk" data-go="signals" data-m="full">Full timeline ›</button></h3><div id="chg"></div></div>
-    <div class="panel" id="watchPanel"><h3><span class="ico" aria-hidden="true">👀</span> <span data-i18n="glWatch">What to watch next</span></h3><ul class="gln glw" id="open"></ul><div class="meta" id="sumNote" style="margin-top:8px"></div></div>
-  </div>
-  <div class="two fade" id="cardsRow">
-    <div class="card" data-k="R" id="cardR" style="--c:var(--cR)"><span class="more" data-m="det">Details ›</span>
-    <h2 id="rTitle">Flight cancellation risk</h2><div class="big" id="vR">–</div><div class="delta" id="dR"></div><svg id="sR" viewBox="0 0 200 46" preserveAspectRatio="none"></svg>
-    <div class="cd" id="cd"></div><div class="note" id="rNote"></div><div id="flPanel" class="flmerge"><div class="advice" id="advice"></div><div class="meta" id="flInfo" style="margin-bottom:10px"></div><div class="fl-links" id="flLinks"></div></div></div>
-  </div>
-  <div class="meta" id="flHint" style="display:none;margin:4px 0 10px"></div>
-</section>
-
-<section class="tabp" data-tab="signals" role="tabpanel">
-  <div class="panel" id="sigPanel"><h3><span class="ico" aria-hidden="true">🚦</span> <span data-i18n="chkT">Warning signs that came before real attacks</span><span class="sp"></span><span class="meta" id="sigCount"></span></h3><div class="lights" id="lights"></div><div class="meta" style="margin-top:8px" data-i18n="chkNote">Green = not seen · amber = partial or reported · red = seen and confirmed. In past attacks these appeared 1–4 days before.</div></div>
-  <div class="panel fade">
-  <h3><span class="ico" aria-hidden="true">📈</span> <span data-i18n="trT">Trends</span><span class="sp"></span><span class="seg rangeSeg" data-target="main"></span></h3>
-  <div class="ctl" id="togs"></div>
-  <div class="ctl"><span class="meta">Scale:</span><span class="seg" id="scaleSeg"><button data-v="lin" class="on">Linear</button><button data-v="log">Log</button></span>
-    <span class="meta" style="margin-left:6px">Hover or tap the chart for exact values; click to pin a check. Dots along the bottom are news events.</span></div>
-  <div class="chartwrap"><svg class="chart" id="mainChart" data-h="300"></svg><div class="tip" id="mTip"></div></div>
-  <div class="pinned" id="pinned"></div>
-</div>
-  <div class="panel fade">
-  <h3><span class="ico" aria-hidden="true">🗞️</span> <span data-i18n="tlT">Timeline of what changed</span><span class="sp"></span><span class="seg" id="tlSeg"><button data-v="chg" class="on">Changed risk</button><button data-v="all">All</button><button data-v="up">Rises</button><button data-v="down">Falls</button><button data-v="flat">No change</button></span></h3>
-  <div id="timeline"></div><button class="lnk" id="tlMore" style="margin-top:8px"></button>
-</div>
-  <div class="panel"><h3><span class="ico" aria-hidden="true">📊</span> <span data-i18n="cmpT">Today vs. the eves of past attacks</span></h3><div class="cmp" id="cmp"></div><div class="meta" style="margin-top:8px" data-i18n="cmpNote">24-hour estimates made with the same method. Red bars = an attack started the next day; grey = false alarm. The method could not reliably tell them apart, so read this as context, not a signal.</div></div>
-</section>
-
-<section class="tabp" data-tab="bets" role="tabpanel">
-  <div class="panel" id="bestPanel"><h3><span class="ico" aria-hidden="true">🎯</span> <span data-l="bestT">Best-value practice bets right now</span><span class="sp"></span><span class="meta" id="bestMeta"></span></h3><div class="best" id="best"></div><div class="meta" id="bestNote" style="margin-top:8px"></div></div>
-  <div class="panel">
-    <h3>💹 Markets vs. our predictions<span class="sp"></span><span class="meta">Tap a row for the reasoning and track record · tap a column to sort</span></h3>
-    <div class="score" id="score"></div>
-    <div class="tscroll"><table class="mk"><thead><tr><th data-s="label">Polymarket question</th><th class="n" data-s="now">Market</th><th class="n" data-s="ours">Our view</th><th class="n" data-s="gap">Gap</th><th class="n hide-s" data-s="up">Next 24 h (experimental)</th><th data-s="call">Call</th><th class="n" data-s="pl">$100 since first call</th></tr></thead><tbody id="markets"></tbody></table></div>
-    <div class="meta" id="brent" style="margin-top:10px"></div>
-  </div>
-  <div class="panel" id="histPanel">
-    <h3>📈 Price history &amp; hindsight check<span class="sp"></span><span class="meta">Official Polymarket price history, updated automatically</span></h3>
-    <div class="hrow"><select id="hSel"></select><button class="fmore2" id="hLoad" type="button">Load price history</button><button class="fmore2" id="hCsv" type="button" hidden>Download CSV (all bets)</button><span class="meta" id="hStat"></span></div>
-    <div id="hChart"></div>
-    <div class="meta" id="hVal"></div>
-    <table class="tk" id="hTab"></table>
-  </div>
-</section>
-
-<section class="tabp" data-tab="record" role="tabpanel">
-  <div class="panel" id="skillPanel"><h3><span class="ico" aria-hidden="true">🎯</span> <span data-l="skillT">How good is the strike forecast itself?</span></h3>
-    <div class="sum" style="margin-bottom:10px"><div><b>6</b><span>replays of past dates, run partly blind (2 dates shortly before real attacks, 4 calm dates)</span></div><div><b>5% · 3%</b><span>7-day figure on 6 Jun 2025 (a week before the June 2025 attack) and 15 Apr 2024 (4 days before the April 2024 Israeli strike)</span></div><div><b>1.5–10%</b><span>same 7-day figure on the 4 calm dates</span></div></div>
-    <p class="meta" style="font-size:.9rem;margin:0 0 6px"><b>Honest answer: the percentage alone could not tell an attack eve from a calm day.</b> Read today's figure as "background risk", not as a countdown.</p>
-    <p class="meta" style="font-size:.9rem;margin:0">What did mark the real attacks, 1–4 days ahead: US staff and family drawdowns, a fixed diplomatic trigger (an IAEA censure or a deadline) and a direct leader-to-leader call. Loud threats, cabinet votes and market prices did not. That is why the <a href="#signals" data-go="signals">warning signs</a> matter more than small moves in the number.</p>
-  </div>
-  <div class="panel" id="btPanel">
-    <h3>🧪 Hindsight test of our bet calls<span class="sp"></span><span class="meta" id="btMeta"></span></h3>
-    <div class="score" id="btKpi"></div>
-    <div class="meta" id="btVerdict" style="margin:4px 0 10px;font-size:.9rem"></div>
-    <table class="tk" id="btKind"></table>
-    <table class="tk" id="btDate" style="margin-top:12px"></table>
-    <div class="meta" id="btCave" style="margin-top:10px"></div>
-  </div>
-</section>
-
-<section class="tabp" data-tab="model" role="tabpanel">
-  <div class="panel">
-    <h3>🧮 How the main estimate is built</h3>
-    <div class="parts" id="parts"></div>
-    <div class="meta">The main figure blends two independent views with equal weight: what the news and official sources say (news signals, E) and what betting markets imply (markets, M). When the two disagree, the truth is probably in between – today they span the range shown above. E moves only when the check finds a new signal; M follows Polymarket prices.</div>
-  </div>
-  <div class="panel">
-    <h3>🎛️ What if…<span class="sp"></span><button class="lnk" id="wiReset">Reset to current</button></h3>
-    <div class="wi">
-      <div><label>News-based part (E) <span id="wiEv"></span></label><input type="range" id="wiE" min="0.2" max="40" step="0.1"></div>
-      <div><label>Iran airspace closure by 30 Nov <span id="wiPv"></span></label><input type="range" id="wiP" min="0.5" max="80" step="0.5"></div>
-      <div><label>Israeli airspace closed by 30 Nov <span id="wiIv"></span></label><input type="range" id="wiI" min="0.5" max="80" step="0.5"></div>
-      <div><label>Wizz Air cancels on its own (W) <span id="wiWv"></span></label><input type="range" id="wiW" min="0" max="40" step="1"></div>
-      <div><label>Any US/Israeli strike, 24 h (L) <span id="wiLv"></span></label><input type="range" id="wiL" min="1" max="95" step="0.5"></div>
+<section class="card">
+  <div class="hero">
+    <div><div class="big" id="F">–<small>%</small></div><div class="sub" id="Fsrc">next 24 hours</div></div>
+    <div>
+      <div class="bar"><i id="Fbar"></i><b id="thr"></b></div>
+      <div class="sub" id="status">Loading…</div>
+      <div class="kpis">
+        <div class="kpi"><span>News-based part (E)</span><div id="E">–</div></div>
+        <div class="kpi"><span>Market part (M)</span><div id="M">–</div></div>
+        <div class="kpi"><span>Any strike, 24 h (L)</span><div id="L">–</div></div>
+        <div class="kpi"><span>Major campaign, 7 days (F7)</span><div id="F7">–</div></div>
+      </div>
     </div>
-    <div class="wisc"><div class="meta" style="margin:10px 0 6px">Scenarios – tap to add or remove a new signal (same weights the hourly check uses):</div><div class="chips" id="wiSc"></div></div>
-    <div class="wiout" id="wiOut"></div>
   </div>
-  <div class="panel" id="howPanel"><h3><span class="ico" aria-hidden="true">📖</span> <span data-l="howT">How this works</span></h3><div id="howBody">
-    <p>An automated check runs about every hour. It reads official sources (Israel Home Front Command, IDF, US Embassy Jerusalem, CENTCOM, White House), major news outlets and prediction markets. Iranian state media and social-media posts count only as claims until a second independent source confirms them. Alerts go out by Teams and email when the main estimate reaches 7% or a hard trigger occurs (strike order, embassy departure order, Home Front Command change, airspace closure, US casualties or a confirmed large-scale strike).</p>
-    <p><b>Why 7%.</b> It is the lower of the estimates made on the eves of the last two attacks (12 Jun 2025: 14%; 27 Feb 2026: 7%). Your personal alert line in Settings only changes this page, not the Teams/email alerts.</p>
-    <p><b>Update now</b> starts a full check of news, official sources, markets and your flight. The first time on each device it asks for your password; after that it does not ask again on that device. The page updates by itself when the check finishes (about 3 minutes). The full check also runs every hour on its own.</p>
-    <p>Estimates only, not predictions or advice. Not affiliated with Polymarket, Wizz Air or any government.</p>
-  </div></div>
+  <p id="summary" style="margin:14px 0 0"></p>
 </section>
-</main>
 
-<div id="retired" hidden style="display:none">
-  <div class="sum" id="sum"></div><ul id="glNews"></ul><ul id="glWatch"></ul>
-  <div class="card" data-k="F" style="--c:var(--cF)"><span class="more" data-m="det">Details ›</span>
-    <h2 data-i18n="cF">Major campaign – next 24 h</h2><div class="big" id="vF">–</div><div class="delta" id="dF"></div><svg id="sF" viewBox="0 0 200 46" preserveAspectRatio="none"></svg>
-    <div class="note">Sustained, multi-target campaign like 13 Jun 2025 or 28 Feb 2026.</div></div>
-  <div class="card" data-k="M" style="--c:var(--cM)"><span class="more" data-m="det">Details ›</span>
-    <h2 data-i18n="cM">Market part (from Iran airspace-closure price)</h2><div class="big" id="vM">–</div><div class="delta" id="dM"></div><svg id="sM" viewBox="0 0 200 46" preserveAspectRatio="none"></svg>
-    <div class="note" id="mNote"></div></div>
-  <div class="panel">
-    <h3>📰 What the latest check found<span class="sp"></span><span class="seg" id="itemSeg"><button data-v="all" class="on">All</button><button data-v="up">Rises</button><button data-v="down">Falls</button><button data-v="flat">No change</button></span></h3>
-    <ul class="items" id="items"></ul>
+<section class="card">
+  <h2>Run the model now</h2>
+  <div class="note">Automated checks are stopped, so this page computes the forecast in your browser with the same rules the watch used. Start from the last saved values, add any new signals, then update the market price. Your runs are saved on this device only.</div>
+  <div class="grid2">
+    <div>
+      <h3>1. Starting point</h3>
+      <div class="row">
+        <div><label for="e0">Previous E (%)</label><input id="e0" type="number" step="0.01" min="0.01" max="99"></div>
+        <div><label for="l0">Previous L (%)</label><input id="l0" type="number" step="0.1" min="0.1" max="99.9"></div>
+        <button id="reset" title="Back to the last automated check">Reset</button>
+      </div>
+      <h3>2. New signals since the last check</h3>
+      <label for="sig">Signal type</label>
+      <select id="sig"></select>
+      <div class="row">
+        <div><label for="lr">Ratio for E (×odds) <span id="lrr"></span></label><input id="lr" type="number" step="0.01"></div>
+        <div><label for="lrl">Ratio for L (×odds)</label><input id="lrl" type="number" step="0.01"></div>
+      </div>
+      <label for="src">Source and one-line note</label>
+      <input id="src" placeholder="e.g. CBS 21:10 – officials say order given">
+      <div class="row" style="margin-top:8px"><button id="add" class="pri">Add signal</button><span class="note" id="sigwarn"></span></div>
+      <table id="sigs" style="margin-top:8px"><thead><tr><th>Signal</th><th class="num">E ×</th><th class="num">L ×</th><th></th></tr></thead><tbody></tbody></table>
+    </div>
+    <div>
+      <h3>3. Market price (Iran full airspace closure)</h3>
+      <div class="row">
+        <div><label for="slug">Polymarket event</label><input id="slug"></div>
+        <button id="fetch">Get live price</button>
+      </div>
+      <div class="note" id="fetchmsg"></div>
+      <div class="row">
+        <div><label for="p">Yes price (%)</label><input id="p" type="number" step="0.1" min="0" max="100"></div>
+        <div><label for="dl">Outcome deadline (UTC)</label><input id="dl" type="datetime-local"></div>
+      </div>
+      <label><input id="moff" type="checkbox" style="width:auto"> Market switched off (price driven by something other than strike risk) – use F = E</label>
+      <label><input id="big" type="checkbox" style="width:auto"> A large-scale strike is confirmed (sets F to at least 25%)</label>
+      <h3>4. Result</h3>
+      <div id="calc" class="res">–</div>
+      <div class="row" style="margin-top:8px"><button id="save" class="pri">Save this run</button><button id="export">Export runs</button></div>
+    </div>
   </div>
-</div>
+</section>
 
-<footer>
-  <div class="fmeta"><span data-m="foot">Estimates only, not predictions or advice. Not affiliated with Polymarket or any government.</span> · <a href="#" id="fNotif" data-m="notif">🔔 Alerts on this device</a> · <span id="pgVer">Page version 8.1 · published Wed 25 Nov 2026, 09:01 Israel time</span> · <a href="#" id="fTop" data-m="top">Back to top ↑</a></div>
-</footer>
-</div>
+<section class="card">
+  <h2>History</h2>
+  <div class="sub">F (blue), E (grey) and M (green) at each check, with the 7% alert line. <span id="histsrc"></span></div>
+  <div id="chart"></div>
+</section>
 
-<div class="ov" id="ovD"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="dTitle">
-  <div class="mh"><h3 id="dTitle"></h3><span class="sp"></span><span class="seg rangeSeg" data-target="drill"></span><button class="x" data-close>✕</button></div>
-  <div class="stats" id="dStats"></div>
-  <div class="chartwrap"><svg class="chart" id="dChart" data-h="250"></svg><div class="tip" id="dTip"></div></div>
-  <div class="scroll"><table><thead><tr><th>Check (Israel time)</th><th class="n">Value</th><th class="n">Change</th></tr></thead><tbody id="dRows"></tbody></table></div>
-</div></div>
+<section class="card">
+  <h2>Warning signs at the last automated check</h2>
+  <table id="chk"><thead><tr><th>Sign</th><th>Status</th><th class="num">Adds to E</th><th>Latest</th></tr></thead><tbody></tbody></table>
+</section>
 
-<div class="ov" id="ovS"><div class="modal set" role="dialog" aria-modal="true" aria-label="Settings" style="max-width:520px">
-  <div class="mh"><h3>⚙️ Settings</h3><span class="sp"></span><button class="x" data-close>✕</button></div>
-  <div class="hint">Saved on this device only.</div>
-  <label>My alert line – 24-hour chance (%)</label><input type="number" id="sThr" min="0.5" max="50" step="0.5"> <span class="hint">Default 7 – matches the Teams/email alerts.</span>
-  <label>My alert line – 7-day chance (%)</label><input type="number" id="sThr7" min="1" max="90" step="0.5"> <span class="hint">Default 15 – a working alert line, not calibrated. Page only; not used for Teams/email.</span>
-  <label>My alert line – flight risk (%)</label><input type="number" id="sThrR" min="1" max="90" step="1"> <span class="hint">Default 25.</span>
-  <label>Default time range</label><span class="seg" id="sRange"></span>
-  <label>Auto-refresh</label><span class="seg" id="sAuto"><button data-v="on">On (data every 5 min, prices hourly)</button><button data-v="off">Off</button></span>
-  <label>🔔 Notifications on this device</label><button class="sbtn" id="sNotif">Enable notifications</button> <span class="hint" id="sNotifSt"></span>
-  <div class="hint" style="margin-top:4px">Fires when the main estimate or flight risk crosses your lines while the page or installed app is open; on Android Chrome with the app installed it also checks in the background (about hourly). For guaranteed alerts keep relying on Teams and email.</div>
-  <label>📲 Install as an app</label><button class="sbtn" id="sInstall" style="display:none">Install</button><span class="hint" id="sInstallHint">iPhone: Share → Add to Home Screen. Android: ⋮ → Install app / Add to Home screen.</span>
-  <label>✈️ My flight (kept only on this device, never published)</label>
-  <input type="text" id="sFlNo" placeholder="Flight number, e.g. W6 1234" style="width:200px"> <input type="datetime-local" id="sFlDep"> <span class="hint">Departure, Israel time</span>
-  <div class="hint">Shows the flight number, countdown and live flight-status link on this device only. Visitors without it see just "your flight".</div>
-  <div style="margin-top:18px"><button class="lnk" id="sReset">Reset all settings</button></div>
-</div></div>
+<section class="card">
+  <h2>Markets at the last automated check</h2>
+  <table id="mkts"><thead><tr><th>Market</th><th class="num">Now</th><th class="num">Before</th></tr></thead><tbody></tbody></table>
+</section>
 
+<section class="card">
+  <h2>How the forecast works</h2>
+  <details open><summary>In one minute</summary>
+  <p>The headline number F blends two independent reads of the same question. <b>E</b> is a Bayesian news estimate: it starts from the last value and multiplies the odds by a fixed ratio for every new, confirmed signal. <b>M</b> is the daily hazard implied by the betting price that Iran's airspace will be fully closed by a given date. F is the average of the two on the log-odds scale. An alert fires at <b>7%</b> – the lower of the estimates this method gave on the eves of the last two attacks (12 Jun 2025: 14%; 27 Feb 2026: 7%).</p></details>
+  <details><summary>Formulas</summary>
+<pre>logit(p) = ln(p/(1−p));  inv(x) = 1/(1+e^−x)
+E_new: odds(E) × LR1 × LR2 × …   (max ×20 per check unless a strike has begun)
+M = 1 − (1 − P)^(1/d)            P = Yes price, d = days to the outcome deadline (min 1)
+F = inv((logit E + logit M)/2)   F = E if the market is switched off; F ≥ 25% if a large strike is confirmed
+F7 = inv((logit(1−(1−E)^7) + logit(1−(1−M)^7))/2)
+L: same signals, by judgment; stays well above F</pre></details>
+  <details><summary>Signal ratios</summary><table id="lrtab"><tbody></tbody></table></details>
+  <details><summary>Alert rules</summary>
+  <p>Hard triggers (need an official source or two independent outlets): go-order report, embassy departure order, Home Front Command guideline change, airspace closure, US casualties, confirmed large-scale strike.<br>
+  No alert active → alert if F ≥ 7% or a new hard trigger. Alert active → alert again only if F is 3+ points higher or a new hard trigger. Alert active and F &lt; 5% → all clear.</p></details>
+  <details><summary>Rules of evidence</summary>
+  <p>Count each event once. Iranian state media and OSINT posts are claims until independently confirmed (×0.99–1.03 at most, never a hard trigger). Denials are no change. AI-written summaries are leads only. Quiet-day factor at most once per Israel calendar day.</p></details>
+  <p class="note">Full reference: <a href="LOGIC.md">LOGIC.md</a> (baseline models, checklist weights, betting-market formulas, track record).</p>
+</section>
+<p class="sub" style="text-align:center;margin-top:20px"><span id="pgVer">Page version 9 · published Fri 1 Jan 2027, 20:55 Israel time</span></p>
+</main>
 <script>
-(function () {
-  'use strict';
-  var OWNER = 'yohasson', REPO = 'iran-watch';
-  var API_URL = 'https://api.github.com/repos/' + OWNER + '/' + REPO + '/contents/data.json?ref=main';
-  var RAW_URL = 'https://raw.githubusercontent.com/' + OWNER + '/' + REPO + '/main/data.json';
-  var GAMMA = 'https://gamma-api.polymarket.com/events?slug=';
-  var SLUG_IRAN = 'iran-full-airspace-closure-byptptpt-20260625195253028';
-  var SLUG_IL = 'israeli-airspace-closed-by';
-  var DATA_POLL_MS = 5 * 60 * 1000, LIVE_POLL_MS = 60 * 60 * 1000;
-  var TZ = 'Asia/Jerusalem';
-  var NOV30_END = Date.UTC(2026, 10, 30, 23, 59), DEC31_END = Date.UTC(2026, 11, 31, 23, 59);
-  var H_END = Date.UTC(2026, 11, 1, 4, 59);
-  var SERIES = { F: { n: 'Main estimate (24 h)', c: '--cF' }, F7: { n: '7-day (rough)', c: '--violet' }, E: { n: 'News-based part', c: '--cE' }, M: { n: 'Market-based part', c: '--cM' }, L: { n: 'Any strike (24 h)', c: '--cL' }, R: { n: 'Flight risk', c: '--cR' } };
-  var RANGES = [['24h', 1], ['3d', 3], ['7d', 7], ['All', 0]];
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i)};
+var lo=function(p){p=Math.min(Math.max(p,1e-6),1-1e-6);return Math.log(p/(1-p))};
+var inv=function(x){return 1/(1+Math.exp(-x))};
+var pct=function(v,d){return v==null||isNaN(v)?'–':(+v).toFixed(d==null?2:d)+'%'};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var ilTime=function(u){try{return new Date(u).toLocaleString('en-GB',{timeZone:'Asia/Jerusalem',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' Israel time'}catch(e){return u}};
+var THR=7;
+var SIG=[
+ ['order','Go-order, Situation Room on Iran',8,15,10,3],
+ ['tankers','Tankers / AWACS massing over Iraq–Jordan–Gulf',8,15,8,3],
+ ['embassy','US embassy ordered/authorized departure',4,6,5,2],
+ ['homefront','Home Front Command guideline change',6,10,8,2.5],
+ ['airspace','Airspace closure / NOTAM (Iran, Iraq, Israel, Jordan)',6,10,8,2.5],
+ ['airlines','Ben Gurion closure or mass airline cancellations',6,10,7,2],
+ ['casualties','US casualties or downed US aircraft',3,5,3,2],
+ ['iranfire','Confirmed Iranian attack on US bases or ships',1.5,2,1.5,1.5],
+ ['limited','Confirmed limited US/Israeli strike on Iran',1.5,1.5,1.5,1.5],
+ ['call','"Being considered" leak / Israeli leaders pressing',1.05,1.05,1.05,1.02],
+ ['small','Minor item or unconfirmed claim',0.97,1.03,1.01,1.01],
+ ['talks','Official calming statement or new talks',0.7,0.9,0.85,0.9],
+ ['quiet','Quiet day: no Iranian fire or escalation in 24 h',0.7,0.9,0.8,0.9]];
+var DEF_SLUG='iran-full-airspace-closure-byptptpt-20261127';
+var snap=null, signals=[], LS='iw9-runs', runs=[];
+try{runs=JSON.parse(localStorage.getItem(LS)||'[]')}catch(e){runs=[]}
+if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(r){r.forEach(function(x){x.unregister()})}).catch(function(){})}
 
-  var data = null, live = null, nextDataAt = 0, nextLiveAt = 0, busy = false, lastCheck = { at: 0, how: '' };
-  var S = loadSettings();
-  
-  var view = { hero: S.range, main: S.range, drill: S.range, scale: 'lin', on: { F: true, F7: true, E: false, M: false, L: false, R: false }, tlF: 'chg', tlN: 15, pinned: null, drillK: null, itemF: 'all', sortK: null, sortD: 1, wi: null };
+// signal table + selector
+SIG.forEach(function(s,i){var o=document.createElement('option');o.value=i;o.textContent=s[1];$('sig').appendChild(o);
+ var tr=document.createElement('tr');tr.innerHTML='<td>'+esc(s[1])+'</td><td class="num">×'+(s[2]===s[3]?s[2]:s[2]+' – '+s[3])+'</td>';$('lrtab').querySelector('tbody').appendChild(tr)});
+var tr=document.createElement('tr');tr.innerHTML='<td>Confirmed large-scale strike</td><td class="num">F ≥ 25%</td>';$('lrtab').querySelector('tbody').appendChild(tr);
+function pickSig(){var s=SIG[$('sig').value];$('lr').value=s[4];$('lrl').value=s[5];$('lrr').textContent='(range '+s[2]+'–'+s[3]+')';$('sigwarn').textContent=''}
+$('sig').onchange=pickSig;pickSig();
 
-  function loadSettings() { var d = { thr: 7, thr7: 15, thrR: 25, range: '7d', auto: 'on', dark: null, flNo: '', flDep: '', lang: 'en', notif: false }; try { var s = JSON.parse(localStorage.getItem('iw-set') || '{}'); for (var k in s) d[k] = s[k]; } catch (e) {} return d; }
-  function saveSettings() { try { localStorage.setItem('iw-set', JSON.stringify(S)); } catch (e) {} }
-  function $(id) { return document.getElementById(id); }
-  function css(v) { return getComputedStyle(document.body).getPropertyValue(v).trim(); }
-  function isNum(v) { return typeof v === 'number' && isFinite(v); }
-  function fmt(t, opts) { var o = { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false }; for (var k in (opts || {})) o[k] = opts[k]; return new Intl.DateTimeFormat(S.lang === 'he' ? 'he-IL' : 'en-GB', o).format(new Date(t)); }
-  function fmtFull(t) { return fmt(t, { weekday: 'short', day: 'numeric', month: 'short' }); }
-  function pct(v, dp) { if (!isNum(v)) return '–'; if (dp == null) dp = v < 10 ? 2 : 1; return v.toFixed(dp) + '%'; }
-  function ago(ms) { var m = Math.max(0, Math.round((Date.now() - ms) / 60000)); var hx = agoTx(ms); if (hx) return hx; if (m < 1) return 'just now'; if (m < 60) return m + ' min ago'; var h = Math.floor(m / 60); return h + ' h ' + (m % 60) + ' min ago'; }
-  function safeUrl(u) { return (typeof u === 'string' && /^https?:\/\//i.test(u)) ? u : null; }
-  function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
-  function add(p, tag, text, cls) { var n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; p.appendChild(n); return n; }
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function dTxt(now, prev) { if (!isNum(now) || !isNum(prev)) return { t: '', c: 'flat' }; var d = now - prev; if (Math.abs(d) < 0.005) return { t: S.lang === 'he' ? '→ ללא שינוי מהבדיקה הקודמת' : '→ no change since the previous check', c: 'flat' }; return { t: (S.lang === 'he' ? (d > 0 ? '▲ עלייה של ' : '▼ ירידה של ') + Math.abs(d).toFixed(2) + ' נק׳ (היה ' + pct(prev) + ')' : (d > 0 ? '▲ up ' : '▼ down ') + Math.abs(d).toFixed(2) + ' pts (was ' + pct(prev) + ')'), c: d > 0 ? 'up' : 'down' }; }
-  function tzOff(ms) { var p = new Intl.DateTimeFormat('en-US', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date(ms)), o = {}; p.forEach(function (x) { o[x.type] = +x.value; }); return Date.UTC(o.year, o.month - 1, o.day, o.hour % 24, o.minute) - ms; }
-  function flightT() { if (!S.flDep) return null; var m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(S.flDep); if (!m) return null; var g = Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5]); return g - tzOff(g); }
-  function priv(t) { return String(t == null ? '' : t).replace(/\b(W[469U]\s?\d{3,4}|WUK\d{3,4}|WZZ\d{3,4})\b/g, 'your flight').replace(/Wizz Air your flight/gi, 'your Wizz Air flight'); }
-  function f7(E, M) { if (!isNum(E) || !isNum(M)) return null; return inv((lo(1 - Math.pow(1 - E / 100, 7)) + lo(1 - Math.pow(1 - M / 100, 7))) / 2) * 100; }
-  function bandCol(v, thr) { return v >= thr ? css('--red') : (v >= thr * 0.7 ? css('--amber') : css('--green')); }
+function toLocalInput(iso){if(!iso)return'';var d=new Date(iso);return d.toISOString().slice(0,16)}
+function fromLocalInput(v){return v?new Date(v+':00Z'):null}
 
-  /* model */
-  function clampP(p) { return Math.min(0.9999, Math.max(0.0001, p)); }
-  function lo(p) { p = clampP(p); return Math.log(p / (1 - p)); }
-  function inv(x) { return 1 / (1 + Math.exp(-x)); }
-  function computeModel(Epct, Piran, endMs, Pil, Wpct, now, floors) {
-    var d = Math.max(1, (endMs - now) / 864e5), M = 1 - Math.pow(1 - Piran, 1 / d), F = inv((lo(Epct / 100) + lo(M)) / 2);
-    if (floors && isNum(floors.F)) F = Math.max(F, floors.F / 100);
-    var out = { M: M * 100, F: F * 100, R: null, C1: null, C2: null };
-    var FT = flightT(), h = FT ? (FT - now) / 36e5 : 0, H = (H_END - now) / 36e5;
-    if (FT && now < FT && h > 0 && isNum(Pil) && isNum(Wpct)) {
-      var C1 = 1 - Math.pow(1 - Pil, h / H), C2 = 0.9 * (1 - Math.pow(1 - F, h / 24)), C = inv((lo(C1) + lo(C2)) / 2), R = C + 0.01 + Wpct / 100;
-      if (floors && isNum(floors.R)) R = Math.max(R, floors.R / 100);
-      out.R = R * 100; out.C1 = C1 * 100; out.C2 = C2 * 100;
-    }
-    return out;
-  }
+function compute(){
+ var e0=+$('e0').value/100, l0=+$('l0').value/100;
+ var mE=1,mL=1;signals.forEach(function(s){mE*=s.e;mL*=s.l});
+ var big=$('big').checked, capped=false;
+ if(!big&&mE>20){mE=20;capped=true}
+ var E=inv(lo(e0)+Math.log(mE)), L=inv(lo(l0)+Math.log(mL));
+ var P=+$('p').value/100, dl=fromLocalInput($('dl').value), M=null, d=null;
+ if(!$('moff').checked&&P>0&&P<1&&dl){d=Math.max(1,(dl-Date.now())/864e5);M=1-Math.pow(1-P,1/d)}
+ var F=M==null?E:inv((lo(E)+lo(M))/2);
+ var F7=M==null?1-Math.pow(1-E,7):inv((lo(1-Math.pow(1-E,7))+lo(1-Math.pow(1-M,7)))/2);
+ if(big){F=Math.max(F,0.25);F7=Math.max(F7,F)}
+ if(L<F)L=F;
+ return {E:E*100,M:M==null?null:M*100,F:F*100,L:L*100,F7:F7*100,d:d,P:P*100,capped:capped,big:big};
+}
+function decide(r){
+ var last=runs.length?runs[runs.length-1]:null, la=last?last.last_alerted:(snap&&snap.alert?snap.alert.last_alerted_pct:null);
+ var hard=signals.some(function(s){return['order','embassy','homefront','airspace','casualties'].indexOf(s.k)>=0&&s.e>=3})||r.big;
+ if(la==null){ if(r.F>=THR||hard) return {msg:'ALERT – '+(r.F>=THR?'F is at or above the 7% line':'a hard trigger occurred'),alert:true,la:r.F}; return {msg:'No alert – below the 7% line',alert:false,la:null}}
+ if(r.F<5) return {msg:'ALL CLEAR – F fell below 5% (last alert '+la.toFixed(2)+'%)',alert:false,la:null};
+ if(r.F>=la+3||hard) return {msg:'ALERT again – F is 3+ points above the last alert ('+la.toFixed(2)+'%)'+(hard?' or a new hard trigger':''),alert:true,la:r.F};
+ return {msg:'Alert still active (last alerted '+la.toFixed(2)+'%) – no new message',alert:true,la:la};
+}
+function render(){
+ var r=compute(), dc=decide(r);
+ var body='<b>F '+pct(r.F)+'</b> · E '+pct(r.E)+' · M '+(r.M==null?'off (F = E)':pct(r.M)+' <span class="note">(P '+r.P.toFixed(1)+'%, '+r.d.toFixed(1)+' days)</span>')+' · L '+pct(r.L,1)+' · F7 '+pct(r.F7)+'<br>'+esc(dc.msg)+(r.capped?'<br><span class="note">Capped at ×20 for one check.</span>':'');
+ $('calc').innerHTML=body;$('calc').className='res'+(dc.alert?' alert':'');
+ return {r:r,dc:dc};
+}
+['e0','l0','p','dl','moff','big'].forEach(function(i){$(i).oninput=render;$(i).onchange=render});
+function drawSigs(){var tb=$('sigs').querySelector('tbody');tb.innerHTML='';
+ signals.forEach(function(s,i){var t=document.createElement('tr');t.innerHTML='<td>'+esc(s.label)+(s.src?'<div class="note">'+esc(s.src)+'</div>':'')+'</td><td class="num">'+s.e+'</td><td class="num">'+s.l+'</td><td><button data-i="'+i+'" aria-label="Remove">✕</button></td>';tb.appendChild(t)});
+ tb.querySelectorAll('button').forEach(function(b){b.onclick=function(){signals.splice(+b.dataset.i,1);drawSigs();render()}});}
+$('add').onclick=function(){var s=SIG[$('sig').value], e=+$('lr').value, l=+$('lrl').value;
+ if(!(e>0)||!(l>0)){$('sigwarn').textContent='Enter ratios above 0.';return}
+ if(s[0]==='quiet'){var today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'});
+  if(signals.some(function(x){return x.k==='quiet'})||runs.some(function(x){return x.quiet_day===today})){$('sigwarn').textContent='Quiet-day factor already used today (Israel date).';return}}
+ signals.push({k:s[0],label:s[1],e:e,l:l,src:$('src').value.trim(),t:new Date().toISOString()});$('src').value='';drawSigs();render()};
+$('reset').onclick=function(){signals=[];drawSigs();fillStart(true);render()};
+$('save').onclick=function(){var o=render(),r=o.r,today=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jerusalem'});
+ runs.push({utc:new Date().toISOString(),F:+r.F.toFixed(2),E:+r.E.toFixed(3),M:r.M==null?null:+r.M.toFixed(3),L:+r.L.toFixed(2),F7:+r.F7.toFixed(2),P:r.P,deadline:$('dl').value,slug:$('slug').value,signals:signals,last_alerted:o.dc.la,quiet_day:signals.some(function(x){return x.k==='quiet'})?today:null});
+ try{localStorage.setItem(LS,JSON.stringify(runs.slice(-500)))}catch(e){}
+ signals=[];drawSigs();fillStart(false);render();show(runs[runs.length-1],'Your run saved '+ilTime(runs[runs.length-1].utc));chart()};
+$('export').onclick=function(){var b=new Blob([JSON.stringify(runs,null,1)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='iran-watch-runs.json';a.click()};
 
-  /* loading */
-  function fetchJson(url, headers, ms) {
-    var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null, timer = ctl ? setTimeout(function () { ctl.abort(); }, ms || 12000) : null;
-    return fetch(url, { cache: 'no-store', headers: headers || {}, signal: ctl ? ctl.signal : undefined }).then(function (r) { if (timer) clearTimeout(timer); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); },
-      function (e) { if (timer) clearTimeout(timer); throw new Error(e && e.name === 'AbortError' ? 'timed out' : 'blocked or offline'); });
-  }
-  function loadData() {
-    return fetchJson(API_URL, { 'Accept': 'application/vnd.github.raw+json' })
-      .catch(function () { return fetchJson(RAW_URL + '?t=' + Date.now()); })
-      .catch(function () { return fetchJson('data.json?t=' + Date.now()); });
-  }
-  function gammaMarkets(slug) { return fetchJson(GAMMA + encodeURIComponent(slug)).then(function (j) { var ev = Array.isArray(j) ? j[0] : j; if (!ev || !Array.isArray(ev.markets)) throw new Error('no market data'); return ev.markets; }); }
-  function yesPrice(ms, re) { for (var i = 0; i < ms.length; i++) { var m = ms[i], t = (m.groupItemTitle || '') + ' ' + (m.question || ''); if (!re.test(t) || m.closed) continue; try { var p = parseFloat(JSON.parse(m.outcomePrices)[0]); if (isFinite(p)) return p; } catch (e) {} } return null; }
-  var RE_NOV30 = /nov(ember)?\.?\s*30/i, RE_DEC31 = /dec(ember)?\.?\s*31/i;
-  function loadLive() {
-    if (!data) return Promise.resolve();
-    return Promise.all([gammaMarkets(SLUG_IRAN), gammaMarkets(SLUG_IL).catch(function () { return null; })]).then(function (res) {
-      var now = Date.now(), pNov = yesPrice(res[0], RE_NOV30), pDec = yesPrice(res[0], RE_DEC31), Piran, endMs, label;
-      if (isNum(pNov) && now < NOV30_END) { Piran = pNov; endMs = NOV30_END; label = '30 Nov'; } else if (isNum(pDec)) { Piran = pDec; endMs = DEC31_END; label = '31 Dec'; } else throw new Error('price not found');
-      var Pil = res[1] ? yesPrice(res[1], RE_NOV30) : null; if (!isNum(Pil)) Pil = data.model && data.model.P_il_nov30;
-      var md = data.model || {}, r = computeModel(isNum(data.major.E) ? data.major.E : (md.E < 1 ? md.E * 100 : md.E), Piran, endMs, Pil, md.W, now, { F: md.F_floor, R: md.R_floor });
-      live = { at: now, Piran: Piran, label: label, Pil: Pil, M: r.M, F: r.F, R: r.R, C1: r.C1, C2: r.C2, error: null };
-    }).catch(function (e) { live = { at: Date.now(), error: e && e.message ? e.message : 'unavailable' }; });
-  }
+$('fetch').onclick=function(){var slug=$('slug').value.trim()||DEF_SLUG;$('fetchmsg').textContent='Reading Polymarket…';
+ fetch('https://gamma-api.polymarket.com/events?slug='+encodeURIComponent(slug),{cache:'no-store'}).then(function(x){if(!x.ok)throw new Error('HTTP '+x.status);return x.json()}).then(function(d){
+  var ev=d&&d[0];if(!ev)throw new Error('event not found');var now=Date.now(),best=null;
+  (ev.markets||[]).forEach(function(m){var end=Date.parse(m.endDate||'');var pr=m.outcomePrices;try{pr=typeof pr==='string'?JSON.parse(pr):pr}catch(e){pr=null}
+   if(m.closed||!(end>now)||!pr)return;var y=+pr[0];var bid=+m.bestBid,ask=+m.bestAsk;if(bid>0&&ask>0&&ask>=bid)y=(bid+ask)/2;
+   if(!best||end<best.end)best={end:end,y:y,q:m.question||m.groupItemTitle,vol:+m.volume||0}});
+  if(!best)throw new Error('no open outcome – try the next follow-on event');
+  $('p').value=(best.y*100).toFixed(1);$('dl').value=toLocalInput(new Date(best.end).toISOString());
+  $('fetchmsg').textContent='Nearest open outcome: '+best.q+' – '+(best.y*100).toFixed(1)+'% (volume $'+Math.round(best.vol).toLocaleString()+')'+(best.vol<50000?' · thin market, cross-check the next outcome':'');render();
+ }).catch(function(e){$('fetchmsg').textContent='Could not read the live price ('+e.message+'). Open polymarket.com/event/'+slug+' and type the Yes price and deadline.'})};
 
-  /* current values */
-  function cur() {
-    var upd = Date.parse(data.updated_utc), useLive = live && !live.error && live.at > upd;
-    var FT = flightT(), fa = !!(data.flight && data.flight.active && (!FT || Date.now() < FT + 2 * 36e5));
-    return { upd: upd, useLive: useLive, F: useLive ? live.F : data.major.F, M: useLive ? live.M : data.major.M, E: data.major.E, L: (data.limited || {}).L,
-      R: fa ? (useLive && isNum(live.R) ? live.R : data.flight.R) : null, fa: fa,
-      F7: isNum(data.major.F7) && !useLive ? data.major.F7 : f7(data.major.E, useLive ? live.M : data.major.M) };
-  }
-  function histPts(k, days, withNow) {
-    var now = Date.now(), from = days ? now - days * 864e5 : 0;
-    var pts = (data.history || []).map(function (h) { return { t: Date.parse(h.utc), v: k === 'F7' ? (isNum(h.F7) ? h.F7 : f7(h.E, h.M)) : h[k] }; }).filter(function (p) { return isNum(p.v) && p.t >= from; });
-    if (withNow) { var c = cur(); if (isNum(c[k])) { var t = c.useLive && (k === 'F' || k === 'F7' || k === 'M' || k === 'R') ? live.at : c.upd; if (!pts.length || pts[pts.length - 1].t < t) pts.push({ t: t, v: c[k], live: c.useLive }); } }
-    return pts;
-  }
-  function rangeDays(r) { for (var i = 0; i < RANGES.length; i++) if (RANGES[i][0] === r) return RANGES[i][1]; return 7; }
-
-  /* generic SVG line chart with hover */
-  function lineChart(svg, tip, series, opts) {
-    var W = Math.round((svg.parentNode && svg.parentNode.clientWidth) || svg.getBoundingClientRect().width || 600); if (W < 200) W = 600;
-    var H = +(svg.getAttribute('data-h') || 260); if (W < 480) H = Math.round(H * 0.85);
-    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.setAttribute('width', W); svg.setAttribute('height', H);
-    var PL = opts.padL || 44, PR = 14, PT = 20, PB = 26;
-    var all = []; series.forEach(function (s) { all = all.concat(s.pts); });
-    if (!all.length) { svg.innerHTML = '<text x="' + W / 2 + '" y="' + H / 2 + '" text-anchor="middle" fill="' + css('--muted') + '" font-size="14">No data in this range</text>'; svg.onmousemove = null; return; }
-    var t0 = Math.min.apply(null, all.map(function (p) { return p.t; })), t1 = Math.max.apply(null, all.map(function (p) { return p.t; })); if (t1 - t0 < 36e5) { t0 -= 18e5; t1 += 18e5; }
-    var vmax = Math.max.apply(null, all.map(function (p) { return p.v; })); (opts.lines || []).forEach(function (l) { vmax = Math.max(vmax, l.v); }); vmax *= 1.08;
-    var tstep = [0.1, 0.2, 0.25, 0.5, 1, 2, 2.5, 5, 10, 20, 25, 50].filter(function (q) { return vmax / q <= 5; })[0] || 50;
-    if (!opts.log) vmax = Math.max(tstep, Math.ceil(vmax / tstep) * tstep);
-    var vmin = opts.log ? Math.max(0.1, Math.min.apply(null, all.map(function (p) { return p.v; })) * 0.8) : 0;
-    function x(t) { return PL + (t - t0) / (t1 - t0) * (W - PL - PR); }
-    function y(v) { if (opts.log) { var a = Math.log(vmin), b = Math.log(vmax); return H - PB - (Math.log(Math.max(v, vmin)) - a) / (b - a) * (H - PT - PB); } return H - PB - (v - vmin) / (vmax - vmin) * (H - PT - PB); }
-    var g = css('--line'), mu = css('--muted'), s = '';
-    var ticks = []; if (opts.log) ticks = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50].filter(function (v) { return v >= vmin && v <= vmax; }); else for (var tv = 0; tv <= vmax + 1e-9; tv += tstep) ticks.push(Math.round(tv * 100) / 100);
-    var tdp = opts.log ? 1 : (tstep < 1 ? (tstep === 0.25 ? 2 : 1) : 0);
-    ticks.forEach(function (v) { s += '<line x1="' + PL + '" x2="' + (W - PR) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="' + g + '"/><text x="' + (PL - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="11" fill="' + mu + '">' + (opts.log ? (v < 1 ? v.toFixed(1) : String(v)) : v.toFixed(tdp)) + '%</text>'; });
-    var span = t1 - t0, maxT = Math.max(2, Math.floor((W - PL - PR) / 92)), steps = [36e5, 3 * 36e5, 6 * 36e5, 12 * 36e5, 864e5, 2 * 864e5], step = steps.filter(function (q) { return span / q <= maxT; })[0] || 2 * 864e5, tt = Math.ceil(t0 / step) * step;
-    for (; tt <= t1; tt += step) s += '<text x="' + x(tt) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="11" fill="' + mu + '">' + (step >= 864e5 || (step >= 12 * 36e5) ? fmt(tt, { day: 'numeric', month: 'short', hour: undefined, minute: undefined }) + (step < 864e5 ? ' ' + fmt(tt) : '') : fmt(tt)) + '</text>';
-    (opts.lines || []).forEach(function (l) { s += '<line x1="' + PL + '" x2="' + (W - PR) + '" y1="' + y(l.v) + '" y2="' + y(l.v) + '" stroke="' + l.c + '" stroke-width="1.5" stroke-dasharray="6 5"/><text x="' + (PL + 6) + '" y="' + (y(l.v) - 5) + '" text-anchor="start" font-size="12" font-weight="700" fill="' + l.c + '">' + esc(l.label) + '</text>'; });
-    series.forEach(function (se) {
-      if (!se.pts.length) return;
-      var d = se.pts.map(function (p, i) { return (i ? 'L' : 'M') + x(p.t).toFixed(1) + ' ' + y(p.v).toFixed(1); }).join(' ');
-      if (opts.area && series.length === 1) s += '<path d="' + d + ' L' + x(se.pts[se.pts.length - 1].t) + ' ' + (H - PB) + ' L' + x(se.pts[0].t) + ' ' + (H - PB) + ' Z" fill="' + se.c + '" fill-opacity="0.13"/>';
-      s += '<path d="' + d + '" fill="none" stroke="' + se.c + '" stroke-width="2.4" stroke-linejoin="round"/>';
-      var l = se.pts[se.pts.length - 1]; s += '<circle cx="' + x(l.t) + '" cy="' + y(l.v) + '" r="4.5" fill="' + se.c + '"/>';
-    });
-    var evs = (opts.events || []).filter(function (e) { return e.t >= t0 && e.t <= t1; });
-    evs.forEach(function (e) { s += '<circle cx="' + x(e.t).toFixed(1) + '" cy="' + (H - PB - 5) + '" r="4" fill="' + e.c + '" stroke="' + css('--card') + '" stroke-width="1.5"/>'; });
-    if (opts.pin) s += '<line x1="' + x(opts.pin) + '" x2="' + x(opts.pin) + '" y1="' + PT + '" y2="' + (H - PB) + '" stroke="' + css('--ink') + '" stroke-width="1.2" stroke-dasharray="3 3"/>';
-    s += '<g id="' + svg.id + 'H" style="display:none"><line class="hl" y1="' + PT + '" y2="' + (H - PB) + '" stroke="' + mu + '" stroke-width="1"/></g><rect x="' + PL + '" y="0" width="' + (W - PL - PR) + '" height="' + H + '" fill="transparent"/>';
-    svg.innerHTML = s;
-    var hg = svg.querySelector('#' + svg.id + 'H');
-    function near(clientX) {
-      var r = svg.getBoundingClientRect(), vx = (clientX - r.left) / r.width * W, t = t0 + (vx - PL) / (W - PL - PR) * (t1 - t0), best = null;
-      series.forEach(function (se) { se.pts.forEach(function (p) { if (!best || Math.abs(p.t - t) < Math.abs(best - t)) best = p.t; }); });
-      return { t: best, r: r };
-    }
-    function show(ev) {
-      var cx = ev.touches ? ev.touches[0].clientX : ev.clientX, n = near(cx); if (n.t == null) return;
-      hg.style.display = ''; var ln = hg.querySelector('.hl'); ln.setAttribute('x1', x(n.t)); ln.setAttribute('x2', x(n.t));
-      var h = '<b>' + fmtFull(n.t) + '</b>';
-      series.forEach(function (se) { var p = se.pts.filter(function (q) { return q.t === n.t; })[0]; if (p) h += '<br><i style="background:' + se.c + '"></i>' + esc(se.name) + ': <b>' + pct(p.v) + '</b>' + (p.live ? ' (live)' : ''); });
-      var prevT = null; series.forEach(function (se) { se.pts.forEach(function (q) { if (q.t < n.t && (prevT == null || q.t > prevT)) prevT = q.t; }); });
-      var near2 = evs.filter(function (e) { return e.t <= n.t && (prevT == null || e.t > prevT); }).slice(-3);
-      near2.forEach(function (e) { h += '<br>📰 ' + esc(e.text.length > 70 ? e.text.slice(0, 68) + '…' : e.text); });
-      if (opts.onPin) h += '<br><span style="opacity:.7">Click to pin</span>';
-      tip.innerHTML = h; tip.style.display = 'block'; tip.style.whiteSpace = near2.length ? 'normal' : 'nowrap'; tip.style.maxWidth = '300px';
-      var px = (x(n.t) / W) * n.r.width; tip.style.left = Math.min(n.r.width - tip.offsetWidth - 4, Math.max(4, px + 12)) + 'px'; tip.style.top = '8px';
-    }
-    svg.onmousemove = show; svg.ontouchstart = show; svg.ontouchmove = show;
-    svg.onmouseleave = function () { hg.style.display = 'none'; tip.style.display = 'none'; };
-    svg.onclick = opts.onPin ? function (ev) { var n = near(ev.clientX); if (n.t != null) opts.onPin(n.t); } : null;
-  }
-  function spark(svg, pts, col, thr) {
-    if (!pts.length) { svg.innerHTML = ''; return; }
-    var W = 200, H = 46, t0 = pts[0].t, t1 = pts[pts.length - 1].t || t0 + 1, vs = pts.map(function (p) { return p.v; }), mx = Math.max.apply(null, vs) * 1.1, mn = Math.min.apply(null, vs) * 0.9;
-    if (thr && thr < mx * 1.5) mx = Math.max(mx, thr * 1.05); if (mx - mn < 0.01) { mx += 0.5; mn = Math.max(0, mn - 0.5); }
-    function x(t) { return 2 + (t - t0) / Math.max(1, t1 - t0) * (W - 4); } function y(v) { return H - 3 - (v - mn) / (mx - mn) * (H - 6); }
-    var d = pts.map(function (p, i) { return (i ? 'L' : 'M') + x(p.t).toFixed(1) + ' ' + y(p.v).toFixed(1); }).join(' ');
-    svg.innerHTML = (thr && thr <= mx ? '<line x1="0" x2="' + W + '" y1="' + y(thr) + '" y2="' + y(thr) + '" stroke="' + css('--red') + '" stroke-dasharray="4 3" stroke-width="1"/>' : '') +
-      '<path d="' + d + ' L' + x(t1) + ' ' + H + ' L' + x(t0) + ' ' + H + ' Z" fill="' + col + '" fill-opacity=".14"/><path d="' + d + '" fill="none" stroke="' + col + '" stroke-width="2"/>';
-  }
-
-  /* render */
-  function render() {
-    if (!data) return;
-    var c = cur(), thr = +S.thr || 7, thrR = +S.thrR || 25;
-    safeRun('verdict', function () { renderVerdict(c); }); safeRun('hero', function () { renderHero(c, thr); }); safeRun('h7', function () { renderH7(c); });
-    safeRun('banner', function () { renderBanner(c, thr); }); safeRun('cards', function () { renderCards(c, thr, thrR); }); safeRun('fgate', function () { flightGate(c); }); safeRun('badges', renderBadges); safeRun('flight', function () { renderFlight(c, thrR); });
-    safeRun('open', renderOpen); safeRun('summary', function () { renderSummary(c, thr, thrR); }); safeRun('glance', renderGlance); safeRun('items', renderItems);
-    if (curTab === 'now') { safeRun('chg', function () { renderChanges(c); }); safeRun('sigmini', renderSigMini); }
-    if (curTab === 'signals') { safeRun('lights', renderLights); safeRun('sigmini', renderSigMini); safeRun('main', function () { renderMain(thr); }); safeRun('tl', renderTimeline); safeRun('cmp', function () { renderCmp(c, thr); }); }
-    if (curTab === 'bets') { safeRun('best', function () { renderBest(c); }); safeRun('markets', function () { renderMarkets(c); }); safeRun('hist', histRender); }
-    if (curTab === 'record') safeRun('bt', renderBacktest);
-    if (curTab === 'model') { safeRun('parts', function () { renderParts(c); }); safeRun('wi', function () { if (!view.wi) wiReset(); else wiCalc(); }); }
-    safeRun('lang', function () { applyLang(); txAll(); renderLabels(); }); safeRun('post', function () { postRender(c); }); safeRun('a11y', a11yLang); safeRun('notify', function () { notifyCheck(c, thr, thrR); }); if (view.drillK) safeRun('drill', renderDrill);
-  }
-  function renderHero(c, thr) {
-    var he = S.lang === 'he', F = c.F, max = Math.max(10, Math.ceil(Math.max(F, thr) * 1.25)), col = bandCol(F, thr);
-    $('hero').style.setProperty('--hc', col);
-    var n = $('hNum'); n.textContent = pct(F);
-    var st = $('hStatus'); st.textContent = F >= thr ? T('stAbove') : (F >= thr * 0.7 ? T('stElev') : T('stBelow')); st.className = 'status ' + (F >= thr ? 'bad' : F >= thr * 0.7 ? 'warn' : 'ok');
-    var gap = thr - F;
-    var he = S.lang === 'he';
-    $('hDist').textContent = gap > 0 ? (he ? gap.toFixed(1) + ' נקודות מתחת לקו ההתרעה של ' + thr + '%' : gap.toFixed(1) + ' points below the ' + thr + '% alert line')
-      : (he ? 'מעל קו ההתרעה של ' + thr + '% ב-' + (-gap).toFixed(1) + ' נקודות' : 'Above the ' + thr + '% alert line by ' + (-gap).toFixed(1) + ' points');
-    $('hDist').textContent += d24('F', F); $('hDist').style.color = col;
-    var f = $('hFill'); f.style.width = Math.min(100, F / max * 100) + '%'; f.style.background = col;
-    $('hPin').style.left = Math.min(100, F / max * 100) + '%'; $('hPin').style.background = col;
-    $('hMark').style.left = (thr / max * 100) + '%'; $('hThrLbl').textContent = (he ? 'התרעה ' : 'alert ') + thr + '%'; $('hMaxLbl').textContent = max + '%';
-    $('hRangeLbl').textContent = '';
-    var pts = histPts('F', rangeDays(view.hero), true), tr = $('hTrend');
-    if (pts.length < 2) { tr.textContent = 'Trend: not enough history yet'; $('hSpark').innerHTML = ''; $('hTsub').textContent = ''; return; }
-    var first = pts[0], d = F - first.v, rel = first.v ? d / first.v * 100 : 0, wanted = rangeDays(view.hero), span = (Date.now() - first.t) / 864e5;
-    tr.innerHTML = '<span class="' + (Math.abs(d) < 0.05 ? 'flat' : d > 0 ? 'up' : 'down') + '">' + '' + (Math.abs(d) < 0.05 ? T('flat') : (d > 0 ? T('upW') : T('downW')) + ' ' + Math.abs(d).toFixed(2) + ' ' + T('pts') + ' (' + (d > 0 ? '+' : '−') + Math.abs(rel).toFixed(0) + '%)') + '</span> <span class="meta">' + T('since') + ' ' + fmtFull(first.t) + (wanted && span < wanted - 0.2 ? ' (' + T('wstart') + ')' : '') + '</span>';
-    var vs = pts.map(function (p) { return p.v; });
-    var rng = (isNum(c.E) && isNum(c.M)) ? (he ? 'החדשות: ' + pct(c.E, 1) + ' · השווקים: ' + pct(c.M, 1) + ' · ' : 'News view ' + pct(c.E, 1) + ' · markets ' + pct(c.M, 1) + ' · ') : '';
-    $('hTsub').textContent = rng + (he ? 'נמוך ' + pct(Math.min.apply(null, vs)) + ' · גבוה ' + pct(Math.max.apply(null, vs)) + ' · ' + pts.length + ' בדיקות · קו מקווקו = קו ההתרעה ' + thr + '%' : 'Low ' + pct(Math.min.apply(null, vs)) + ' · high ' + pct(Math.max.apply(null, vs)) + ' · ' + pts.length + ' checks · dashed line = your ' + thr + '% alert');
-    lineChart($('hSpark'), $('hTip'), [{ name: he ? '24 שעות' : '24-hour chance', c: col, pts: pts }], { lines: [{ v: thr, c: css('--red'), label: (he ? 'התרעה ' : 'Alert ') + thr + '%' }], area: true, padL: 40 });
-  }
-  function renderBanner(c, thr) {
-    var b = $('banner'), alertOn = data.alert && data.alert.active, stale = Date.now() - c.upd > 150 * 60000, cls, head, small = '';
-    if (alertOn) { cls = 'bad'; head = '🚨 ALERT ACTIVE – main estimate ' + pct(c.F); small = data.alert.last_alert_utc ? 'Alert sent ' + fmtFull(data.alert.last_alert_utc) + ' at ' + pct(data.alert.last_alerted_pct) : ''; }
-    else if (c.F >= thr * 0.7) { cls = 'warn'; head = 'Elevated – main estimate ' + pct(c.F) + ', alert line ' + thr + '%'; }
-    else { cls = 'ok'; head = (S.lang === 'he' ? 'הבדיקה האחרונה (' : 'Latest check (') + fmt(c.upd) + '): ' + cleanSummary(data.summary); }
-    var trig = (data.alert && data.alert.hard_triggers) || []; if (trig.length) small += (small ? ' · ' : '') + 'Hard triggers: ' + trig.map(function (t) { return t.text || t; }).join('; ');
-    if (live && live.error) small += (small ? ' · ' : '') + (S.lang === 'he' ? 'מחירי השוק החיים לא זמינים כרגע – מוצגת הבדיקה השמורה האחרונה.' : 'Live market prices unavailable right now – showing the latest saved check.');
-    else if (c.useLive) small += (small ? ' · ' : '') + 'Market part refreshed live at ' + fmt(live.at) + ' (Iran airspace by ' + live.label + ': ' + pct(live.Piran * 100, 1) + ').';
-    if (stale) small += (small ? ' · ' : '') + 'No new automated check for ' + ago(c.upd).replace(' ago', '') + ' – the hourly watch may be paused.';
-    b.className = 'banner ' + (stale && !alertOn ? 'warn' : cls); clear(b); add(b, 'span', null, 'dot'); var bd = add(b, 'div', head); if (small) add(bd, 'small', small);
-  }
-  function setCard(k, v, prev, thr) {
-    $('v' + k).textContent = pct(v); var d = dTxt(v, prev), e = $('d' + k); e.textContent = d.t; e.className = 'delta ' + d.c;
-    if ($('s' + k)) spark($('s' + k), histPts(k, rangeDays(view.main), true), css(SERIES[k].c), thr);
-  }
-  function renderCards(c, thr, thrR) {
-    setCard('F', c.F, data.major.prev_F, thr); setCard('L', c.L, (data.limited || {}).prev_L); setCard('M', c.M, data.history && data.history.length > 1 ? data.history[data.history.length - 2].M : null);
-    $('mNote').textContent = 'Iran full airspace closure by ' + (c.useLive ? live.label + ' = ' + pct(live.Piran * 100, 1) + ' (live)' : '30 Nov = ' + pct((data.model.P_iran_nov30 || 0) * 100, 1)) + '.';
-    var fl = data.flight || {}, FT = flightT();
-    if ($('sR')) { $('sR').style.display = c.fa ? '' : 'none'; if (c.fa) spark($('sR'), histPts('R', rangeDays(view.main), true), css(SERIES.R.c), thrR); }
-    if (c.fa) {
-      $('rTitle').textContent = '✈️ ' + (FT && S.flNo ? S.flNo : (S.flDep ? T('yourFlight') : (S.lang === 'he' ? 'טיסה במעקב' : 'Tracked flight'))) + ' – ' + T('cancelRisk');
-      $('vR').textContent = pct(c.R, 1); $('vR').style.color = bandCol(c.R, thrR);
-      var d = dTxt(c.R, fl.prev_R); $('dR').textContent = d.t + ' · ' + T('about') + ' ' + Math.round(100 - c.R) + '% ' + T('itFlies'); $('dR').className = 'delta ' + d.c;
-      var cd = $('cd'); clear(cd); var ms = FT ? FT - Date.now() : 0;
-      if (ms > 0) { [[Math.floor(ms / 864e5), 'days'], [Math.floor(ms / 36e5) % 24, 'hours'], [Math.floor(ms / 6e4) % 60, 'min']].forEach(function (a) { var x = add(cd, 'div'); add(x, 'b', String(a[0])); add(x, 'span', a[1]); }); }
-      $('rNote').textContent = priv(heOr(fl, 'status_note') || '') + ' ' + T('yourLine') + ': ' + thrR + '%.';
-    } else { $('rTitle').textContent = T('flightWatch'); $('vR').textContent = T('ended'); $('dR').textContent = ''; clear($('cd')); $('rNote').textContent = ''; }
-  }
-  function renderTogs() {
-    var t = $('togs'); clear(t);
-    Object.keys(SERIES).forEach(function (k) { var b = add(t, 'button', null, 'tog' + (view.on[k] ? ' on' : '')); b.style.setProperty('--c', css(SERIES[k].c)); add(b, 'i'); add(b, 'span', SERIES[k].n);
-      b.onclick = function () { view.on[k] = !view.on[k]; renderTogs(); renderMain(+S.thr || 7); }; });
-  }
-  function renderMain(thr) {
-    var days = rangeDays(view.main), series = [];
-    Object.keys(SERIES).forEach(function (k) { if (view.on[k]) series.push({ name: SERIES[k].n, c: css(SERIES[k].c), pts: histPts(k, days, true) }); });
-    var lines = []; if (view.on.F) lines.push({ v: thr, c: css('--red'), label: 'Alert ' + thr + '% (24 h)' }); if (view.on.F7) lines.push({ v: +S.thr7 || 15, c: css('--violet'), label: 'Alert ' + (+S.thr7 || 15) + '% (7 days)' }); if (view.on.R) lines.push({ v: +S.thrR || 25, c: css('--cR'), label: 'Flight alert ' + (+S.thrR || 25) + '%' });
-    lineChart($('mainChart'), $('mTip'), series, { events: evList(), lines: lines, log: view.scale === 'log', pin: view.pinned, onPin: function (t) { view.pinned = view.pinned === t ? null : t; renderMain(thr); renderPinned(); } });
-  }
-  function renderPinned() {
-    var p = $('pinned'); if (!view.pinned) { p.className = 'pinned'; return; }
-    var h = (data.history || []).filter(function (x) { return Date.parse(x.utc) === view.pinned; })[0], i = (data.history || []).indexOf(h), pr = i > 0 ? data.history[i - 1] : null;
-    if (!h) { p.className = 'pinned show'; p.innerHTML = '<b>Live recalculation</b> at ' + fmtFull(view.pinned) + ' – market prices only. <button class="lnk" id="unpin">Unpin</button>'; $('unpin').onclick = function () { view.pinned = null; renderMain(+S.thr || 7); renderPinned(); }; return; }
-    var rows = Object.keys(SERIES).map(function (k) { var d = pr && isNum(h[k]) && isNum(pr[k]) ? h[k] - pr[k] : null; return '<tr><td><i style="display:inline-block;width:9px;height:9px;border-radius:50%;background:' + css(SERIES[k].c) + '"></i> ' + SERIES[k].n + '</td><td class="n"><b>' + pct(h[k]) + '</b></td><td class="n ' + (d == null || Math.abs(d) < 0.005 ? 'flat' : d > 0 ? 'up' : 'down') + '">' + (d == null ? '' : (d > 0 ? '+' : '') + d.toFixed(2)) + '</td></tr>'; }).join('');
-    p.className = 'pinned show'; p.innerHTML = '<b>📌 Check at ' + esc(fmtFull(view.pinned)) + '</b> <span class="meta">vs. the check before it</span> <button class="lnk" id="unpin" style="float:right">Unpin ✕</button><table>' + rows + '</table>';
-    $('unpin').onclick = function () { view.pinned = null; renderMain(+S.thr || 7); renderPinned(); };
-  }
-  function renderParts(c) {
-    var p = $('parts'); clear(p);
-    [['E', 'News signals (E)', c.E], ['M', 'Betting markets (M)', c.M], ['F', 'Main estimate – blend of both (F)', c.F]].forEach(function (a) { var d = add(p, 'div', null, 'part'); d.style.setProperty('--c', css(SERIES[a[0]].c)); add(d, 'b', pct(a[2])); add(d, 'span', a[1]); });
-  }
-  var WISC = [
-    ['order', '🎯 Strike go-order reported', 10, 2.0, null],
-    ['tankers', '✈️ Tankers / AWACS massing', 8, 1.8, null],
-    ['embassy', '🏛️ US embassy departure order', 5, 1.5, null],
-    ['homefront', '🚨 Home Front guideline change', 8, 1.6, null],
-    ['airspace', '🛑 Regional airspace closure', 8, 1.6, 'air'],
-    ['casualties', '💥 US casualties / jet downed', 4, 2.5, null],
-    ['iranfire', '🚀 Iran hits US base or ship', 1.75, 1.8, null],
-    ['limited', '🎯 US limited strike on Iran', 1.5, 1.0, null],
-    ['airlines', '🛫 Foreign airlines cancel Israel', 1.3, 1.1, 'W20'],
-    ['majorstart', '🔥 Major campaign begins', 0, 0, 'floor'],
-    ['calm', '🕊️ Talks announced / calming', 0.8, 0.85, null],
-    ['quiet', '😴 Quiet 24 hours', 0.8, 0.8, null]];
-  function wiScUi() {
-    var box = $('wiSc'); clear(box); view.wiSc = view.wiSc || {};
-    WISC.forEach(function (x) { var b = add(box, 'button', x[1], (x[2] && x[2] < 1 ? 'dn' : '') + (view.wiSc[x[0]] ? ' on' : '')); b.type = 'button';
-      b.onclick = function () { view.wiTouched = true; view.wiSc[x[0]] = !view.wiSc[x[0]]; wiScUi(); wiCalc(); }; });
-  }
-  function wiReset() {
-    var c = cur(), md = data.model || {};
-    view.wi = { E: c.E, P: (c.useLive ? live.Piran : md.P_iran_nov30) * 100, I: (c.useLive && isNum(live.Pil) ? live.Pil : md.P_il_nov30) * 100, W: md.W != null ? md.W : 5, L: c.L };
-    view.wiSc = {}; wiScUi(); $('wiL').value = view.wi.L;
-    $('wiE').value = view.wi.E; $('wiP').value = view.wi.P; $('wiI').value = view.wi.I; $('wiW').value = view.wi.W; wiCalc();
-  }
-  function wiCalc() {
-    var w = view.wi, now = Date.now(), c = cur(), thr = +S.thr || 7, thrR = +S.thrR || 25, thr7 = +S.thr7 || 15, sc = view.wiSc || {};
-    var oddsE = 1, oddsL = 1, W = w.W, floor = null, P = w.P / 100, I = w.I / 100;
-    WISC.forEach(function (x) { if (!sc[x[0]]) return; if (x[2]) oddsE *= x[2]; if (x[3]) oddsL *= x[3];
-      if (x[4] === 'W20') W = Math.max(W, 20); if (x[4] === 'floor') floor = 25; if (x[4] === 'air') { P = Math.max(P, 0.5); I = Math.max(I, 0.3); } });
-    oddsE = Math.min(oddsE, sc.majorstart ? 1e9 : 20);
-    var E = inv(lo(Math.min(99.9, Math.max(0.01, w.E)) / 100) + Math.log(oddsE)) * 100;
-    $('wiEv').textContent = pct(w.E, 1) + (oddsE !== 1 ? ' → ' + pct(E, 1) : ''); $('wiPv').textContent = pct(w.P, 1) + (P * 100 !== w.P ? ' → ' + pct(P * 100, 0) : '');
-    $('wiIv').textContent = pct(w.I, 1) + (I * 100 !== w.I ? ' → ' + pct(I * 100, 0) : ''); $('wiWv').textContent = w.W + '%' + (W !== w.W ? ' → ' + W + '%' : '');
-    var Lw = inv(lo(Math.min(99, Math.max(0.5, w.L)) / 100) + Math.log(oddsL)) * 100; $('wiLv').textContent = pct(w.L, 1) + (oddsL !== 1 ? ' → ' + pct(Lw, 1) : '');
-    var r = computeModel(E, P, now < NOV30_END ? NOV30_END : DEC31_END, I, W, now, floor ? { F: floor } : {});
-    var F7v = f7(E, r.M); if (floor) F7v = Math.max(F7v, 60); Lw = Math.max(Lw, r.F + 5);
-    var md0 = data.model || {}, b0 = computeModel(c.E, (c.useLive ? live.Piran : md0.P_iran_nov30), now < NOV30_END ? NOV30_END : DEC31_END, (c.useLive && isNum(live.Pil) ? live.Pil : md0.P_il_nov30), md0.W != null ? md0.W : 5, now, {});
-    function anc(x, base, now0) { return isNum(x) && isNum(base) && isNum(now0) ? Math.max(0, Math.min(100, now0 + (x - base))) : x; }
-    var F70 = f7(c.E, b0.M); r = { F: anc(r.F, b0.F, c.F), M: anc(r.M, b0.M, c.M), R: anc(r.R, b0.R, c.R) }; F7v = anc(F7v, F70, c.F7); if (floor) { r.F = Math.max(r.F, 25); F7v = Math.max(F7v, 60); }
-    var o = $('wiOut'); clear(o);
-    function box(t, v, col, sub) { var a = add(o, 'div'); add(a, 'div', t, 'meta'); var b = add(a, 'b', v); if (col) b.style.color = col; add(a, 'div', sub, 'meta'); }
-    function dl(x, y) { var d = x - y; return Math.abs(d) < 0.005 ? 'same as now' : (d > 0 ? '+' : '') + d.toFixed(2) + ' vs now'; }
-    box('Major campaign – 24 h', pct(r.F), bandCol(r.F, thr), dl(r.F, c.F) + (r.F >= thr ? ' · ⚠ alert' : ''));
-    box('Major campaign – 7 days', pct(F7v, 1), bandCol(F7v, thr7), dl(F7v, c.F7 || f7(c.E, c.M)));
-    box('Any strike – 24 h', pct(Lw, 1), null, dl(Lw, c.L));
-    if (isNum(r.R)) box('Flight risk', pct(r.R, 1), bandCol(r.R, thrR), 'about ' + Math.round(100 - r.R) + '% it flies' + (r.R >= thrR ? ' · ⚠ flight alert' : ''));
-    box('Market part', pct(r.M), null, 'from Iran airspace price');
-    var n = Object.keys(sc).filter(function (k) { return sc[k]; }).length;
-    var hint = add(o, 'div', n ? n + ' scenario' + (n > 1 ? 's' : '') + ' applied. News part ×' + (oddsE >= 100 ? 'floor' : oddsE.toFixed(2)) + ' in odds' + (floor ? '; a confirmed major campaign sets the 24-h figure to at least 25%' : '') + '.' : 'Move the sliders or tap scenarios to see how the figures would change.', 'meta');
-    hint.style.gridColumn = '1 / -1'; txAll();
-  }
-  function effClass(e) { e = (e || '').toLowerCase(); if (/rise|up|increase|higher/.test(e)) return 'up'; if (/fall|down|lower|decrease|eased/.test(e)) return 'down'; return 'flat'; }
-  function renderItems() {
-    var u = $('items'); clear(u); var its = (data.items || []).filter(function (it) { return view.itemF === 'all' || effClass(it.effect) === view.itemF; });
-    if (!its.length) add(u, 'li', 'Nothing in this filter.', 'meta');
-    its.forEach(function (it) { var ec = effClass(it.effect), li = add(u, 'li'); li.style.setProperty('--ec', ec === 'up' ? css('--red') : ec === 'down' ? css('--green') : css('--line'));
-      add(li, 'div', (it.time_utc ? fmtFull(it.time_utc) + ' · ' : '') + (it.source || ''), 'it-top'); var tx = add(li, 'div'); var url = safeUrl(it.link);
-      if (url) { var a = add(tx, 'a', priv(it.text)); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else tx.textContent = priv(it.text || '');
-      if (it.effect) add(li, 'span', it.effect, 'eff e-' + ec); });
-  }
-  function renderMarkets(c) {
-    var P = (data.predictions || []).filter(function (p) { return !p.hidden; });
-    var tb = $('markets'); clear(tb); view.prOpen = view.prOpen || {};
-    if (!P.length) { add(add(tb, 'tr'), 'td', 'Predictions will appear after the next check.', 'meta').colSpan = 7; }
-    var scd = $('score'); clear(scd); var tot = 0, nt = 0, hit = 0, calls = 0, buyPl = 0;
-    P.forEach(function (p) { var s2 = p.score || {}; if (isNum(s2.pl_all)) { tot += s2.pl_all; nt += s2.n_tickets || 0; } hit += s2.dir_hits || 0; calls += s2.dir_calls || 0; if (isNum(s2.pl_buy_only)) buyPl += s2.pl_buy_only; });
-    [[(tot >= 0 ? '+$' : '−$') + Math.abs(tot).toFixed(2), 'All $100 tickets (' + nt + ') – profit/loss now'], ['started 24 Nov', 'One $100 paper ticket per bet per day, on our side']].forEach(function (x) { var d0 = add(scd, 'div'); add(d0, 'b', x[0]); add(d0, 'span', x[1]); });
-    var rows = P.map(function (p) { var mk = p.market_pct, live1 = false;
-      if (p.kind === 'iran_air' && /Nov 30/.test(p.label) && c.useLive && live.label === '30 Nov') { mk = live.Piran * 100; live1 = true; }
-      var passed = eventPassed(p);
-      var sc = p.score || {}, tr = p.trade || {}, n2 = p.next24 || {};
-      return { p: p, label: p.label, now: mk, ours: p.watch_pct, gap: isNum(p.watch_pct) && isNum(mk) ? p.watch_pct - mk : 0, passed: passed, live: live1, up: isNum(n2.up) ? n2.up - (n2.down || 0) : 0, call: tr.call || '', pl: isNum(sc.first_pl) ? sc.first_pl : -999 }; });
-    if (view.sortK) rows.sort(function (a, b) { var x = a[view.sortK], y = b[view.sortK]; return (typeof x === 'string' ? x.localeCompare(y) : x - y) * view.sortD; });
-    rows.forEach(function (r) {
-      var p = r.p, tr = add(tb, 'tr', null, 'pr-row'), td = add(tr, 'td'), u = safeUrl(p.slug ? 'https://polymarket.com/event/' + p.slug : '');
-      add(td, 'span', priv(r.label)); if (p.is_new) add(td, 'span', 'new', 'prnew');
-      add(td, 'small', (r.passed ? 'Event date passed – awaiting the official result' + (p.date_utc ? ' (by ' + fmt(Date.parse(p.date_utc), { day: 'numeric', month: 'short', hour: undefined, minute: undefined }) + ')' : '') : 'Range ' + pct(p.range_pct[0], 1) + '–' + pct(p.range_pct[1], 1)) + (isNum(p.prev_watch_pct) && Math.abs(p.watch_pct - p.prev_watch_pct) >= 0.05 ? ' · ours was ' + pct(p.prev_watch_pct, 1) : ''));
-      var bar = add(td, 'div', null, 'mbar'), bi = add(bar, 'i'); bi.style.width = Math.min(100, r.now) + '%';
-      add(tr, 'td', pct(r.now, 1) + (r.live ? '*' : ''), 'n');
-      add(tr, 'td', pct(r.ours, 1), 'n ours');
-      var gc = add(tr, 'td', null, 'n'), g = Math.abs(r.gap) < 0.5 ? '≈' : (r.gap > 0 ? '+' : '−') + Math.abs(r.gap).toFixed(1), gb = add(gc, 'span', g, 'gapb');
-      var big = Math.abs(r.gap) >= Math.max(2, 0.25 * Math.max(r.now, r.ours, 1));
-      gb.style.background = Math.abs(r.gap) < 0.5 ? 'var(--soft)' : big ? 'rgba(234,88,12,.15)' : 'var(--blue-bg)'; gb.style.color = Math.abs(r.gap) < 0.5 ? 'var(--muted)' : big ? '#c2410c' : 'var(--blue)';
-      var n2 = p.next24 || {}, t24 = add(tr, 'td', null, 'n n24 hide-s'); if (isNum(n2.up)) { add(t24, 'span', '▲' + n2.up + '%', 'u'); add(t24, 'span', ' '); add(t24, 'span', '▼' + n2.down + '%', 'd'); t24.title = 'Experimental – no proven skill in the hindsight test'; t24.style.opacity = '.6'; }
-      if (r.passed) tr.className += ' passed'; var tc = add(tr, 'td'), cl = r.passed ? 'Awaiting result' : ((p.trade || {}).call || '–'); add(tc, 'span', cl, 'call ' + (/^Buy/.test(cl) ? 'buy' : /^Lean/.test(cl) ? 'lean' : 'out')); var tq = (p.trade || {}).price, tpw = (p.trade || {}).side === 'Yes' ? p.watch_pct / 100 : 1 - p.watch_pct / 100; if (isNum(tq) && tq > 0 && /^(Buy|Lean)/.test(cl)) { var evx = (tpw / (tq / 100) - 1) * 100; add(tc, 'small', ' ' + (evx >= 0 ? '+' : '') + evx.toFixed(1) + '% exp.'); }
-      var sc0 = p.score || {}, tp = add(tr, 'td', null, 'n'); if (isNum(sc0.first_pl)) add(tp, 'span', (sc0.first_pl >= 0 ? '+$' : '−$') + Math.abs(sc0.first_pl).toFixed(2), sc0.first_pl >= 0 ? 'plp' : 'pln'); else tp.textContent = '–';
-      tr.onclick = function () { view.prOpen[p.key] = !view.prOpen[p.key]; renderMarkets(cur()); }; tr.tabIndex = 0; tr.setAttribute('role', 'button'); tr.setAttribute('aria-expanded', view.prOpen[p.key] ? 'true' : 'false'); tr.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tr.onclick(); } };
-      if (view.prOpen[p.key]) {
-        var ex = add(add(tb, 'tr', null, 'pr-ex'), 'td'); ex.colSpan = 7;
-        add(ex, 'div', priv(p.why || ''));
-        var md = add(ex, 'div', null, 'mods'); (p.models || []).forEach(function (m) { add(md, 'span', m.name + ': ' + pct(m.pct, 1)); });
-        if ((p.key_inputs || []).length) { var ul = add(ex, 'ul'); p.key_inputs.slice(0, 5).forEach(function (k) { add(ul, 'li', priv(k)); }); }
-        var trd = p.trade || {}, nx = p.next24 || {};
-        if (trd.call) add(ex, 'div', 'Call: ' + trd.call + (trd.side ? ' (buy ' + trd.side + ' at ' + trd.price + '¢, expected return ' + (trd.ev_pct >= 0 ? '+' : '') + trd.ev_pct + '% if our view is right)' : '') + '. Next 24 h: price up ' + nx.up + '%, down ' + nx.down + '%, about flat ' + nx.flat + '%. ' + (trd.note || ''), 'meta');
-        var K = p.tickets || []; if (K.length) { var tk = add(ex, 'table', null, 'tk'), hr = add(add(tk, 'thead'), 'tr'); ['Day', 'Ticket', 'Entry', 'Worth now', 'Profit/loss'].forEach(function (h) { add(hr, 'th', h); }); var tbd = add(tk, 'tbody');
-          K.slice().reverse().forEach(function (k) { var rr = add(tbd, 'tr'); add(rr, 'td', k.day); add(rr, 'td', '$100 on ' + k.side + ' (' + k.call + ')'); add(rr, 'td', k.entry + '¢'); add(rr, 'td', isNum(k.value) ? '$' + k.value.toFixed(2) : '–'); var pc = add(rr, 'td'); if (isNum(k.pl)) add(pc, 'span', (k.pl >= 0 ? '+$' : '−$') + Math.abs(k.pl).toFixed(2), k.pl >= 0 ? 'plp' : 'pln'); }); }
-        var sc1 = p.score || {}; if (sc1.dir_calls) add(ex, 'div', '24-hour calls right: ' + sc1.dir_hits + ' of ' + sc1.dir_calls, 'meta');
-        var ft = add(ex, 'div', (p.models || []).length + ' models · ' + (p.sources_count || '–') + ' sources' + (p.updated_utc ? ' · updated ' + fmtFull(p.updated_utc) : '') + ' · ', 'meta');
-        if (u) { var a = add(ft, 'a', 'open on Polymarket'); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.onclick = function (e) { e.stopPropagation(); }; }
-      }
-    });
-    var br = data.brent; $('brent').textContent = (rows.some(function (r) { return r.live; }) ? '* live price. ' : '') + (br ? '🛢️ Brent crude $' + br.usd + (isNum(br.change_pct_day) ? ' (' + (br.change_pct_day > 0 ? '+' : '') + br.change_pct_day + '% on the day)' : '') + (br.read_utc ? ', read ' + fmtFull(br.read_utc) : '') : '');
-  }
-  function renderGlance() {
-    var u = $('glNews'); if (!u) return; clear(u);
-    (data.items || []).slice(0, 4).forEach(function (it) {
-      var li = add(u, 'li'), e = String(it.effect || ''), cls = /rise/i.test(e) ? 'up' : /fall/i.test(e) ? 'dn' : 'nc';
-      add(li, 'span', e || 'No change', 'ge ' + cls); add(li, 'span', priv(it.text));
-      add(li, 'span', fmt(Date.parse(it.time_utc)) + ' · ' + priv(it.source), 'gm');
-    });
-    var w = $('glWatch'); clear(w); (data.open_items || []).slice(0, 3).forEach(function (t) { add(w, 'li', priv(t)); });
-  }
-  function renderOpen() { var u = $('open'); clear(u); ((S.lang === 'he' && Array.isArray(data.open_items_he) && data.open_items_he.length) ? data.open_items_he : (data.open_items || [])).forEach(function (t) { add(u, 'li', priv(t)); }); }
-
-  /* ---------- i18n ---------- */
-  var HE_TX = {"Markets vs. our predictions": "השווקים מול התחזית שלנו", "Tap a row for the reasoning · tap a column to sort": "הקש על שורה להסבר · על עמודה למיון", "Market": "שוק", "Our view": "התחזית שלנו", "Gap": "פער", "Polymarket question": "שאלה ב-Polymarket", "Date passed – awaiting result": "התאריך עבר – ממתין לתוצאה", "Range": "טווח", "ours was": "שלנו היה", "models": "מודלים", "sources": "מקורות", "updated": "עודכן", "open on Polymarket": "פתח ב-Polymarket", "new": "חדש", "Predictions will appear after the next check.": "התחזיות יופיעו אחרי הבדיקה הבאה.", "* live price. ": "* מחיר חי. ", "Iran full airspace closure by": "סגירה מלאה של המרחב האווירי של איראן עד", "Israeli airspace closed by": "סגירת המרחב האווירי של ישראל עד", "Israel–Iran ceasefire holds through": "הפסקת האש ישראל–איראן נמשכת עד", "US–Iran 2-week pause begins by": "הפסקה של שבועיים ארה״ב–איראן מתחילה עד", "Airlines halt Israel flights": "חברות תעופה מפסיקות טיסות לישראל", "Saudi airspace closed": "סגירת המרחב האווירי של סעודיה", "US ground offensive in Iran": "מתקפה קרקעית אמריקאית באיראן", "Nov": "נוב׳", "Dec": "דצמ׳", "Jan": "ינו׳", "by": "עד", "Request sent": "הבקשה נשלחה", "Check started": "הבדיקה התחילה", "Reading sources": "קורא מקורות", "Calculating": "מחשב", "Publishing": "מפרסם", "Done": "הסתיים", "✕ Cancel check": "✕ ביטול בדיקה", "Now: waiting for the automation to start the check": "עכשיו: ממתין שהאוטומציה תתחיל את הבדיקה", "Now: ": "עכשיו: ", "You pressed Update now": "לחצת על עדכן עכשיו", "Request accepted by the automation service – waiting for the check to start (usually 20–60 s)": "הבקשה התקבלה – ממתין שהבדיקה תתחיל (בדרך כלל 20–60 שניות)", "The check has started and is reporting progress": "הבדיקה התחילה ומדווחת התקדמות", "Usually takes about 3 min": "בדרך כלל לוקח כ-3 דקות", "Full check running – this page will update by itself. You can leave it open.": "בדיקה מלאה רצה – הדף יתעדכן לבד. אפשר להשאיר אותו פתוח.", "Check cancelled. You can start a new one now.": "הבדיקה בוטלה. אפשר להתחיל בדיקה חדשה.", "Starting the full check…": "מתחיל בדיקה מלאה…", "Scenarios – tap to add or remove a new signal (same weights the hourly check uses):": "תרחישים – הקש כדי להוסיף או להסיר אות חדש (אותם משקלים כמו בבדיקה השעתית):", "Major campaign – 24 h": "מתקפה רחבה – 24 שעות", "Major campaign – 7 days": "מתקפה רחבה – 7 ימים", "Any strike – 24 h": "כל תקיפה – 24 שעות", "Flight risk": "סיכון לטיסה", "Market part": "רכיב השוק", "from Iran airspace price": "ממחיר המרחב האווירי של איראן", "vs now": "לעומת עכשיו", "⚠ alert": "⚠ התרעה", "⚠ flight alert": "⚠ התרעת טיסה", "it flies": "שהטיסה תצא", "about": "בערך", "Move the sliders or tap scenarios to see how the figures would change.": "הזז את המחוונים או הקש על תרחישים כדי לראות איך המספרים ישתנו.", "🎯 Strike go-order reported": "🎯 דווח על פקודת תקיפה", "✈️ Tankers / AWACS massing": "✈️ ריכוז מטוסי תדלוק / AWACS", "🏛️ US embassy departure order": "🏛️ הוראת עזיבה של שגרירות ארה״ב", "🚨 Home Front guideline change": "🚨 שינוי בהנחיות פיקוד העורף", "🛑 Regional airspace closure": "🛑 סגירת מרחב אווירי אזורי", "💥 US casualties / jet downed": "💥 נפגעים אמריקאים / מטוס הופל", "🚀 Iran hits US base or ship": "🚀 איראן פוגעת בבסיס או ספינה אמריקאית", "🎯 US limited strike on Iran": "🎯 תקיפה אמריקאית מוגבלת באיראן", "🛫 Foreign airlines cancel Israel": "🛫 חברות זרות מבטלות טיסות לישראל", "🔥 Major campaign begins": "🔥 מתקפה רחבה מתחילה", "🕊️ Talks announced / calming": "🕊️ הוכרזו שיחות / הרגעה", "😴 Quiet 24 hours": "😴 24 שעות שקטות", "Any US/Israeli strike, 24 h (L)": "כל תקיפה אמריקאית/ישראלית, 24 שעות (L)", "Reset to current": "איפוס למצב הנוכחי"};
-  function tx(t) { if (S.lang !== 'he' || t == null) return t; t = String(t); if (HE_TX[t]) return HE_TX[t];
-    var keys = Object.keys(HE_TX).filter(function (k) { return k.length > 3; }).sort(function (a, b) { return b.length - a.length; });
-    for (var i = 0; i < keys.length; i++) { if (t.indexOf(keys[i]) >= 0) t = t.split(keys[i]).join(HE_TX[keys[i]]); }
-    return t.replace(/\bNov\b/g, 'נוב׳').replace(/\bDec\b/g, 'דצמ׳').replace(/\bJan\b/g, 'ינו׳'); }
-  var I18N = { he: {
-    title: '🛰️ מעקב סיכון תקיפה באיראן', tz: 'כל השעות לפי שעון ישראל', heroLbl: 'הסיכוי שתתחיל מערכה גדולה של ארה״ב/ישראל נגד איראן ב-24 השעות הקרובות',
-    h7Lbl2: 'הסיכוי שתתחיל בתוך 7 הימים הקרובים (הערכה גסה)', sumT: '24 השעות האחרונות במבט אחד', glNews: 'עדכונים אחרונים', glWatch: 'למה לשים לב בהמשך', chkT: 'סימני אזהרה שהופיעו לפני תקיפות אמיתיות',
-    chkNote: 'ירוק = לא נראה · כתום = חלקי או מדווח · אדום = נראה ואושר. בתקיפות קודמות הם הופיעו 1–4 ימים לפני.',
-    cF: 'מערכה גדולה – 24 שעות', cL: 'כל תקיפה של ארה״ב/ישראל בשטח איראן – 24 שעות', cM: 'רכיב השוק (ממחיר סגירת המרחב האווירי באיראן)',
-    flT: 'הטיסה שלך – מה לעשות', cmpT: 'היום מול ערבי תקיפות קודמות', cmpNote: 'הערכות 24 שעות באותה שיטה. אדום = תקיפה התחילה למחרת; אפור = אזעקת שווא. השיטה לא הבחינה ביניהן היטב – הקשר בלבד.',
-    tlT: 'ציר זמן של מה שהשתנה', trT: 'מגמות', noAlert: 'אין התרעה', yourFlight: 'הטיסה שלך', cancelRisk: 'סיכון ביטול', about: 'כ-', itFlies: 'שהיא תמריא',
-    yourLine: 'הקו שלך', flightWatch: 'מעקב טיסה', ended: 'הסתיים', below: 'נקודות מתחת לקו ההתרעה של', ofway: 'מהדרך', above: 'מעל קו ההתרעה של',
-    stBelow: 'מתחת לקו ההתרעה', stElev: 'מוגבר – מתקרב', stAbove: 'מעל קו ההתרעה', upd: 'עדכן עכשיו', lastCheck: 'בדיקה אחרונה', since: 'מאז', flat: '→ ללא שינוי', upW: '▲ עלייה של', downW: '▼ ירידה של', pts: 'נק׳', wstart: 'תחילת המעקב' } };
-  function T(k) { var en = { noAlert: 'No alert', yourFlight: 'Your flight', cancelRisk: 'cancellation risk', about: 'about', itFlies: 'it flies', yourLine: 'Your alert line', flightWatch: 'Flight watch', ended: 'Ended',
-    below: 'points below the', ofway: 'of the way', above: 'Above the', stBelow: 'Below alert line', stElev: 'Elevated – approaching', stAbove: 'Above alert line', upd: 'Update now', lastCheck: 'Last check', since: 'since', flat: '→ Flat', upW: '▲ Up', downW: '▼ Down', pts: 'pts', wstart: 'watch start' };
-    return (S.lang === 'he' && I18N.he[k]) || en[k] || k; }
-  var I18N_EN = {};
-  function txTree(root) { if (S.lang !== 'he' || !root) return; (function walk(n) { if (n.nodeType === 3) { var v = n.nodeValue; if (v && v.trim()) { var t2 = tx(v); if (t2 !== v) n.nodeValue = t2; } } else if (n.childNodes) for (var i = 0; i < n.childNodes.length; i++) walk(n.childNodes[i]); })(root); }
-  function txAll() { ['markets', 'fprog', 'step', 'refreshLbl', 'wiSc', 'wiOut', 'wiReset'].forEach(function (id) { txTree($(id)); });
-    Array.prototype.forEach.call(document.querySelectorAll('.wi label, .wisc .meta, #markets'), txTree);
-    var th = document.querySelectorAll('th[data-s]'); Array.prototype.forEach.call(th, txTree);
-    var h = document.querySelector('#markets') && document.querySelector('#markets').closest ? document.querySelector('#markets').closest('.panel') : null; if (h) txTree(h.querySelector('h3')); }
-  function applyLang() {
-    var he = S.lang === 'he'; document.documentElement.lang = he ? 'he' : 'en'; document.documentElement.dir = he ? 'rtl' : 'ltr'; document.body.classList.toggle('rtl', he);
-    $('langBtn').textContent = he ? 'EN' : 'עב';
-    Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) { var k = el.getAttribute('data-i18n'); if (!(k in I18N_EN)) I18N_EN[k] = el.textContent; el.textContent = he && I18N.he[k] ? I18N.he[k] : I18N_EN[k]; });
-    if (!busy && !full) $('refreshLbl').textContent = T('upd');
-  }
-
-  /* ---------- new sections ---------- */
-  function evList() {
-    return (data.events || data.items || []).map(function (e) { var ec = effClass(e.effect); return { t: Date.parse(e.time_utc), c: ec === 'up' ? css('--red') : ec === 'down' ? css('--green') : css('--muted'), text: priv(e.text || '') }; }).filter(function (e) { return isNum(e.t); });
-  }
-  function renderH7(c) {
-    var REF7 = +S.thr7 || 15, isDef7 = REF7 === 15;
-    var v = c.F7, he = S.lang === 'he', n = $('h7Num'); if (!isNum(v)) { n.textContent = '–'; return; }
-    var col = bandCol(v, REF7); n.textContent = pct(v, 1); n.style.color = col; setTimeout(function () { var hd = $('h7Dist'); if (hd && hd.textContent.indexOf('24') < 0) hd.textContent += d24('F7', v); }, 0);
-    var st = $('h7Status'); st.textContent = v >= REF7 ? T('stAbove') : (v >= REF7 * 0.7 ? T('stElev') : T('stBelow')); st.className = 'status ' + (v >= REF7 ? 'bad' : v >= REF7 * 0.7 ? 'warn' : 'ok');
-    var max = Math.max(Math.ceil(REF7 * 1.4), Math.ceil(Math.max(v, REF7) * 1.25)), gap = REF7 - v;
-    $('h7Dist').textContent = gap > 0 ? (he ? gap.toFixed(1) + ' נקודות מתחת לקו ההתרעה של ' + REF7 + '%' : gap.toFixed(1) + ' points below the ' + REF7 + '% alert line') : (he ? 'מעל קו ההתרעה של ' + REF7 + '% ב-' + (-gap).toFixed(1) + ' נקודות' : 'Above the ' + REF7 + '% alert line by ' + (-gap).toFixed(1) + ' points');
-    $('h7Dist').style.color = col;
-    var f = $('h7Fill'); f.style.width = Math.min(100, v / max * 100) + '%'; f.style.background = col;
-    $('h7Pin').style.left = Math.min(100, v / max * 100) + '%'; $('h7Pin').style.background = col;
-    $('h7Mark').style.left = (REF7 / max * 100) + '%'; $('h7RefLbl').textContent = (he ? 'התרעה ' : 'alert ') + REF7 + '%'; $('h7MaxLbl').textContent = max + '%';
-    var pts = histPts('F7', rangeDays(view.hero), true), tr = $('h7Trend');
-    if (pts.length < 2) { tr.textContent = ''; $('h7Chart').innerHTML = ''; $('h7Tsub').textContent = ''; return; }
-    var first = pts[0], d = v - first.v, rel = first.v ? d / first.v * 100 : 0, wanted = rangeDays(view.hero), span = (Date.now() - first.t) / 864e5;
-    tr.innerHTML = '<span class="' + (Math.abs(d) < 0.05 ? 'flat' : d > 0 ? 'up' : 'down') + '">' + '' + (Math.abs(d) < 0.05 ? T('flat') : (d > 0 ? T('upW') : T('downW')) + ' ' + Math.abs(d).toFixed(2) + ' ' + T('pts') + ' (' + (d > 0 ? '+' : '−') + Math.abs(rel).toFixed(0) + '%)') + '</span> <span class="meta">' + T('since') + ' ' + fmtFull(first.t) + (wanted && span < wanted - 0.2 ? ' (' + T('wstart') + ')' : '') + '</span>';
-    var vs = pts.map(function (p) { return p.v; });
-    $('h7Tsub').textContent = he ? 'נמוך ' + pct(Math.min.apply(null, vs), 1) + ' · גבוה ' + pct(Math.max.apply(null, vs), 1) + ' · ' + pts.length + ' בדיקות · קו מקווקו = קו ההתרעה ' + REF7 + '%' : 'Low ' + pct(Math.min.apply(null, vs), 1) + ' · high ' + pct(Math.max.apply(null, vs), 1) + ' · ' + pts.length + ' checks · dashed line = your ' + REF7 + '% alert' + '';
-    lineChart($('h7Chart'), $('h7Tip'), [{ name: he ? '7 ימים' : '7-day chance', c: col, pts: pts }], { lines: [{ v: REF7, c: css('--red'), label: (he ? 'התרעה ' : 'Alert ') + REF7 + '%' }], area: true, padL: 40 });
-  }
-  function valAt(k, t) { var best = null; (data.history || []).forEach(function (h) { var ht = Date.parse(h.utc); if (ht <= t && (!best || ht > Date.parse(best.utc))) best = h; }); if (!best) best = (data.history || [])[0]; return best ? (k === 'F7' ? f7(best.E, best.M) : best[k]) : null; }
-  function renderSummary(c, thr, thrR) {
-    var el = $('sum'); clear(el); var t24 = Date.now() - 864e5;
-    var rows = [['F', 'Main estimate', c.F], ['F7', '7-day (rough)', c.F7], ['L', 'Any strike', c.L]]; if (c.fa) rows.push(['R', 'Flight risk', c.R]);
-    rows.forEach(function (r) { var then = valAt(r[0], t24), d = isNum(then) ? r[2] - then : null, x = add(el, 'div'); var b = add(x, 'b', pct(r[2], r[0] === 'F' ? 2 : 1)); b.style.color = css(SERIES[r[0]].c);
-      add(x, 'span', r[1] + (d == null ? '' : ' · ' + (Math.abs(d) < 0.01 ? '→ flat' : (d > 0 ? '▲ +' : '▼ ') + d.toFixed(2)) + ' in 24 h')); });
-    var checks = (data.history || []).filter(function (h) { return Date.parse(h.utc) >= t24; }).length, evs = (data.events || []).filter(function (e) { return Date.parse(e.time_utc) >= t24; });
-    var ups = evs.filter(function (e) { return effClass(e.effect) === 'up'; }).length, downs = evs.filter(function (e) { return effClass(e.effect) === 'down'; }).length;
-    var hi = Math.max.apply(null, histPts('F', 1, true).map(function (p) { return p.v; }).concat([c.F]));
-    $('sumNote').textContent = S.lang === 'he' ? 'ב-24 השעות האחרונות: ' + checks + ' בדיקות · ' + evs.length + ' ידיעות (' + ups + ' העלו, ' + downs + ' הורידו את הסיכון) · שיא 24 ש׳ ' + pct(hi) + ' מול קו התרעה ' + thr + '% · ' + (data.alert && data.alert.active ? 'התרעה פעילה' : 'לא נשלחו התרעות') : 'Last 24 hours: ' + checks + ' checks · ' + evs.length + ' news events (' + ups + ' raised, ' + downs + ' lowered the risk) · 24-h high ' + pct(hi) + ' vs alert line ' + thr + '% · ' + (data.alert && data.alert.active ? 'an alert is active' : 'no alerts sent');
-  }
-  var DEFAULT_CHECK = [['order', 'Strike go-order / Situation Room on Iran'], ['embassy', 'US embassy departure order'], ['homefront', 'Home Front Command guideline change'], ['airspace', 'Airspace closure (Israel / Iran / Jordan / Iraq)'],
-    ['tankers', 'Tankers / AWACS massing over the region'], ['airlines', 'Foreign airlines suspending Israel flights'], ['deadline', 'Fixed diplomatic deadline (IAEA vote, ultimatum)'], ['call', 'Direct Trump–Netanyahu call on Iran'], ['casualties', 'US casualties or downed US aircraft'], ['iranfire', 'Iranian attacks on US bases or ships']];
-  function renderLights() {
-    var el = $('lights'); clear(el); var list = data.checklist;
-    if (!Array.isArray(list) || !list.length) list = DEFAULT_CHECK.map(function (d) { return { key: d[0], label: d[1], status: 'grey', note: 'Not yet tracked by the hourly check' }; });
-    list.forEach(function (it) { var x = add(el, 'div', null, 'light'); add(x, 'span', null, 'l ' + (it.status || 'grey')); var t = add(x, 'div'); add(t, 'b', sigLabel(it)); add(t, 'span', priv(heOr(it, 'note') || '') + (it.time_utc ? ' · ' + fmtFull(it.time_utc) : '') + (isNum(it.weight_pts) && it.weight_pts ? (S.lang === 'he' ? ' · השפעה: ' : ' · effect on news part: ') + (it.weight_pts > 0 ? '+' : '') + it.weight_pts + (S.lang === 'he' ? ' נק׳' : ' pts') : '')); var lu = safeUrl(it.link); if (lu) { var la = add(t, 'a', S.lang === 'he' ? ' מקור ↗' : ' source ↗'); la.href = lu; la.target = '_blank'; la.rel = 'noopener noreferrer'; la.style.fontSize = '.78rem'; } });
-  }
-  var BENCH = [['12 Jun 2025 (eve of attack)', 14, true], ['14 Jan 2026 (false alarm)', 10, false], ['27 Feb 2026 (eve of attack)', 7, true], ['10 Oct 2024 (false alarm)', 6, false], ['15 Jan 2026 (false alarm)', 3, false], ['15 Apr 2024 (4 days before strike)', 0.5, 'near']];
-  function renderCmp(c, thr) {
-    var el = $('cmp'); clear(el); var rows = BENCH.concat([['Today', c.F, null]]).sort(function (a, b) { return b[1] - a[1]; }), max = 16;
-    rows.forEach(function (r) { var x = add(el, 'div', null, 'row' + (r[2] === null ? ' today' : '')); add(x, 'span', r[0]); var tr = add(x, 'div', null, 'tr'), i = add(tr, 'i');
-      i.style.width = Math.min(100, r[1] / max * 100) + '%'; i.style.background = r[2] === null ? bandCol(c.F, thr) : r[2] === 'near' ? css('--amber') : r[2] ? css('--red') : css('--muted'); if (r[2] !== null) i.style.opacity = '.75';
-      var al = add(tr, 'span', null, 'al'); al.style.left = (thr / max * 100) + '%'; add(x, 'span', pct(r[1], r[1] < 1 ? 1 : (r[1] < 10 ? 2 : 0)), 'n'); });
-  }
-  function renderFlight(c, thrR) {
-    var p = $('flPanel'); if (!c.fa) { p.style.display = 'none'; return; } p.style.display = '';
-    var R = c.R, a = $('advice'), FT = flightT(), msg, cls;
-    if (R >= thrR) { cls = 'bad'; msg = S.lang === 'he' ? '⚠️ סיכון גבוה: הזמינו עכשיו חלופה עם החזר (אל על או בריטיש איירווייז באותו יום) ובדקו אפשרויות שינוי או החזר בהזמנת וויז אייר.' : '⚠️ High risk: book a refundable backup now (El Al or British Airways same day) and check your Wizz Air booking for change/refund options.'; }
-    else if (R >= thrR * 0.6) { cls = 'warn'; msg = S.lang === 'he' ? '🟠 סיכון עולה: הכינו חלופה עם החזר ובדקו את אפליקציית וויז אייר פעמיים ביום.' : '🟠 Rising risk: line up a refundable backup option and check the Wizz Air app twice a day.'; }
-    else { cls = 'ok'; msg = S.lang === 'he' ? '🟢 סיכון נמוך: שמרו על ההזמנה. בדקו את אפליקציית וויז אייר בערב שלפני ובבוקר הטיסה.' : '🟢 Low risk: keep your booking. Check the Wizz Air app the evening before and on the morning of the flight.'; }
-    a.className = 'advice ' + cls; a.textContent = msg + ' (' + T('about') + ' ' + Math.round(100 - R) + '% ' + T('itFlies') + ')';
-    $('flInfo').textContent = FT ? (S.flNo || 'Your flight') + ' · departs ' + fmtFull(FT) + ' Israel time · ' + ago(FT).replace(' ago', '').replace('just now', 'now') + (FT > Date.now() ? ' to go' : '') :
-      (S.lang === 'he' ? 'הוסיפו מספר טיסה ושעת המראה בהגדרות ⚙️ כדי לראות כאן ספירה לאחור וסטטוס חי (נשמר רק במכשיר הזה).' : 'Add your flight number and departure time in ⚙️ Settings to see a countdown and live status here (kept on this device only).');
-    if (FT && FT > Date.now()) $('flInfo').textContent = (S.flNo || (S.lang === 'he' ? 'הטיסה שלך' : 'Your flight')) + (S.lang === 'he' ? ' · המראה ' + fmtFull(FT) + ' שעון ישראל' : ' · departs ' + fmtFull(FT) + ' Israel time');
-    var l = $('flLinks'); clear(l);
-    var links = [[S.lang === 'he' ? '📱 וויז אייר – ניהול הזמנה' : '📱 Wizz Air – manage booking', 'https://wizzair.com/'], [S.lang === 'he' ? '🛫 המראות בנתב״ג' : '🛫 Ben Gurion departures', S.lang === 'he' ? 'https://www.iaa.gov.il/airports/ben-gurion/flight-board/' : 'https://www.iaa.gov.il/en/airports/ben-gurion/flight-board/']];
-    if (S.flNo) links.unshift(['🔴 Live status of ' + S.flNo, 'https://www.flightaware.com/live/flight/' + encodeURIComponent(S.flNo.replace(/\s/g, '').replace(/^W9/i, 'WUK'))]);
-    links.forEach(function (k) { var x = add(l, 'a', k[0]); x.href = k[1]; x.target = '_blank'; x.rel = 'noopener noreferrer'; });
-  }
-  function renderTimeline() {
-    var el = $('timeline'); clear(el); var evs = (data.events || data.items || []).slice().sort(function (a, b) { return Date.parse(b.time_utc) - Date.parse(a.time_utc); })
-      .filter(function (e) { return view.tlF === 'all' || (view.tlF === 'chg' ? effClass(e.effect) !== 'flat' : effClass(e.effect) === view.tlF); });
-    var shown = evs.slice(0, view.tlN), day = '';
-    if (!shown.length) add(el, 'div', 'Nothing in this filter yet.', 'meta');
-    var ul;
-    shown.forEach(function (e) { var dd = fmt(e.time_utc, { weekday: 'long', day: 'numeric', month: 'short', hour: undefined, minute: undefined }); if (dd !== day) { day = dd; add(el, 'div', dd, 'tl-day'); ul = add(el, 'ul', null, 'items'); }
-      var ec = effClass(e.effect), li = add(ul, 'li'); li.style.setProperty('--ec', ec === 'up' ? css('--red') : ec === 'down' ? css('--green') : css('--line'));
-      add(li, 'div', fmt(e.time_utc) + ' · ' + (e.source || ''), 'it-top'); var tx = add(li, 'div'), u = safeUrl(e.link);
-      if (u) { var a = add(tx, 'a', priv(heOr(e, 'text'))); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else tx.textContent = priv(heOr(e, 'text'));
-      if (e.effect) add(li, 'span', e.effect, 'eff e-' + ec); });
-    var mb = $('tlMore'); mb.style.display = evs.length > view.tlN ? '' : 'none'; mb.textContent = S.lang === 'he' ? 'הצג עוד (' + (evs.length - view.tlN) + ' ישנים יותר)' : 'Show more (' + (evs.length - view.tlN) + ' older)';
-  }
-
-  /* ---------- notifications + app ---------- */
-  var swReg = null, deferredInstall = null;
-  function notifSupported() { return 'Notification' in window && 'serviceWorker' in navigator; }
-  function notifUi() { var st = $('sNotifSt'); if (!notifSupported()) { st.textContent = 'Not supported in this browser (on iPhone: install to Home Screen first).'; $('sNotif').style.display = 'none'; return; }
-    st.textContent = Notification.permission === 'granted' && S.notif ? 'On ✓' : Notification.permission === 'denied' ? 'Blocked in browser settings' : 'Off'; $('sNotif').textContent = S.notif && Notification.permission === 'granted' ? 'Send a test' : 'Enable notifications'; }
-  function postCfg() { if (swReg && swReg.active) swReg.active.postMessage({ type: 'cfg', thr: +S.thr || 7, thr7: +S.thr7 || 15, thrR: +S.thrR || 25 }); }
-  function notify(title, body) { if (!S.notif || !notifSupported() || Notification.permission !== 'granted') return; (swReg ? swReg.showNotification(title, { body: body, icon: 'icon.svg', tag: 'iw', renotify: true }) : Promise.resolve(new Notification(title, { body: body }))).catch(function () {}); }
-  function notifyCheck(c, thr, thrR) {
-    if (!S.notif) return; var msgs = [];
-    if (c.F >= thr) msgs.push('24-hour chance ' + pct(c.F) + ' – at or above your ' + thr + '% line');
-    if (isNum(c.F7) && c.F7 >= (+S.thr7 || 15)) msgs.push('7-day chance ' + pct(c.F7, 1) + ' – at or above your ' + (+S.thr7 || 15) + '% line');
-    if (c.fa && c.R >= thrR) msgs.push('Flight risk ' + pct(c.R, 1) + ' – at or above your ' + thrR + '% line');
-    if (data.alert && data.alert.active) msgs.push('An alert is active');
-    var key = data.updated_utc + '|' + msgs.join('|'), last = ''; try { last = localStorage.getItem('iw-lastnote') || ''; } catch (e) {}
-    if (msgs.length && key !== last) { try { localStorage.setItem('iw-lastnote', key); } catch (e) {} notify('🚨 Iran watch', msgs.join('\n')); }
-  }
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(function (r) { swReg = r; return navigator.serviceWorker.ready; }).then(function (r) { swReg = r; postCfg();
-    if (S.notif && r.periodicSync) r.periodicSync.register('iw-check', { minInterval: 60 * 60 * 1000 }).catch(function () {}); }).catch(function () {});
-  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferredInstall = e; $('sInstall').style.display = ''; });
-
-  /* drill-down */
-  function openDrill(k) { view.drillK = k; view.lastFocus = document.activeElement; $('ovD').className = 'ov show'; renderDrill(); var x = document.querySelector('#ovD .x'); if (x) x.focus(); }
-  function renderDrill() {
-    var k = view.drillK, se = SERIES[k], pts = histPts(k, rangeDays(view.drill), true), thr = k === 'F' ? (+S.thr || 7) : k === 'R' ? (+S.thrR || 25) : null;
-    $('dTitle').textContent = se.n;
-    var st = $('dStats'); clear(st);
-    if (pts.length) { var vs = pts.map(function (p) { return p.v; }), avg = vs.reduce(function (a, b) { return a + b; }, 0) / vs.length, ch = vs[vs.length - 1] - vs[0];
-      [['Now', pct(vs[vs.length - 1])], ['Change in range', (ch >= 0 ? '+' : '') + ch.toFixed(2) + ' pts'], ['Low', pct(Math.min.apply(null, vs))], ['High', pct(Math.max.apply(null, vs))], ['Average', pct(avg)], ['Checks', String(pts.length)]].concat(thr ? [['Gap to alert', (thr - vs[vs.length - 1]).toFixed(1) + ' pts']] : [])
-        .forEach(function (a) { var d = add(st, 'div'); add(d, 'b', a[1]); add(d, 'span', a[0]); }); }
-    lineChart($('dChart'), $('dTip'), [{ name: se.n, c: css(se.c), pts: pts }], { lines: thr ? [{ v: thr, c: css('--red'), label: 'Alert ' + thr + '%' }] : [], area: true });
-    var tb = $('dRows'); clear(tb);
-    pts.slice().reverse().forEach(function (p, i, arr) { var tr = add(tb, 'tr'); add(tr, 'td', fmtFull(p.t) + (p.live ? ' (live)' : '')); add(tr, 'td', pct(p.v), 'n'); var nx = arr[i + 1], d = nx ? p.v - nx.v : null;
-      add(tr, 'td', d == null ? '' : (Math.abs(d) < 0.005 ? '–' : (d > 0 ? '+' : '') + d.toFixed(2)), 'n ' + (d == null || Math.abs(d) < 0.005 ? 'flat' : d > 0 ? 'up' : 'down')); });
-  }
-
-  /* controls */
-  function buildSeg(el, cur, onPick) { clear(el); RANGES.forEach(function (r) { var b = add(el, 'button', r[0]); if (r[0] === cur) b.className = 'on'; b.onclick = function () { onPick(r[0]); }; }); }
-  function buildRangeSegs() {
-    Array.prototype.forEach.call(document.querySelectorAll('.rangeSeg'), function (el) { var tg = el.getAttribute('data-target'); buildSeg(el, view[tg], function (v) { view[tg] = v; buildRangeSegs(); render(); }); });
-    buildSeg($('sRange'), S.range, function (v) { S.range = v; saveSettings(); view.hero = view.main = view.drill = v; buildRangeSegs(); render(); });
-  }
-  function segPick(id, fn) { Array.prototype.forEach.call($(id).querySelectorAll('button'), function (b) { b.onclick = function () { Array.prototype.forEach.call($(id).querySelectorAll('button'), function (x) { x.className = x === b ? 'on' : ''; }); fn(b.getAttribute('data-v')); }; }); }
-  function applyTheme() { var dark = S.dark == null ? (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) : S.dark; document.body.classList.toggle('dark', !!dark); $('themeBtn').textContent = dark ? '☀️' : '🌙'; }
-  function setAutoUi() { $('autoLbl').textContent = S.auto === 'on' ? 'Auto-refresh on' : 'Auto-refresh off'; $('liveDot').style.animation = S.auto === 'on' ? '' : 'none'; $('liveDot').style.background = S.auto === 'on' ? '#3ccf86' : '#9aa6b6';
-    Array.prototype.forEach.call($('sAuto').querySelectorAll('button'), function (b) { b.className = b.getAttribute('data-v') === S.auto ? 'on' : ''; }); }
-
-  /* refresh */
-  function setBusy(on) { busy = on; var btn = $('refreshBtn'); btn.disabled = on && !full; btn.className = 'btn' + (on ? ' busy' : ''); if (!full) $('refreshLbl').textContent = on ? 'Updating…' : T('upd'); $('topbar').className = 'topbar' + (on || full ? ' on' : ''); document.body.classList.toggle('updating', on); }
-  function step(t, cls) { var e = $('step'); e.textContent = tx(t); e.className = 'step' + (cls ? ' ' + cls : ''); }
-  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
-  function refreshData() {
-    return loadData().then(function (d) { if (d && d.major) { var isNew = !data || d.updated_utc !== data.updated_utc; data = d; if (isNew && live && live.at < Date.parse(d.updated_utc)) live = null; } })
-      .catch(function () { if (!data) { var b = $('banner'); b.className = 'banner bad'; clear(b); add(b, 'span', null, 'dot'); add(b, 'div', 'The latest check could not be loaded. Try "Update now" again in a minute.'); } })
-      .then(function () { nextDataAt = Date.now() + DATA_POLL_MS; });
-  }
-  function noteCheck(how) { if (!data) return; var t = Date.parse(data.updated_utc); lastCheck = { at: t, how: /on-demand/i.test(data.summary || '') ? (S.lang === 'he' ? 'ידני' : 'manual') : (S.lang === 'he' ? 'אוטומטי' : 'automated') }; }
-  function refreshAll(manual) {
-    if (busy) return Promise.resolve(); var quiet = !manual; if (!quiet) setBusy(true); else busy = true; var t0 = Date.now();
-    if (!quiet) step('Loading the latest saved check…');
-    return refreshData().then(function () { if (!quiet) step('Reading live market prices…'); return loadLive(); })
-      .then(function () { nextLiveAt = Date.now() + LIVE_POLL_MS; if (!view.wiTouched) view.wi = null; render(); })
-      .then(function () { var l = quiet ? 0 : 600 - (Date.now() - t0); return l > 0 ? wait(l) : null; })
-      .then(function () { if (quiet) busy = false; else setBusy(false); }, function () { if (quiet) busy = false; else setBusy(false); })
-      .then(function () {
-        noteCheck(manual ? 'manual' : 'auto');
-        if (!quiet && !full) { if (live && live.error) step('Live market prices unavailable – showing the latest saved check', 'fail'); else step(''); }
-        tick();
-      });
-  }
-  function tick() {
-    var now = Date.now();
-    if (S.auto === 'on') { if (!busy && nextLiveAt && now >= nextLiveAt) { refreshAll(false); return; } if (!busy && nextDataAt && now >= nextDataAt) { refreshData().then(function () { noteCheck('auto'); render(); }); } }
-    if (data) {
-      noteCheck();
-      var txt = T('lastCheck') + ' ' + fmtFull(lastCheck.at) + (S.lang === 'he' ? ' (שעון ישראל)' : ' Israel time') + ' (' + ago(lastCheck.at) + (isOwner() ? ', ' + lastCheck.how : '') + ')';
-      if (S.auto === 'on') { var nx = Math.max(0, Math.round((nextDataAt - now) / 1000)); $('tick').title = 'Page refresh in ' + Math.floor(nx / 60) + ':' + ('0' + (nx % 60)).slice(-2); }
-      $('tick').textContent = txt;
-      var fl = data.flight, FT = flightT(); if (fl && fl.active && FT && now < FT && now % 60000 < 1000) renderCards(cur(), +S.thr || 7, +S.thrR || 25);
-    }
-  }
-
-  /* ---------- v8 additions ---------- */
-  var HE = function () { return S.lang === 'he'; };
-  function L2(en, he) { return HE() ? he : en; }
-  var LEVELS = [['calm', 'Calm', 'רגוע', '--green'], ['watch', 'Watchful', 'ערנות', '--blue'], ['elev', 'Elevated', 'מוגבר', '--amber'], ['alert', 'High', 'גבוה', '--red']];
-  function levelOf(c) {
-    var thr = +S.thr || 7, thr7 = +S.thr7 || 15, al = data.alert || {}, trig = (al.hard_triggers || []).length;
-    var ck = Array.isArray(data.checklist) ? data.checklist : [], red = ck.filter(function (x) { return x.status === 'red'; }).length, amb = ck.filter(function (x) { return x.status === 'amber'; }).length;
-    var i = 0;
-    if (al.active || trig || c.F >= thr) i = 3;
-    else if (c.F >= thr * 0.7 || (isNum(c.F7) && c.F7 >= thr7) || red) i = 2;
-    else if (c.F >= thr * 0.35 || (isNum(c.F7) && c.F7 >= thr7 * 0.6) || amb >= 3) i = 1;
-    return { i: i, k: LEVELS[i][0], red: red, amb: amb, n: ck.length, trig: trig };
-  }
-  function cleanSummary(s) { if (HE() && data && data.summary_he) s = data.summary_he; return priv(String(s || '')).replace(/^(On-demand|Hourly|Automatic|Manual)?\s*check[^–:-]*[–:-]\s*/i, '').replace(/^\d{1,2}:\d{2}\s*Israel time\s*[–-]\s*/i, ''); }
-  function nearAgo(k, hours) { var h = data.history || [], t = Date.now() - hours * 36e5, best = null; for (var i = 0; i < h.length; i++) { var ti = Date.parse(h[i].utc); if (ti <= t && isNum(h[i][k])) best = h[i]; } return best ? best[k] : null; }
-  function renderVerdict(c) {
-    var lv = levelOf(c), L = LEVELS[lv.i], col = css(L[3]), v = $('verdict'), he = HE();
-    v.style.setProperty('--vc', col); $('vLvl').textContent = (he ? L[2] : L[1]);
-    var heads = he ? ['אין סימן לתקיפה קרובה', 'סיכון רקע – אין שבוע מסוים בסימון', 'סיכון מוגבר – שווה לעקוב מקרוב', 'סיכון גבוה – ייתכן שתקיפה קרובה']
-      : ['No sign of an imminent strike', 'Background risk – no specific week flagged', 'Elevated risk – worth watching closely', 'High risk – a strike may be close'];
-    var pk0 = (data.checklist || []).filter(function (x) { return PRED_KEYS[x.key] && (x.status === 'amber' || x.status === 'red'); }).length;
-    var pkr = (data.checklist || []).filter(function (x) { return PRED_KEYS[x.key] && x.status === 'red'; }).length;
-    $('vHead').textContent = (lv.i <= 1 && pkr) ? L2('Watch closely – ' + pkr + ' classic early-warning sign' + (pkr > 1 ? 's' : '') + ' confirmed', pkr === 1 ? 'לעקוב מקרוב – סימן אזהרה קלאסי אחד אושר' : 'לעקוב מקרוב – ' + pkr + ' סימני אזהרה קלאסיים אושרו') : heads[lv.i];
-    var stH = (Date.now() - c.upd) / 36e5, al = $('autoLbl'), ld = $('liveDot');
-    if (stH > 2.5) { $('vHead').textContent = L2('⚠ Data is ' + Math.floor(stH) + ' h old – ', '⚠ הנתונים בני ' + Math.floor(stH) + ' שעות – ') + $('vHead').textContent; if (al) al.textContent = L2('Data ' + Math.floor(stH) + ' h old', 'נתונים בני ' + Math.floor(stH) + ' ש׳'); if (ld) ld.style.background = css('--amber'); }
-    else if (ld) ld.style.background = '';
-    var why = L2(pct(c.F, 1) + ' chance a major campaign starts in the next 24 hours, ' + pct(c.F7, 1) + ' within 7 days. ', 'סיכוי של ' + pct(c.F, 1) + ' שמערכה רחבה תתחיל ב-24 השעות הקרובות, ' + pct(c.F7, 1) + ' בתוך 7 ימים. ');
-    if (lv.n) why += L2(lv.red + ' of ' + lv.n + ' warning signs red, ' + lv.amb + ' amber.', lv.red + ' מתוך ' + lv.n + ' סימני אזהרה באדום, ' + lv.amb + ' בכתום.');
-    var pk = (data.checklist || []).filter(function (x) { return PRED_KEYS[x.key] && (x.status === 'amber' || x.status === 'red'); });
-    var PKN = { embassy: ['US embassy alert', 'התרעת שגרירות'], deadline: ['loose deadline', 'מועד לא קבוע'], call: ['Trump–Netanyahu contact', 'קשר טראמפ–נתניהו'] };
-    if (pk.length >= 2) why += L2(' The 3 classic early-warning signs: ' + pk.length + ' at watch level, ' + pk.filter(function (x) { return x.status === 'red'; }).length + ' confirmed.', ' 3 סימני האזהרה הקלאסיים: ' + pk.length + ' ברמת מעקב, ' + pk.filter(function (x) { return x.status === 'red'; }).length + ' מאושרים.');
-    $('vWhy').textContent = why;
-    var acts = he ? ['שגרה רגילה. אין צורך לעשות דבר.', 'שגרה רגילה. כדאי לדעת איפה המרחב המוגן הקרוב ולהשאיר את אפליקציית פיקוד העורף פעילה.', 'בדקו את הנחיות פיקוד העורף, ודאו שהמרחב המוגן זמין והטלפון טעון. מי שטס – לבדוק את הטיסה.', 'פעלו לפי הנחיות פיקוד העורף עכשיו.']
-      : ['Normal routine. Nothing to do.', 'Normal routine. Know where your nearest shelter is and keep the Home Front Command app on.', 'Check Home Front Command guidance, make sure your shelter is ready and your phone charged. Travellers: check your flight.', 'Follow Home Front Command instructions now.'];
-    var d = $('vDo'); clear(d); add(d, 'span', (he ? 'מה לעשות: ' : 'What to do: ') + acts[lv.i] + ' ');
-    var a = add(d, 'a', he ? 'פיקוד העורף ↗' : 'Home Front Command ↗'); a.href = 'https://www.oref.org.il/'; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    if (c.fa && isNum(c.R)) { var thrR = +S.thrR || 25; add(d, 'div', S.flDep ? (he ? '✈️ הטיסה שלך: ' : '✈️ Your flight: ') : (he ? '✈️ הטיסה במעקב: ' : '✈️ Tracked flight: ') + (c.R < thrR * 0.6 ? (he ? 'סיכון נמוך (' + pct(c.R, 0) + ') – לשמור על ההזמנה' : 'low risk (' + pct(c.R, 0) + ' cancel) – keep your booking') : c.R < thrR ? (he ? 'סיכון בינוני (' + pct(c.R, 0) + ') – לעקוב' : 'medium risk (' + pct(c.R, 0) + ') – keep checking') : (he ? 'סיכון גבוה (' + pct(c.R, 0) + ') – לבדוק חלופות' : 'high risk (' + pct(c.R, 0) + ') – look at alternatives'))); }
-    var sc = $('vScale'); clear(sc); LEVELS.forEach(function (x, i) { var s = add(sc, 'span', he ? x[2] : x[1]); if (i === lv.i) { s.className = 'on'; s.style.background = css(x[3]); } });
-  }
-  function renderChanges(c) {
-    var el = $('chg'); clear(el); var he = HE();
-    var since = Date.now() - 24 * 36e5, evs = (data.events || []).filter(function (e) { return Date.parse(e.time_utc) >= since; });
-    var mvAll = evs.filter(function (e) { return effClass(e.effect) !== 'flat'; }).sort(function (a, b) { return Date.parse(b.time_utc) - Date.parse(a.time_utc); }), mv = mvAll.slice(0, 3);
-    if (!mv.length) add(el, 'div', L2('No news event moved the estimate in the last 24 hours.', 'אף אירוע חדשותי לא הזיז את ההערכה ב-24 השעות האחרונות.'), 'meta');
-    mv.forEach(function (e) { var r = add(el, 'div', null, 'row'), ec = effClass(e.effect); add(r, 'span', fmt(Date.parse(e.time_utc), { weekday: 'short' }), 't'); var m = add(r, 'div', null, 'ltr'), u = safeUrl(e.link);
-      if (u) { var a = add(m, 'a', priv(heOr(e, 'text'))); a.href = u; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else add(m, 'span', priv(heOr(e, 'text'))); add(m, 'span', priv(e.source || ''), 'src'); add(r, 'span', effTx(e.effect), 'eff e-' + ec); });
-    var flat = evs.length - mvAll.length, more = mvAll.length - mv.length, ft = add(el, 'div', null, 'meta'); ft.style.marginTop = '6px';
-    ft.textContent = (more > 0 ? L2('+' + more + ' more changes · ', '+' + more + ' שינויים נוספים · ') : '') + L2(flat + ' other news items in the last 24 hours did not change the estimate.', flat + ' ידיעות נוספות ב-24 השעות האחרונות לא שינו את ההערכה.');
-  }
-  var EFF_HE = { 'rise': 'עלייה', 'small rise': 'עלייה קטנה', 'fall': 'ירידה', 'small fall': 'ירידה קטנה', 'no change': 'ללא שינוי' };
-  function effTx(e) { if (!HE()) return e || ''; var k = String(e || '').toLowerCase().split(' –')[0].trim(); return EFF_HE[k] || e || ''; }
-  var SIG_HE = { order: 'פקודת תקיפה / חדר המצב על איראן', embassy: 'פקודת עזיבה בשגרירות ארה״ב', homefront: 'שינוי בהנחיות פיקוד העורף', airspace: 'סגירת מרחב אווירי (ישראל / איראן / ירדן / עיראק)', tankers: 'מטוסי תדלוק / AWACS מתרכזים באזור', airlines: 'חברות תעופה זרות מפסיקות טיסות לישראל', deadline: 'מועד דיפלומטי קבוע (הצבעת סבא״א, אולטימטום)', call: 'שיחה ישירה טראמפ–נתניהו על איראן', casualties: 'נפגעים אמריקאים או מטוס אמריקאי שהופל', iranfire: 'תקיפות איראניות על בסיסים או ספינות של ארה״ב' };
-  function sigLabel(x) { return HE() && SIG_HE[x.key] ? SIG_HE[x.key] : x.label; }
-  var PRED_KEYS = { embassy: 1, deadline: 1, call: 1 };
-  function renderSigMini() {
-    var el = $('sigDots'); if (!el) return; clear(el); var ck = Array.isArray(data.checklist) ? data.checklist : [];
-    var ord = { red: 0, amber: 1, green: 2, grey: 3 }, lst = ck.slice().sort(function (a, b) { return (ord[a.status] || 3) - (ord[b.status] || 3); });
-    var r = lst.filter(function (x) { return x.status === 'red'; }).length, a = lst.filter(function (x) { return x.status === 'amber'; }).length;
-    add(el, 'div', L2(r + ' red · ' + a + ' amber · ' + (lst.length - r - a) + ' green. In past attacks the red signs showed up 1–4 days before.', r + ' אדום · ' + a + ' כתום · ' + (lst.length - r - a) + ' ירוק. בתקיפות קודמות הסימנים האדומים הופיעו 1–4 ימים לפני.'), 'sigsum');
-    var w = add(el, 'div', null, 'sigdots'); lst.filter(function (x) { return x.status !== 'green'; }).forEach(function (x) { var s = add(w, 'span'); var i = add(s, 'i'); i.style.background = css(x.status === 'red' ? '--red' : x.status === 'amber' ? '--amber' : '--muted'); add(s, 'span', sigLabel(x)); s.title = priv(x.note || ''); });
-    var sc = $('sigCount'); if (sc) sc.textContent = r + ' red · ' + a + ' amber';
-  }
-  var MON = { january: 0, february: 1, march: 2, april: 3, may: 4, june: 5, july: 6, august: 7, september: 8, october: 9, november: 10, december: 11 };
-  function eventEnd(p) { var m = /([a-z]+)\s+(\d{1,2})(?:,?\s*(\d{4}))?/i.exec(p.outcome || '') || /by\s+([a-z]+)\s+(\d{1,2})/i.exec(p.label || ''); if (!m || !(m[1].toLowerCase() in MON)) return null; var y = m[3] ? +m[3] : (p.date_utc ? new Date(Date.parse(p.date_utc) - 40 * 864e5).getUTCFullYear() : 2026); return Date.UTC(y, MON[m[1].toLowerCase()], +m[2], 21, 59); }
-  function eventPassed(p) { var e = eventEnd(p); return (e && e < Date.now()) || (p.date_utc && Date.parse(p.date_utc) < Date.now()); }
-  function kelly(p, q) { if (!(q > 0 && q < 1)) return 0; return Math.max(0, (p - q) / (1 - q)); }
-  function valueBets() { var now = Date.now(); return (data.predictions || []).filter(function (p) { return !p.hidden && !eventPassed(p) && /^(Buy|Lean)/.test((p.trade || {}).call || '') && isNum((p.trade || {}).ev_pct) && isNum(p.watch_pct) && isNum((p.trade || {}).price); }).map(function (p) {
-      var t = p.trade, yes = t.side === 'Yes', q = t.price / 100, pw = yes ? p.watch_pct / 100 : 1 - p.watch_pct / 100, days = p.date_utc ? Math.max(0.5, (Date.parse(p.date_utc) - now) / 864e5) : 30;
-      var bk = BT && BT.by_kind && BT.by_kind[p.kind], weak = !!(bk && bk.calls >= 5 && bk.pl_final < 0), ev = (pw / q - 1) * 100;
-      return { p: p, t: t, q: q, pw: pw, days: days, ev: ev, weak: weak, evm: ev * 30 / Math.max(days, 7) * (weak ? 0.4 : 1), f: kelly(pw, q) / 4 * (weak ? 0.5 : 1) }; }).filter(function (v) { return v.ev > 0; }); }
-  function renderBadges() { var lv = levelOf(cur()); var bd = document.querySelector('.tabs [data-tab="signals"]'); if (bd) { var b0 = bd.querySelector('.bdg'); if (b0) b0.remove(); if (lv.red + lv.amb) { var b1 = add(bd, 'span', String(lv.red + lv.amb), 'bdg'); b1.style.background = css(lv.red ? '--red' : '--amber'); b1.title = lv.amb + ' amber, ' + lv.red + ' red'; } }
-    var bb = document.querySelector('.tabs [data-tab="bets"]'); if (bb) { var o = bb.querySelector('.bdg'); if (o) o.remove(); var n = valueBets().length; if (n) { var x = add(bb, 'span', String(n), 'bdg'); x.style.background = css('--green'); x.title = n + ' bets with value'; } } }
-  function renderBest(c) {
-    var el = $('best'); if (!el) return; clear(el); var he = HE(), V = valueBets();
-    V.sort(function (a, b) { return b.evm - a.evm; }); var seen = {}, top = [];
-    V.forEach(function (v) { if (top.length < 3 && !seen[v.p.kind]) { seen[v.p.kind] = 1; top.push(v); } });
-    var sumF = top.reduce(function (s, v) { return s + v.f; }, 0), maxF = top.reduce(function (s, v) { return Math.max(s, v.f); }, 0), scale = sumF > maxF && sumF > 0 ? maxF / sumF : 1;
-    if (!top.length) add(el, 'div', L2('No bet clears our value bar right now – the market and our view agree. Staying out is a position too.', 'אין כרגע הימור שעובר את רף הערך שלנו – השוק והתחזית שלנו מסכימים.'), 'meta');
-    top.forEach(function (v) { var p = v.p, t = v.t;
-      var b = add(el, 'div', null, 'bet'); b.style.borderInlineStartColor = /^Buy/.test(t.call) ? css('--green') : css('--blue');
-      add(b, 'div', priv(p.label), 'q ltr');
-      add(b, 'div', t.call + ' · ' + (he ? 'מחיר ' : 'at ') + t.price + '¢', 'side');
-      var kv = add(b, 'div', null, 'kv');
-      [[L2('Our chance ' + t.side + ' wins', 'הסיכוי שלנו ש-' + t.side + ' ינצח'), pct(v.pw * 100, 1)], [L2('Break-even', 'נקודת איזון'), pct(t.price, 1)], [L2('Expected return', 'תשואה צפויה'), (v.ev >= 0 ? '+' : '') + v.ev.toFixed(1) + '%'], [L2('Resolves in', 'מוכרע בעוד'), v.days < 1 ? Math.round(v.days * 24) + ' h' : Math.round(v.days) + ' d'], [L2('Suggested stake', 'סכום מוצע'), '$' + Math.round(v.f * scale * 1000) + ' / $1,000']].forEach(function (x) { var s = add(kv, 'span', x[0] + ' '); add(s, 'b', x[1]); });
-      var bk = BT && BT.by_kind && BT.by_kind[p.kind]; if (bk) add(b, 'div', L2('Hindsight test, this market type: ' + bk.winning + ' of ' + bk.calls + ' calls winning now, ' + (bk.pl_final >= 0 ? '+$' : '−$') + Math.abs(bk.pl_final).toFixed(0) + ' at today\'s prices' + (v.weak ? ' – a losing type, so ranked lower and stake halved' : ''), 'מבחן בדיעבד לסוג הזה: ' + bk.winning + ' מתוך ' + bk.calls + ' הצליחו' + (v.weak ? ' – מתחת לנקודת האיזון' : '')), 'meta' + (v.weak ? ' weak' : ''));
-      var lk = add(b, 'a', L2('Reasoning ›', 'נימוק ›')); lk.href = '#bets'; lk.onclick = function (e) { e.preventDefault(); view.prOpen = {}; view.prOpen[p.key] = true; renderMarkets(cur()); var r = document.querySelector('#markets tr.pr-ex'); if (r) r.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
-    });
-    $('bestNote').textContent = L2('Practice bets only, not advice. One pick per market type, ranked by expected return per month. They mostly win if the calm continues and would all lose together if a major campaign starts, so the suggested stakes (¼-Kelly on our probability) are scaled to add up to one bet. Fees, spread and thin order books not included.', 'הימורי תרגול בלבד, לא ייעוץ. בחירה אחת לכל סוג שוק, לפי תשואה צפויה לחודש. רובם מרוויחים אם השקט נמשך וכולם יפסידו יחד אם מתחילה מערכה, ולכן הסכומים המוצעים מוקטנים כך שיסתכמו להימור אחד. בלי עמלות ומרווח.');
-    $('bestMeta').textContent = V.length + L2(' bets with value · top pick per type', ' הימורים עם ערך · הטוב ביותר לכל סוג');
-  }
-  var TABS = ['now', 'signals', 'bets', 'record', 'model'], curTab = 'now';
-  function showTab(t, push) {
-    if (TABS.indexOf(t) < 0) t = 'now'; curTab = t;
-    Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (b) { var on = b.getAttribute('data-tab') === t; b.className = on ? 'on' : ''; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; var o = b.querySelector('.bdg'); if (o) b.appendChild(o); });
-    Array.prototype.forEach.call(document.querySelectorAll('.tabp'), function (p) { p.className = 'tabp' + (p.getAttribute('data-tab') === t ? ' on' : ''); });
-    if (push !== false) { try { history.replaceState(null, '', t === 'now' ? location.pathname + location.search : '#' + t); } catch (e) {} }
-    if (t === 'bets' && window.__histAuto && !window.__histDone) { window.__histDone = 1; window.__histAuto(); }
-    if (data) render();
-  }
-  function toast(m) { var t = $('toastEl'); if (!t) { t = add(document.body, 'div', '', 'toast'); t.id = 'toastEl'; t.setAttribute('role', 'status'); } t.textContent = m; t.className = 'toast on'; clearTimeout(t._h); t._h = setTimeout(function () { t.className = 'toast'; }, 2200); }
-  function shareText() { var c = cur(), lv = levelOf(c); return L2('Iran strike-risk watch (' + fmtFull(c.upd) + ' Israel time): ' + LEVELS[lv.i][1] + ' – ' + pct(c.F, 1) + ' chance a major US/Israeli campaign starts in 24 h, ' + pct(c.F7, 1) + ' within 7 days. Estimates only.', 'מעקב סיכון תקיפה באיראן (' + fmtFull(c.upd) + '): ' + LEVELS[lv.i][2] + ' – ' + pct(c.F, 1) + ' סיכוי למערכה ב-24 שעות, ' + pct(c.F7, 1) + ' בתוך 7 ימים. הערכות בלבד.'); }
-  function doShare() { if (!data) return; var txt = shareText(), url = location.origin + location.pathname;
-    if (navigator.share) { navigator.share({ title: 'Iran strike-risk watch', text: txt, url: url }).catch(function () {}); return; }
-    var all = txt + ' ' + url; if (navigator.clipboard) navigator.clipboard.writeText(all).then(function () { toast(L2('Summary copied – paste it anywhere', 'הסיכום הועתק')); }, function () { prompt('Copy:', all); }); else prompt('Copy:', all); }
-  function safeRun(name, fn) { try { fn(); } catch (e) { if (window.console) console.warn('render ' + name + ' failed', e); } }
-  var NEWLBL = { chgT: ['What changed in the last 24 hours', 'מה השתנה ב-24 השעות האחרונות'], sigMiniT: ['Warning signs', 'סימני אזהרה'], bestT: ['Best-value practice bets right now', 'הימורי התרגול עם הערך הגבוה ביותר כרגע'], howT: ['How this works', 'איך זה עובד'], skillT: ['How good is the strike forecast itself?', 'עד כמה התחזית עצמה טובה?'] };
-  var TABLBL = { now: ['Now', 'עכשיו'], signals: ['Signals', 'סימנים'], bets: ['Bets', 'הימורים'], record: ['Record', 'תוצאות עבר'], model: ['Method', 'שיטה'] };
-  function renderLabels() { var i = HE() ? 1 : 0;
-    Array.prototype.forEach.call(document.querySelectorAll('[data-l]'), function (e) { var k = NEWLBL[e.getAttribute('data-l')]; if (k) e.textContent = k[i]; });
-    Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (b) { var k = TABLBL[b.getAttribute('data-tab')], sp = b.querySelector('span:not(.bdg)'); if (k && sp) sp.textContent = k[i]; });
-    Array.prototype.forEach.call(document.querySelectorAll('.rangeSeg button, #sRange button'), function (b) { if (!b.dataset.en) b.dataset.en = b.textContent; b.textContent = i && b.dataset.en === 'All' ? 'הכל' : b.dataset.en; });
-    var al = $('autoLbl'); if (al && i) al.textContent = S.auto === 'on' ? 'רענון אוטומטי' : 'רענון כבוי';
-  }
-  function flightGate(c) { var show = c.fa, cr = $('cardR'), h = $('flHint'); if (cr) cr.style.display = show ? '' : 'none';
-    if (h) { h.style.display = 'none'; } }
-  function agoTx(ms) { var m = Math.max(0, Math.round((Date.now() - ms) / 60000)); if (!HE()) return null; if (m < 1) return 'עכשיו'; if (m < 60) return 'לפני ' + m + ' דק׳'; return 'לפני ' + Math.floor(m / 60) + ' ש׳ ו-' + (m % 60) + ' דק׳'; }
-  var MORELBL = { notif: ['🔔 Alerts on this device', '🔔 התרעות במכשיר הזה'], sub: ['Hourly estimate of the chance the US or Israel starts a major strike campaign on Iran, from public news, official sources and betting markets.', 'הערכה שעתית של הסיכוי שארה״ב או ישראל יפתחו במערכת תקיפות רחבה באיראן, על סמך חדשות, מקורות רשמיים ושווקי הימורים.'], full: ['Full timeline ›', 'ציר הזמן המלא ›'], det: ['Details ›', 'פרטים ›'], lcav: ['Mostly small, targeted strikes (like Qeshm or Sirik), not a wider war. No alert on this figure.', 'בעיקר תקיפות קטנות וממוקדות (כמו בקשם או סיריק), לא מלחמה רחבה. אין התרעה על המספר הזה.'], foot: ['Estimates only, not predictions or advice. Not affiliated with Polymarket or any government.', 'הערכות בלבד, לא תחזית ולא ייעוץ. ללא קשר לפולימרקט או לממשלה כלשהי.'], top: ['Back to top ↑', 'חזרה למעלה ↑'] };
-  function postRender(c) { var i = HE() ? 1 : 0;
-    Array.prototype.forEach.call(document.querySelectorAll('[data-m]'), function (e) { var k = MORELBL[e.getAttribute('data-m')]; if (k) e.textContent = k[i]; });
-    [['hMark', 'hThrLbl'], ['h7Mark', 'h7RefLbl']].forEach(function (x) { var m = $(x[0]), l = $(x[1]); if (m && l) l.style.left = m.style.left; });
-    var own = !!S.flDep; Array.prototype.forEach.call(document.querySelectorAll('#open li'), function (li) {  });
-    var w = $('wiW'); if (w && w.parentNode) w.parentNode.style.display = own ? '' : 'none';
-    var rb = $('refreshBtn'); if (rb) { var hasKey = false; try { hasKey = !!localStorage.getItem('iw-key'); } catch (e) {} rb.classList.toggle('ghost', !hasKey); rb.title = hasKey ? '' : L2('Starts a full check – owner password needed', 'מפעיל בדיקה מלאה – נדרשת סיסמת בעלים'); }
-  }
-  function isOwner() { try { return !!localStorage.getItem('iw-key'); } catch (e) { return false; } }
-  function d24(k, v) { var was = nearAgo(k, 24); if (!isNum(was) || !isNum(v)) return ''; var d = v - was; return ' · ' + (Math.abs(d) < 0.05 ? L2('same as 24 h ago', 'כמו לפני 24 ש׳') : (d > 0 ? '▲ +' : '▼ −') + Math.abs(d).toFixed(1) + L2(' vs 24 h ago', ' מול לפני 24 ש׳')); }
-  function a11yLang() { var he = HE(); Array.prototype.forEach.call(document.querySelectorAll('.card[data-k]'), function (c) { c.setAttribute('aria-label', (he ? 'פרטים: ' : 'Details: ') + ((c.querySelector('h2') || {}).textContent || '')); });
-    var st = document.querySelector('#ovS .modal'); if (st) st.setAttribute('aria-label', he ? 'הגדרות' : 'Settings'); var tb = $('tabs'); if (tb) tb.setAttribute('aria-label', he ? 'אזורים' : 'Sections'); }
-  function heOr(o, k) { if (HE() && o && typeof o[k + '_he'] === 'string' && o[k + '_he']) return o[k + '_he']; return o ? o[k] : ''; }
-
-  /* wire up */
-  applyTheme(); buildRangeSegs(); renderTogs(); setAutoUi(); applyLang();
-  $('themeBtn').onclick = function () { S.dark = !document.body.classList.contains('dark'); saveSettings(); applyTheme(); render(); };
-  $('setBtn').onclick = function () { view.lastFocus = document.activeElement; setTimeout(function () { var f = $('sThr'); if (f) f.focus(); }, 30); $('sThr').value = S.thr; $('sThr7').value = S.thr7; $('sThrR').value = S.thrR; $('sFlNo').value = S.flNo || ''; $('sFlDep').value = S.flDep || ''; notifUi(); $('ovS').className = 'ov show'; };
-  $('langBtn').onclick = function () { S.lang = S.lang === 'he' ? 'en' : 'he'; saveSettings(); render(); applyLang(); tick(); };
-  $('sFlNo').oninput = function () { S.flNo = this.value.trim().toUpperCase(); saveSettings(); render(); };
-  $('sFlDep').oninput = function () { S.flDep = this.value; saveSettings(); live = null; render(); };
-  $('sNotif').onclick = function () { if (!notifSupported()) return; if (S.notif && Notification.permission === 'granted') { notify('🔔 Iran watch – test', 'Notifications work on this device. Main estimate now ' + pct(cur().F) + '.'); return; }
-    Notification.requestPermission().then(function (p) { S.notif = p === 'granted'; saveSettings(); notifUi(); postCfg(); if (S.notif) { if (swReg && swReg.periodicSync) swReg.periodicSync.register('iw-check', { minInterval: 3600000 }).catch(function () {}); notify('🔔 Iran watch', 'Notifications are on for this device.'); } }); };
-  $('sInstall').onclick = function () { if (deferredInstall) { deferredInstall.prompt(); deferredInstall = null; $('sInstall').style.display = 'none'; } };
-  segPick('tlSeg', function (v) { view.tlF = v; view.tlN = 25; renderTimeline(); });
-  $('tlMore').onclick = function () { view.tlN += 25; renderTimeline(); };
-  $('sThr7').oninput = function () { var v = parseFloat(this.value); if (v > 0) { S.thr7 = v; saveSettings(); postCfg(); render(); } };
-  $('sThr').oninput = function () { var v = parseFloat(this.value); if (v > 0) { S.thr = v; saveSettings(); postCfg(); render(); } };
-  $('sThrR').oninput = function () { var v = parseFloat(this.value); if (v > 0) { S.thrR = v; saveSettings(); postCfg(); render(); } };
-  segPick('sAuto', function (v) { S.auto = v; saveSettings(); setAutoUi(); });
-  $('sReset').onclick = function () { try { localStorage.removeItem('iw-set'); } catch (e) {} S = loadSettings(); view.hero = view.main = view.drill = S.range; applyTheme(); buildRangeSegs(); setAutoUi(); $('sThr').value = S.thr; $('sThr7').value = S.thr7; $('sThrR').value = S.thrR; render(); };
-  segPick('scaleSeg', function (v) { view.scale = v; renderMain(+S.thr || 7); });
-  segPick('itemSeg', function (v) { view.itemF = v; renderItems(); });
-  Array.prototype.forEach.call(document.querySelectorAll('th[data-s]'), function (th) { th.onclick = function () { var k = th.getAttribute('data-s'); view.sortD = view.sortK === k ? -view.sortD : (k === 'label' ? 1 : -1); view.sortK = k; renderMarkets(cur()); }; });
-  ['E', 'P', 'I', 'W', 'L'].forEach(function (k) { $('wi' + k).oninput = function () { view.wiTouched = true; view.wi[k] = parseFloat(this.value); wiCalc(); }; });
-  $('wiReset').onclick = function () { view.wiTouched = false; wiReset(); };
-  ['hNum','h7Num'].forEach(function (id) { var e = $(id); if (e) { e.style.cursor = 'pointer'; e.title = 'Details'; e.onclick = function () { openDrill('F'); }; } });
-  (function () { var p = $('parts'); if (p) { p.style.cursor = 'pointer'; p.title = 'Market part details'; p.onclick = function () { openDrill('M'); }; } })();
-  ['hNum','h7Num'].forEach(function (id) { var e = $(id); if (e) { e.style.cursor = 'pointer'; e.title = 'Details'; e.onclick = function () { openDrill('F'); }; } });
-  (function () { var p = $('parts'); if (p) { p.style.cursor = 'pointer'; p.title = 'Market part details'; p.onclick = function () { openDrill('M'); }; } })();
-  $('flPanel').addEventListener('click', function (e) { e.stopPropagation(); });
-  Array.prototype.forEach.call(document.querySelectorAll('.card[data-k]'), function (c) { c.onclick = function () { openDrill(c.getAttribute('data-k')); }; });
-  Array.prototype.forEach.call(document.querySelectorAll('.ov'), function (o) { o.onclick = function (e) { if (e.target === o || e.target.hasAttribute('data-close')) { o.className = 'ov'; if (o.id === 'ovD') view.drillK = null; } }; });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { $('ovD').className = 'ov'; $('ovS').className = 'ov'; view.drillK = null; } });
-  /* full check on demand: the button calls a private trigger; the key is asked once per device and kept only on it */
-  var HOOK = 'https://coworkrouting.svc.cloud.microsoft/v1/triggers/route/72f988bf-86f1-41af-91ab-2d7cd011db47/8c87749a-8eea-4f12-b8d1-c0fea205b874/europe/europe.108.neu/570877b0-4d9c-4c1e-b2e6-ecba37322b14/fire';
-  var FULL_SUBJ = 'IRAN-WATCH CHECK NOW', fullPoll = null;
-  function lsGet(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
-  function lsSet(k, v) { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) {} }
-  var LOCK = {"s": "EgtR5JAgNwhfkxNLQRz3FA==", "i": "aj/Xmm6k4NVKKf6O", "c": "UhlCbAuMDo00xVtS6dx4ZRJWcItbGpnIXuvWjLeBXeJiERrcWtH0Vs6tCY5FvxkM4KQHonhVsi0PhQ0="}; var LOCK_V = 2;
-  function b64(x) { return Uint8Array.from(atob(x), function (ch) { return ch.charCodeAt(0); }); }
-  function unlock(pw) {
-    var e = new TextEncoder();
-    return crypto.subtle.importKey('raw', e.encode(pw), 'PBKDF2', false, ['deriveKey'])
-      .then(function (base) { return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(LOCK.s), iterations: 600000, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']); })
-      .then(function (k) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(LOCK.i) }, k, b64(LOCK.c)); })
-      .then(function (buf) { return new TextDecoder().decode(buf); });
-  }
-  function fullKey() {
-    if (lsGet('iw-keyv') !== '2') { lsSet('iw-key', ''); lsSet('iw-keyv', '2'); }
-    var k = lsGet('iw-key'); if (k) return Promise.resolve(k);
-    var pw = (window.prompt('Full check – one-time setup on this device.\nEnter your Iran watch password. You will not be asked again on this device.') || '').trim();
-    if (!pw) return Promise.resolve('');
-    step('Checking password…');
-    return unlock(pw).then(function (key) { lsSet('iw-key', key); return key; }, function () { step('⚠ Wrong password. Press Update now to try again.', 'fail'); return ''; });
-  }
-
-
-  var BT = null; setTimeout(function () { fetchJson('https://raw.githubusercontent.com/' + OWNER + '/' + REPO + '/main/backtest.json?t=' + Date.now(), null, 20000).catch(function () { return fetchJson('backtest.json?t=' + Date.now()); }).then(function (j) { BT = j; renderBacktest(); }).catch(function () {}); }, 1200);
-  function renderBacktest() {
-    var b = BT, k = $('btKpi'); if (!k) return; clear(k); clear($('btKind')); clear($('btDate'));
-    if (!b) { $('btMeta').textContent = 'Loading the track record…'; return; }
-    $('btMeta').textContent = b.n_preds + ' past predictions · ' + b.dates.length + ' dates (' + b.dates[0] + ' to ' + b.dates[b.dates.length - 1] + ') · official Polymarket prices';
-    var m = function (v) { return (v >= 0 ? '+$' : '−$') + Math.abs(v).toFixed(0); };
-    [[b.brier_ours.toFixed(3) + ' vs ' + b.brier_market.toFixed(3), 'Forecast error on ' + b.n_resolved + ' settled bets, ours vs market (Brier score – lower is better)'],
-     [b.ours_final_resolved[2] + ' of ' + b.ours_final_resolved[1] + ' won', b.n_resolved + ' settled markets – we called ' + b.ours_final_resolved[1] + ', result: ' + m(b.ours_final_resolved[0]) + ' on $' + (b.ours_final_resolved[1] * 100) + ' staked'],
-     ['+$' + b.ours_7d_rate.toFixed(1) + ' vs +$' + b.calm_7d_rate.toFixed(1), 'Average 7-day result per $100 call – ours vs "always bet on calm"'],
-     [b.dir_hit_pct + '%', '24-hour up/down calls right (guessing "up" every time: ' + b.dir_always_up_pct + '%)']].forEach(function (x) { var d = add(k, 'div'); add(d, 'b', x[0]); add(d, 'span', x[1]); });
-    $('btVerdict').textContent = b.verdict || '';
-    var t = $('btKind'), h = add(add(t, 'thead'), 'tr'); ['Bet type', 'Calls', 'Winning now', 'Result at today\'s prices ($100 each)'].forEach(function (x) { add(h, 'th', x); }); var bd = add(t, 'tbody');
-    var NM = { iran_air: 'Iran airspace closure', il_air: 'Israeli airspace closure', ceasefire: 'Israel–Iran ceasefire holds', pause: 'US–Iran 2-week pause', airlines: 'Airlines halt Israel flights', saudi: 'Saudi airspace closure', invade: 'US ground offensive' };
-    Object.keys(b.by_kind).forEach(function (kk) { var v = b.by_kind[kk], r = add(bd, 'tr'); add(r, 'td', NM[kk] || kk); add(r, 'td', v.calls); add(r, 'td', v.winning + ' (' + Math.round(100 * v.winning / v.calls) + '%)'); add(add(r, 'td'), 'span', m(v.pl_final), v.pl_final >= 0 ? 'plp' : 'pln'); });
-    var t2 = $('btDate'), h2 = add(add(t2, 'thead'), 'tr'); ['Replay date', '24-h calls right', '7-day result of calls'].forEach(function (x) { add(h2, 'th', x); }); var bd2 = add(t2, 'tbody');
-    Object.keys(b.by_date).forEach(function (d) { var v = b.by_date[d], r = add(bd2, 'tr'); add(r, 'td', d); add(r, 'td', v.dir[1] + ' of ' + v.dir[0]); add(add(r, 'td'), 'span', m(v.pl7[0]) + ' on ' + v.pl7[1], v.pl7[0] >= 0 ? 'plp' : 'pln'); });
-    $('btCave').textContent = b.caveats || '';
-  }
-  /* ---- price history (official Polymarket CLOB prices-history, fetched by the browser) ---- */
-  var CLOB = 'https://clob.polymarket.com/prices-history?interval=max&fidelity=360&market=', HIST = {}, histBusy = false;
-  function normO(t) { return String(t || '').toLowerCase().replace(/,?\s*20\d\d/, '').replace(/\s+/g, ' ').trim(); }
-  function histLoadAuto() {
-    if (histBusy || Object.keys(HIST).length) return; histBusy = true; var st = $('hStat'); st.textContent = 'Loading price history…';
-    fetchJson('https://raw.githubusercontent.com/' + OWNER + '/' + REPO + '/main/history.json?t=' + Date.now(), null, 20000).catch(function () { return fetchJson('history.json?t=' + Date.now(), null, 20000); }).then(function (j) {
-      var n = 0; Object.keys(j.events || {}).forEach(function (sl) { (j.events[sl].markets || []).forEach(function (m) { HIST[sl + '|' + normO(m.outcome)] = { slug: sl, outcome: m.outcome, closed: !!m.closed, final: m.final_prices, pts: (m.pts || []).map(function (q) { return [q[0] * 1000, q[1]]; }) }; n++; }); });
-      histBusy = false; st.textContent = n + ' price series · official Polymarket history, refreshed automatically every 3 hours (last ' + fmtFull(Date.parse(j.generated_utc)) + ')'; $('hLoad').hidden = true; histRender();
-    }).catch(function () { histBusy = false; st.textContent = ''; $('hLoad').hidden = false; histRender(); });
-  }
-  function histLoad() {
-    if (histBusy) return; histBusy = true; var P = (data.predictions || []), slugs = {}; P.forEach(function (p) { if (p.slug) slugs[p.slug] = 1; });
-    var st = $('hStat'); st.textContent = 'Loading…'; var n = 0, fails = [];
-    Promise.all(Object.keys(slugs).map(function (sl) {
-      return gammaMarkets(sl).then(function (ms) {
-        return Promise.all(ms.map(function (m) { var tok; try { tok = JSON.parse(m.clobTokenIds)[0]; } catch (e) { return null; }
-          var o = m.groupItemTitle || (m.outcomes && 'Yes') || m.question;
-          return fetchJson(CLOB + encodeURIComponent(tok), null, 15000).then(function (j) {
-            var h = (j && j.history) || []; HIST[sl + '|' + normO(o)] = { slug: sl, outcome: o, closed: !!m.closed, final: m.outcomePrices, pts: h.map(function (x) { return [x.t * 1000, x.p * 100]; }) }; n++; st.textContent = 'Loaded ' + n + ' price series…';
-          }).catch(function (e) { fails.push(sl + ' ' + o); }); }));
-      }).catch(function () { fails.push(sl); });
-    })).then(function () { histBusy = false; st.textContent = 'Loaded ' + n + ' price series' + (fails.length ? ' · ' + fails.length + ' could not be loaded' : '') + ' · source: Polymarket public price history'; $('hCsv').hidden = !n; histRender(); });
-  }
-  function histFor(p) { if (!p) return null; var k = p.slug + '|' + normO(p.outcome); if (HIST[k]) return HIST[k]; var kk = Object.keys(HIST).filter(function (x) { return x.indexOf(p.slug + '|') === 0 && x.indexOf(normO(p.outcome).split(' ').slice(0, 2).join(' ')) > 0; }); return kk.length ? HIST[kk[0]] : null; }
-  function priceAt(h, t) { var best = null; h.pts.forEach(function (q) { if (q[0] <= t) best = q; }); return best ? best[1] : null; }
-  function histRender() {
-    var P = (data.predictions || []), sel = $('hSel'); if (!sel.options.length) P.forEach(function (p, i) { var o = add(sel, 'option', priv(p.label)); o.value = i; });
-    var p = P[+sel.value || 0], h = histFor(p), box = $('hChart'); clear(box); var tb = $('hTab'); clear(tb); $('hVal').textContent = '';
-    if (!h) { add(box, 'div', Object.keys(HIST).length ? 'No price history found for this bet.' : 'Loading the price history…', 'meta'); return; }
-    var pts = h.pts; if (!pts.length) { add(box, 'div', 'Polymarket returned no price points for this bet.', 'meta'); return; }
-    var W = 800, Hh = 240, pad = 34, t0 = pts[0][0], t1 = Math.max(pts[pts.length - 1][0], Date.now()), mx = Math.max(10, Math.ceil(Math.max.apply(null, pts.map(function (q) { return q[1]; }).concat((p.snaps || []).map(function (q) { return q.o || 0; }))) / 10) * 10);
-    var X = function (t) { return pad + (W - pad - 8) * (t - t0) / Math.max(1, t1 - t0); }, Y = function (v) { return Hh - 20 - (Hh - 30) * v / mx; };
-    var svg = '<svg viewBox="0 0 ' + W + ' ' + Hh + '" preserveAspectRatio="none">';
-    for (var g = 0; g <= mx; g += mx / 5) svg += '<line class="ax" x1="' + pad + '" x2="' + W + '" y1="' + Y(g) + '" y2="' + Y(g) + '"/><text x="2" y="' + (Y(g) + 3) + '">' + Math.round(g) + '%</text>';
-    svg += '<polyline fill="none" stroke="#2563eb" stroke-width="2" points="' + pts.map(function (q) { return X(q[0]).toFixed(1) + ',' + Y(q[1]).toFixed(1); }).join(' ') + '"/>';
-    (p.snaps || []).forEach(function (q) { var t = Date.parse(q.t); if (t >= t0) svg += '<circle cx="' + X(t) + '" cy="' + Y(q.o) + '" r="4" fill="#ea580c"><title>Our view ' + q.o + '%</title></circle>'; });
-    (p.tickets || []).forEach(function (k) { var t = Date.parse(k.t); if (t >= t0) svg += '<line x1="' + X(t) + '" x2="' + X(t) + '" y1="10" y2="' + (Hh - 20) + '" stroke="#16a34a" stroke-dasharray="3 3"/>'; });
-    [t0, (t0 + t1) / 2, t1].forEach(function (t) { svg += '<text x="' + Math.min(W - 60, X(t)) + '" y="' + (Hh - 4) + '">' + new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }) + '</text>'; });
-    box.innerHTML = svg + '</svg><div class="meta">Blue: market price (Polymarket) · orange dots: our view at each check · green dashed: our $100 tickets</div>';
-    // validation: our recorded readings vs the official series
-    var ok = 0, chk = 0; (p.snaps || []).forEach(function (q) { var v = priceAt(h, Date.parse(q.t)); if (v != null && isNum(q.m)) { chk++; if (Math.abs(v - q.m) <= 1.5) ok++; } });
-    $('hVal').textContent = chk ? 'Check against our own recorded prices: ' + ok + ' of ' + chk + ' match within 1.5 points.' : '';
-    // move table
-    var now = Date.now(), last = pts[pts.length - 1][1], hr = add(add(tb, 'thead'), 'tr'); ['Period', 'Price then', 'Price now', 'Move'].forEach(function (x) { add(hr, 'th', x); }); var bd = add(tb, 'tbody');
-    [['24 h ago', 864e5], ['3 days ago', 3 * 864e5], ['7 days ago', 7 * 864e5], ['30 days ago', 30 * 864e5], ['First price', now - t0]].forEach(function (r) { var v = priceAt(h, now - r[1]); if (v == null) return; var tr = add(bd, 'tr'); add(tr, 'td', r[0]); add(tr, 'td', v.toFixed(1) + '%'); add(tr, 'td', last.toFixed(1) + '%'); var d = last - v; add(add(tr, 'td'), 'span', (d >= 0 ? '+' : '') + d.toFixed(1) + ' pts', d > 0.5 ? 'pln' : d < -0.5 ? 'plp' : ''); });
-    if (h.closed) add(bd, 'tr').appendChild(document.createElement('td')).textContent = 'This rung is closed on Polymarket.';
-  }
-  function histCsv() {
-    var rows = ['bet,outcome,time_utc,yes_pct'];
-    Object.keys(HIST).forEach(function (k) { var h = HIST[k]; h.pts.forEach(function (q) { rows.push('"' + h.slug + '","' + h.outcome + '",' + new Date(q[0]).toISOString() + ',' + q[1].toFixed(2)); }); });
-    var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([rows.join('\n')], { type: 'text/csv' })); a.download = 'polymarket_price_history.csv'; document.body.appendChild(a); a.click(); a.remove();
-  }
-  $('hLoad').onclick = histLoad; $('hLoad').hidden = true; window.__histAuto = histLoadAuto; $('hCsv').onclick = histCsv; $('hSel').onchange = histRender;
-
-  /* ---- full check progress ---- */
-  var PROG_URL = 'https://api.github.com/repos/' + OWNER + '/' + REPO + '/contents/progress.json?ref=main', PROG_RAW = 'https://raw.githubusercontent.com/' + OWNER + '/' + REPO + '/main/progress.json';
-  var STAGES = [['sent', 'Request sent', 5], ['started', 'Check started', 15], ['sources', 'Reading sources', 45], ['estimates', 'Calculating', 70], ['publishing', 'Publishing', 88], ['done', 'Done', 100]];
-  var full = null; // {t0, before, stage, pct}
-  function stageIdx(k) { for (var i = 0; i < STAGES.length; i++) if (STAGES[i][0] === k) return i; return 0; }
-  function fullSave() { lsSet('iw-full', full ? JSON.stringify(full) : ''); }
-  var EST_AT = [0, 25, 90, 300, 450, 99999]; // seconds when each stage is usually reached
-  function fullUi() {
-    var p = $('fprog'), btn = $('refreshBtn');
-    if (!full) { p.className = 'fprog'; btn.classList.remove('full'); if (!busy) { btn.disabled = false; $('refreshLbl').textContent = T('upd'); } return; }
-    var el = Math.max(0, Math.round((Date.now() - full.t0) / 1000)), mm = Math.floor(el / 60), ss = el % 60, done = full.stage === 'done', pg = full.pg || {};
-    var ci = stageIdx(full.stage), pctv = STAGES[ci][2];
-    if (isNum(pg.steps_total) && pg.steps_total > 0 && isNum(pg.steps_done)) pctv = Math.round(8 + 90 * Math.min(1, pg.steps_done / pg.steps_total));
-    else if (Array.isArray(pg.plan) && pg.plan.length) pctv = Math.round(8 + 90 * pg.plan.filter(function (x) { return /done|failed|skipped/.test(x.status || ''); }).length / pg.plan.length);
-    if (done) pctv = 100;
-    full.pct = Math.max(full.pct || 0, Math.min(100, pctv));
-    p.className = 'fprog on'; $('fbar').style.width = full.pct + '%'; $('fpct').textContent = full.pct + '%';
-    var line = STAGES[ci][1] + (done ? '' : '…');
-    if (!done && full.stage !== 'sent' && isNum(pg.steps_total) && pg.steps_total > 0) line = 'Step ' + Math.min(pg.steps_total, (pg.steps_done || 0) + 1) + ' of ' + pg.steps_total + ' · ' + STAGES[ci][1];
-    var fc = $('fcnt'); clear(fc);
-    if (!done && full.stage !== 'sent') {
-      [['📰 Sources', pg.sources_done, pg.sources_planned], ['🔍 Searches', pg.searches_done, pg.searches_planned], ['💹 Markets', pg.markets_done, pg.markets_planned]].forEach(function (c) {
-        if (isNum(c[2])) { var sp = add(fc, 'span', c[0] + ' '); add(sp, 'b', (c[1] || 0) + ' / ' + c[2]); } });
-    }
-    if (!done && full.stage === 'sent' && el > 180) line = 'No word from the check yet (' + mm + ' min). It may be waiting for an approval in Copilot automations.';
-    $('fstage').textContent = line;
-    var f = $('fsteps'); clear(f);
-    STAGES.slice(1).forEach(function (st, j) { var idx = j + 1, cls = done || idx < ci ? 'd' : idx === ci ? 'd a' : ''; add(f, 'span', st[1], cls); });
-    var plan = (pg && Array.isArray(pg.plan)) ? pg.plan : [], pu = $('fplan'); clear(pu);
-    plan.forEach(function (it) { var st = it.status || 'todo', ic = st === 'done' ? '✅ ' : st === 'doing' ? '🔄 ' : st === 'failed' ? '⚠️ ' : st === 'skipped' ? '⏭️ ' : '⏳ ';
-      var li = add(pu, 'li', null, st === 'done' ? 'd' : st === 'doing' ? 'a' : (st === 'failed' || st === 'skipped') ? 'x' : ''); add(li, 'span', ic.trim(), 'ic'); add(li, 'span', priv(it.label || it.id)); });
-    if (!plan.length) { var li0 = add(pu, 'li', null, 'a'); add(li0, 'span', '🔄', 'ic'); add(li0, 'span', full.stage === 'sent' ? 'Waiting for the check to start and post its plan' : 'Planning the sources'); }
-    var nowTxt = '';
-    if (done) nowTxt = '';
-    else if (pg && pg.current) { var since = pg.updated_utc ? Math.max(0, Math.round((Date.now() - Date.parse(pg.updated_utc)) / 1000)) : null; nowTxt = 'Now: ' + priv(pg.current) + (since != null ? ' (' + (since < 60 ? since + ' s' : Math.round(since / 60) + ' min') + ')' : ''); }
-    else if (full.stage === 'sent') nowTxt = 'Now: waiting for the automation to start the check';
-    var fn = $('fnow'); clear(fn); if (nowTxt) { add(fn, 'span', null, 'dotp'); add(fn, 'span', nowTxt); }
-    var lg = (full.local || []).concat(pg && Array.isArray(pg.log) ? pg.log : []).filter(function (x) { return !pg || !pg.started_utc || x.local || true; });
-    lg.sort(function (a, b) { return Date.parse(b.t) - Date.parse(a.t); });
-    var lb = $('flog'), lim = view.flogAll ? lg.length : 8; clear(lb);
-    lg.slice(0, lim).forEach(function (x) { var d = add(lb, 'div'); add(d, 'b', fmt(Date.parse(x.t))); add(d, 'span', priv(x.msg)); });
-    var mb = $('fmore'); mb.hidden = lg.length <= 8; mb.textContent = view.flogAll ? 'Show fewer' : 'Show all ' + lg.length + ' updates'; mb.onclick = function () { view.flogAll = !view.flogAll; fullUi(); };
-    var EXP = 3 * 60, left;
-    if (isNum(pg.steps_total) && pg.steps_total > 0 && pg.steps_done > 0 && full.seen) left = Math.max(0, Math.round(el / pg.steps_done * (pg.steps_total - pg.steps_done)));
-    else left = EXP - el;
-    var eta = 'Usually takes about 3 min';
-    if (done) eta = 'Finished in ' + mm + ' min ' + ss + ' s';
-    else if (full.stage === 'sent' && el > 180) eta = 'Usually starts within a minute – now ' + mm + ' min with no start';
-    else if (left > 60) eta += ' · about ' + Math.round(left / 60) + ' min left';
-    else if (left > 0) eta += ' · under a minute left';
-    else eta += ' · running longer than usual';
-    $('ftime').textContent = (done ? '' : 'Running ' + mm + ':' + (ss < 10 ? '0' : '') + ss + ' · ') + eta.replace('Usually takes about 3 min · ', '').replace('Usually takes about 3 min', 'usually ~3 min');
-    $('feta').textContent = done ? '' : 'You can leave this page open – it updates by itself every few seconds.';
-    setTimeout(txAll, 0); btn.disabled = done; btn.classList.add('full'); $('refreshLbl').textContent = done ? T('upd') : '✕ Cancel check';
-    if (!done && full.stage === 'sent' && el > 300) fullEnd('⚠ The check did not start within 5 minutes, so the page stopped waiting. You can press Update now to try again.', 'fail');
-  }
-  function fullEnd(msg, cls) {
-    if (fullPoll) { clearInterval(fullPoll); fullPoll = null; }
-    $('topbar').className = 'topbar'; step(msg, cls);
-    if (cls === 'done' && full) { full.stage = 'done'; full.pct = 100; fullUi(); }
-    var keep = full; full = null; fullSave(); setTimeout(function () { if (!full) fullUi(); }, keep && cls === 'done' ? 4000 : 0);
-  }
-  function fullTick() {
-    if (!full) return;
-    fetchJson(PROG_URL, { 'Accept': 'application/vnd.github.raw+json' }).catch(function () { return fetchJson(PROG_RAW + '?t=' + Date.now()); }).then(function (pg) {
-      if (full && pg && Date.parse(pg.started_utc) > full.t0 - 90000) {
-        full.seen = Date.now(); full.pg = pg;
-        if (pg.stage === 'cancelled') { fullEnd('Check cancelled.', ''); return; }
-        if (pg.stage === 'skipped') { full.skipped = true; }
-        else if (stageIdx(pg.stage) > stageIdx(full.stage)) { if (full.stage === 'sent') flog('The check has started and is reporting progress'); full.stage = pg.stage; }
-      }
-    }).catch(function () {}).then(function () { full.n = (full.n || 0) + 1; if (stageIdx(full.stage) >= stageIdx('publishing') || full.n % 4 === 1) return refreshData(); }).then(function () {
-      if (!full) return;
-      var upd = data ? Date.parse(data.updated_utc) : 0;
-      if (data && data.updated_utc !== full.before && upd > full.t0 - 15 * 60000) {
-        noteCheck('manual'); if (!view.wiTouched) view.wi = null; render();
-        fullEnd('✓ Full check done ' + fmt(upd) + ' – main estimate ' + pct(cur().F), 'done'); return;
-      }
-      if (full.skipped) { fullEnd('✓ A full check finished minutes ago – showing it (results are already current).', 'done'); return; }
-      if (Date.now() - full.t0 > 20 * 60000) { fullEnd('⚠ No full-check result after 20 minutes. The hourly check will still run.', 'fail'); return; }
-      fullUi(); step('Full check running – this page will update by itself. You can leave it open.');
-    });
-  }
-  function flog(msg) { if (!full) return; full.local = full.local || []; full.local.push({ t: new Date().toISOString(), msg: msg }); fullSave(); }
-  function waitFull(before, t0) {
-    full = { t0: t0, before: before, stage: 'sent', pct: 5, local: [{ t: new Date(t0).toISOString(), msg: 'You pressed Update now' }, { t: new Date().toISOString(), msg: 'Request accepted by the automation service – waiting for the check to start (usually 20–60 s)' }] }; fullSave(); fullUi();
-    $('topbar').className = 'topbar on';
-    if (fullPoll) clearInterval(fullPoll);
-    fullPoll = setInterval(function () { fullUi(); }, 1000);
-    var tk = setInterval(function () { if (!full) { clearInterval(tk); return; } fullTick(); }, 8000);
-    setTimeout(fullTick, 3000);
-  }
-  function resumeFull() {
-    var j = lsGet('iw-full'); if (!j) return; try { var f = JSON.parse(j); } catch (e) { lsSet('iw-full', ''); return; }
-    if (!f || Date.now() - f.t0 > 20 * 60000) { lsSet('iw-full', ''); return; }
-    waitFull(f.before, f.t0); full.stage = f.stage || 'sent'; full.pct = f.pct || 5; fullUi(); fullTick();
-  }
-  function emailFallback(before, t0) {
-    var m = lsGet('iw-mail'); if (!m) { m = (window.prompt('The direct trigger could not be reached from this browser. Enter your work email once to use the email route instead (saved only on this device).') || '').trim(); if (m.indexOf('@') < 0) return; lsSet('iw-mail', m); }
-    location.href = 'mailto:' + encodeURIComponent(m) + '?subject=' + encodeURIComponent(FULL_SUBJ + ' ' + new Date().toISOString().slice(0, 16)) + '&body=' + encodeURIComponent('Run a full Iran watch check now.');
-    step('Press Send on the email to start the full check. This page will update by itself.'); waitFull(before, t0);
-  }
-  function cancelFull() {
-    if (!full) return;
-    if (!window.confirm('Cancel the running check? It will stop at its next step and publish nothing.')) return;
-    var key = lsGet('iw-key'), started = new Date(full.t0).toISOString();
-    if (key) fetch(HOOK, { method: 'POST', mode: 'cors', headers: { 'Content-Type': 'application/json', 'X-Trigger-Secret': key }, body: JSON.stringify({ action: 'cancel', run_started: started, at: new Date().toISOString() }) }).catch(function () {});
-    lsSet('iw-cancel', String(Date.now()));
-    fullEnd('Check cancelled. You can start a new one now.', '');
-  }
-  function requestFull() {
-    if (full) { cancelFull(); return; }
-    if (busy) return;
-    var before = data ? data.updated_utc : '', t0 = Date.now(), key = '';
-    fullKey().then(function (k) { key = k; return refreshAll(true); }).then(function () {
-      if (!key) return;
-      $('refreshBtn').disabled = true; $('refreshBtn').classList.add('full'); step('Starting the full check…');
-      return fetch(HOOK, { method: 'POST', mode: 'cors', headers: { 'Content-Type': 'application/json', 'X-Trigger-Secret': key }, body: JSON.stringify({ source: 'dashboard', at: new Date().toISOString() }) })
-        .then(function (r) {
-          if (r.status === 401 || r.status === 403) { lsSet('iw-key', ''); $('refreshBtn').classList.remove('full'); $('refreshBtn').disabled = false; step('⚠ The saved key was not accepted. Press Update now and enter your password again.', 'fail'); return; }
-          if (!r.ok && r.status !== 202) { $('refreshBtn').classList.remove('full'); $('refreshBtn').disabled = false; step(r.status === 410 || r.status === 404 ? '⚠ The on-demand check is switched off. Turn on "Iran watch – full check (dashboard button)" in Copilot automations, then press Update now again. The hourly check keeps running.' : '⚠ Full check could not start (' + r.status + '). Try again in a minute.', 'fail'); return; }
-          waitFull(before, t0); step('Full check started – this page will update by itself.');
-        }, function () { emailFallback(before, t0); });
-    });
-  }
-  $('refreshBtn').addEventListener('click', requestFull);
-  $('fstop').addEventListener('click', function () { fullEnd('Stopped waiting. If the check finishes later, the page will still show its result.', ''); });
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && data && S.auto === 'on' && Date.now() - lastCheck.at > 10 * 60000) refreshAll(false); });
-  if (window.matchMedia) matchMedia('(prefers-color-scheme: dark)').addListener && matchMedia('(prefers-color-scheme: dark)').addListener(function () { if (S.dark == null) { applyTheme(); render(); } });
-  var rsz = null; window.addEventListener('resize', function () { clearTimeout(rsz); rsz = setTimeout(function () { if (data) render(); }, 200); });
-
-  Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (b) { b.onclick = function () { showTab(b.getAttribute('data-tab')); }; });
-  $('tabs').addEventListener('keydown', function (e) { var i = TABS.indexOf(curTab); if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { var d = (e.key === 'ArrowRight') !== (S.lang === 'he') ? 1 : -1; var n = TABS[(i + d + TABS.length) % TABS.length]; showTab(n); var bt = document.querySelector('.tabs [data-tab="' + n + '"]'); if (bt) bt.focus(); e.preventDefault(); } });
-  Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function (b) { b.onclick = function (e) { e.preventDefault(); e.stopPropagation(); showTab(b.getAttribute('data-go')); var t = $('tabs'); if (t) t.scrollIntoView({ behavior: 'smooth' }); }; });
-  $('shareBtn').onclick = doShare;
-  $('fNotif').onclick = function (e) { e.preventDefault(); $('setBtn').click(); setTimeout(function () { var b = $('sNotif'); if (b) { b.scrollIntoView({ block: 'center' }); b.focus(); } }, 60); };
-  $('fTop').onclick = function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
-  window.addEventListener('hashchange', function () { showTab((location.hash || '').slice(1), false); });
-  (function () { var h = (location.hash || '').slice(1); if (TABS.indexOf(h) > 0) showTab(h, false); })();
-  Array.prototype.forEach.call(document.querySelectorAll('.card[data-k]'), function (c) { c.tabIndex = 0; c.setAttribute('role', 'button'); c.setAttribute('aria-label', 'Details: ' + ((c.querySelector('h2') || {}).textContent || '')); c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.click(); } }); });
-  document.addEventListener('keydown', function (e) { var ov = document.querySelector('.ov.show');
-    if (e.key === 'Tab' && ov) { var fs = ov.querySelectorAll('button,input,select,a[href],[tabindex="0"]'); if (fs.length) { var f0 = fs[0], f1 = fs[fs.length - 1]; if (e.shiftKey && document.activeElement === f0) { e.preventDefault(); f1.focus(); } else if (!e.shiftKey && document.activeElement === f1) { e.preventDefault(); f0.focus(); } } }
-    if (e.key === 'Escape' && ov && view.lastFocus && view.lastFocus.focus) { setTimeout(function () { try { view.lastFocus.focus(); } catch (x) {} }, 0); } });
-  refreshAll(false).then(resumeFull);
-  setInterval(tick, 1000);
-  window.__iranWatch = { computeModel: computeModel, f7: f7 };
+function show(v,src){
+ $('F').innerHTML=(v.F==null?'–':(+v.F).toFixed(2))+'<small>%</small>';
+ $('Fbar').style.width=Math.min(100,(v.F||0)/15*100)+'%';$('thr').style.left=(THR/15*100)+'%';
+ $('E').textContent=pct(v.E);$('M').textContent=v.M==null?'off':pct(v.M);$('L').textContent=pct(v.L,1);$('F7').textContent=pct(v.F7);
+ $('status').innerHTML=(v.F>=THR?'<span class="pill p-red">Above the 7% alert line</span>':'<span class="pill p-green">Below the 7% alert line</span>')+' &nbsp;Scale 0–15%, red mark = 7%';
+ $('stamp').textContent=src;
+}
+function fillStart(fromLast){var base=(!fromLast&&runs.length)?runs[runs.length-1]:null;
+ if(!base&&runs.length&&!fromLast)base=runs[runs.length-1];
+ var e=base?base.E:(snap?snap.major.E:2.2), l=base?base.L:(snap?snap.limited.L:13.6);
+ $('e0').value=(+e).toFixed(2);$('l0').value=(+l).toFixed(1);
+ if(fromLast&&snap){$('e0').value=snap.major.E;$('l0').value=snap.limited.L}
+}
+function chart(){
+ var h=((snap&&snap.history)||[]).concat(runs.map(function(r){return{utc:r.utc,F:r.F,E:r.E,M:r.M,mine:1}}));
+ if(!h.length){$('chart').innerHTML='<p class="note">No history.</p>';return}
+ var W=1000,H=260,p=34,t0=Date.parse(h[0].utc),t1=Date.parse(h[h.length-1].utc);if(t1===t0)t1=t0+1;
+ var ymax=Math.max(10,Math.min(40,Math.ceil(Math.max.apply(null,h.map(function(x){return Math.max(x.F||0,x.E||0)}))/5)*5));
+ var X=function(u){return p+(Date.parse(u)-t0)/(t1-t0)*(W-2*p)},Y=function(v){return H-p-(Math.min(v,ymax)/ymax)*(H-2*p)};
+ function line(k,c,w){var d='';h.forEach(function(x){if(x[k]==null)return;d+=(d?'L':'M')+X(x.utc).toFixed(1)+' '+Y(x[k]).toFixed(1)});return'<path d="'+d+'" fill="none" stroke="'+c+'" stroke-width="'+w+'"/>'}
+ var g='';for(var v=0;v<=ymax;v+=5)g+='<line x1="'+p+'" x2="'+(W-p)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--line)"/><text x="4" y="'+(Y(v)+4)+'" font-size="11" fill="var(--mute)">'+v+'%</text>';
+ g+='<line x1="'+p+'" x2="'+(W-p)+'" y1="'+Y(THR)+'" y2="'+Y(THR)+'" stroke="var(--red)" stroke-dasharray="5 4"/>';
+ var lab=function(u,a){return'<text x="'+X(u)+'" y="'+(H-10)+'" font-size="11" text-anchor="'+a+'" fill="var(--mute)">'+new Date(u).toLocaleDateString('en-GB',{day:'numeric',month:'short'})+'</text>'};
+ $('chart').innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="History of F, E and M">'+g+line('E','#9a9a9a',1.2)+line('M','#2e7d4f',1.2)+line('F','var(--blue)',2.2)+lab(h[0].utc,'start')+lab(h[h.length-1].utc,'end')+'</svg>';
+ $('histsrc').textContent=h.length+' checks'+(runs.length?' (including '+runs.length+' of your own runs)':'');
+}
+function tables(){
+ var tb=$('chk').querySelector('tbody');tb.innerHTML='';
+ (snap.checklist||[]).forEach(function(c){var t=document.createElement('tr');
+  t.innerHTML='<td>'+esc(c.label)+'</td><td><span class="pill p-'+esc(c.status)+'">'+esc(c.status)+'</span></td><td class="num">'+(c.weight_pts==null?'–':(c.weight_pts>0?'+':'')+(+c.weight_pts).toFixed(2)+'%')+'</td><td class="note">'+esc((c.note||'').slice(0,220))+((c.note||'').length>220?'…':'')+(c.link?' <a href="'+esc(c.link)+'" target="_blank" rel="noopener">source</a>':'')+'</td>';tb.appendChild(t)});
+ var mb=$('mkts').querySelector('tbody');mb.innerHTML='';
+ (snap.markets||[]).forEach(function(m){var t=document.createElement('tr');t.innerHTML='<td>'+(m.url?'<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.label)+'</a>':esc(m.label))+'</td><td class="num">'+pct(m.now,1)+'</td><td class="num">'+pct(m.prev,1)+'</td>';mb.appendChild(t)});
+}
+function load(){
+ var urls=['data.json?t='+Date.now(),'https://raw.githubusercontent.com/yohasson/iran-watch/main/data.json'];
+ (function tryN(i){if(i>=urls.length){$('status').textContent='Could not load the saved data. The calculator still works.';start();return}
+  fetch(urls[i],{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){snap=d;start()}).catch(function(){tryN(i+1)})})(0);
+}
+function start(){
+ $('slug').value=DEF_SLUG;
+ if(snap){var mi=snap.model||{};$('p').value=((mi.P_iran_jan15||0)*100).toFixed(1);$('dl').value='2027-01-16T04:59';
+  $('summary').textContent=snap.summary||'';tables()}
+ fillStart(false);
+ var last=runs.length?runs[runs.length-1]:null;
+ if(last)show(last,'Your last run: '+ilTime(last.utc)+'.');
+ else if(snap)show({F:snap.major.F,E:snap.major.E,M:snap.major.M,L:snap.limited.L,F7:snap.major.F7},'Last automated check: '+ilTime(snap.updated_utc)+' (automated checks have stopped).');
+ render();chart();
+}
+load();
 })();
 </script>
 </body>
