@@ -1,0 +1,48 @@
+{
+ "fetched_utc": "2027-01-01T19:16:29Z",
+ "status": {
+  "telegram": {
+   "status": "ok",
+   "ok": "24/25"
+  },
+  "truth_social": {
+   "status": "ok (trumpstruth.org archive; direct site said: HTTP Error 403: Forbidden)"
+  },
+  "bluesky": {
+   "status": "ok",
+   "ok": "13/18"
+  },
+  "iran_internet": {
+   "status": "error: '<' not supported between instances of 'dict' and 'dict'"
+  },
+  "fire_hotspots": {
+   "status": "ok",
+   "iran_hotspots_24h": 508,
+   "near_sites": {
+    "Isfahan": {
+     "count": 3,
+     "max_frp": 2.42
+    }
+   }
+  },
+  "military_aircraft": {
+   "status": "ok",
+   "middle_east": {
+    "P-8 patrol": 1
+   }
+  },
+  "gps_jamming": {
+   "status": "ok",
+   "bad_share_pct": {
+    "Iran": 3.5,
+    "Gulf": 5.2,
+    "Israel": 5.2,
+    "Iraq": 0.7
+   }
+  },
+  "x": {
+   "status": "free embed feed – blocked by X",
+   "ok": "0/27"
+  }
+ }
+}
